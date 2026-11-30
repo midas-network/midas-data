@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
-<rdf:RDF xmlns="http://midasnetwork.us/ontology/"
-     xml:base="http://midasnetwork.us/ontology/"
+<rdf:RDF xmlns="http://midasnetwork.us/ontology/midas-data.owl#"
+     xml:base="http://midasnetwork.us/ontology/midas-data.owl"
      xmlns:dc="http://purl.org/dc/elements/1.1/"
      xmlns:obo="http://purl.obolibrary.org/obo/"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
@@ -10,10 +10,8 @@
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
      xmlns:foaf="http://xmlns.com/foaf/0.1/"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:protege="http://protege.stanford.edu/plugins/owl/protege#"
-     xmlns:datasets="http://w3id.org/midas-metadata/"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
      xmlns:apollo_sv="http://purl.obolibrary.org/obo/apollo_sv.owl/">
     <owl:Ontology rdf:about="http://midasnetwork.us/ontology/midas-data.owl">
@@ -26,6 +24,7 @@
         <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <terms:title xml:lang="en">MIDAS Ontology</terms:title>
         <rdfs:comment xml:lang="en">Logical axioms on several classes copied from the Apollo-SV release of 2026-07-19. To match MIDAS&apos;s COB alignment, three OBI classes were replaced by COB classes: OBI_0100026 (organism) by COB_0000022, OBI_0000047 (processed material) by COB_0000026, and OBI_0000011 (planned process) by COB_0000035 (completely executed planned process).</rdfs:comment>
+        <rdfs:comment xml:lang="en">The MeSH classes (http://id.nlm.nih.gov/mesh/) under Conceptual Entity are used as a topic vocabulary. Their subclass links follow MeSH&apos;s broader/narrower tree and mean &quot;narrower topic&quot;, not a formal &quot;is a&quot;.</rdfs:comment>
         <rdfs:comment xml:lang="en">The ontology IRI changed from http://midasnetwork.us/datasets/midas-data.owl (which did not resolve) to http://midasnetwork.us/ontology/midas-data.owl after the 2026-07-23 version.</rdfs:comment>
         <owl:priorVersion rdf:resource="http://midasnetwork.us/datasets/v2026-07-23/midas-data.owl"/>
         <foaf:homepage rdf:resource="https://midasnetwork.us/ontology/index.html"/>
@@ -121,7 +120,7 @@
     <!-- http://purl.obolibrary.org/obo/IAO_0000119 -->
 
     <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000119">
-        <obo:IAO_0000115 xml:lang="en">Formal citation, e.g. identifier in external database to indicate / attribute source(s) for the definition. Free text indicate / attribute source(s) for the definition. EXAMPLE: Author Name, URI, MeSH Term C04, PUBMED ID, Wiki uri on 31.01.2007</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">formal citation, e.g. identifier in external database to indicate / attribute source(s) for the definition. Free text indicate / attribute source(s) for the definition. EXAMPLE: Author Name, URI, MeSH Term C04, PUBMED ID, Wiki uri on 31.01.2007</obo:IAO_0000115>
         <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/iao.owl"/>
         <rdfs:label xml:lang="en">definition source</rdfs:label>
     </owl:AnnotationProperty>
@@ -150,7 +149,7 @@
     <!-- http://purl.obolibrary.org/obo/IAO_0100001 -->
 
     <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0100001">
-        <obo:IAO_0000115 xml:lang="en">Use on obsolete terms, relating the term to another term that can be used as a substitute.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Use on obsolete terms, relating the term to another term that can be used as a substitute</obo:IAO_0000115>
         <obo:IAO_0000119>Person:Alan Ruttenberg</obo:IAO_0000119>
         <rdfs:comment xml:lang="en">Add as annotation triples in the granting ontology</rdfs:comment>
         <rdfs:label xml:lang="en">term replaced by</rdfs:label>
@@ -161,7 +160,7 @@
     <!-- http://purl.obolibrary.org/obo/STATO_0000032 -->
 
     <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/STATO_0000032">
-        <obo:IAO_0000115 xml:lang="en">An alternative term used for STATO statistical ontology and ISA team.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">An alternative term used for STATO statistical ontology and ISA team</obo:IAO_0000115>
         <rdfs:label xml:lang="en">STATO alternative term</rdfs:label>
     </owl:AnnotationProperty>
     
@@ -336,7 +335,7 @@
         <obo:IAO_0000112 xml:lang="en">my brain is part of my body (continuant parthood, two material entities)</obo:IAO_0000112>
         <obo:IAO_0000112 xml:lang="en">my stomach cavity is part of my stomach (continuant parthood, immaterial entity is part of material entity)</obo:IAO_0000112>
         <obo:IAO_0000112 xml:lang="en">this day is part of this year (occurrent parthood)</obo:IAO_0000112>
-        <obo:IAO_0000115 xml:lang="en">A core relation that holds between a part and its whole.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">a core relation that holds between a part and its whole</obo:IAO_0000115>
         <obo:IAO_0000116 xml:lang="en">Everything is part of itself. Any part of any part of a thing is itself part of that thing. Two distinct things cannot be part of each other.</obo:IAO_0000116>
         <obo:IAO_0000116 xml:lang="en">Occurrents are not subject to change and so parthood between occurrents holds for all the times that the part exists. Many continuants are subject to change, so parthood between continuants will only hold at certain times, but this is difficult to specify in OWL. See http://purl.obolibrary.org/obo/ro/docs/temporal-semantics/</obo:IAO_0000116>
         <obo:IAO_0000116 xml:lang="en">Parthood requires the part and the whole to have compatible classes: only an occurrent can be part of an occurrent; only a process can be part of a process; only a continuant can be part of a continuant; only an independent continuant can be part of an independent continuant; only an immaterial entity can be part of an immaterial entity; only a specifically dependent continuant can be part of a specifically dependent continuant; only a generically dependent continuant can be part of a generically dependent continuant. (This list is not exhaustive.)</obo:IAO_0000116>
@@ -353,7 +352,7 @@
         <obo:IAO_0000112 xml:lang="en">my body has part my brain (continuant parthood, two material entities)</obo:IAO_0000112>
         <obo:IAO_0000112 xml:lang="en">my stomach has part my stomach cavity (continuant parthood, material entity has part immaterial entity)</obo:IAO_0000112>
         <obo:IAO_0000112 xml:lang="en">this year has part this day (occurrent parthood)</obo:IAO_0000112>
-        <obo:IAO_0000115 xml:lang="en">A core relation that holds between a whole and its part.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">a core relation that holds between a whole and its part</obo:IAO_0000115>
         <obo:IAO_0000116 xml:lang="en">Everything has itself as a part. Any part of any part of a thing is itself part of that thing. Two distinct things cannot have each other as a part.</obo:IAO_0000116>
         <obo:IAO_0000116 xml:lang="en">Occurrents are not subject to change and so parthood between occurrents holds for all the times that the part exists. Many continuants are subject to change, so parthood between continuants will only hold at certain times, but this is difficult to specify in OWL. See http://purl.obolibrary.org/obo/ro/docs/temporal-semantics/</obo:IAO_0000116>
         <obo:IAO_0000116 xml:lang="en">Occurrents are not subject to change and so parthood between occurrents holds for all the times that the part exists. Many continuants are subject to change, so parthood between continuants will only hold at certain times, but this is difficult to specify in OWL. See https://code.google.com/p/obo-relations/wiki/ROAndTime</obo:IAO_0000116>
@@ -519,7 +518,7 @@ Some currently missing phenomena that should be considered &quot;about&quot; are
     <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000052">
         <owl:inverseOf rdf:resource="http://purl.obolibrary.org/obo/RO_0000053"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-        <obo:IAO_0000115 xml:lang="en">A relation between a specifically dependent continuant (the characteristic) and any other entity (the bearer), in which the characteristic depends on the bearer for its existence.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">a relation between a specifically dependent continuant (the characteristic) and any other entity (the bearer), in which the characteristic depends on the bearer for its existence.</obo:IAO_0000115>
         <rdfs:comment xml:lang="en">Note that this relation was previously called &quot;inheres in&quot;, but was changed to be called &quot;characteristic of&quot; because BFO2 uses &quot;inheres in&quot; in a more restricted fashion. This relation differs from BFO2:inheres_in in two respects: (1) it does not impose a range constraint, and thus it allows qualities of processes, as well as of information entities, whereas BFO2 restricts inheres_in to only apply to independent continuants (2) it is declared functional, i.e. something can only be a characteristic of one thing.</rdfs:comment>
         <rdfs:label xml:lang="en">characteristic of</rdfs:label>
     </owl:ObjectProperty>
@@ -546,7 +545,7 @@ Some currently missing phenomena that should be considered &quot;about&quot; are
         <obo:IAO_0000112 xml:lang="en">this blood clot participates in this blood coagulation</obo:IAO_0000112>
         <obo:IAO_0000112 xml:lang="en">this input material (or this output material) participates in this process</obo:IAO_0000112>
         <obo:IAO_0000112 xml:lang="en">this investigator participates in this investigation</obo:IAO_0000112>
-        <obo:IAO_0000115 xml:lang="en">A relation between a continuant and a process, in which the continuant is somehow involved in the process.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">a relation between a continuant and a process, in which the continuant is somehow involved in the process</obo:IAO_0000115>
         <rdfs:label xml:lang="en">participates in</rdfs:label>
     </owl:ObjectProperty>
     
@@ -557,7 +556,7 @@ Some currently missing phenomena that should be considered &quot;about&quot; are
     <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000057">
         <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/BFO_0000003"/>
         <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/BFO_0000002"/>
-        <obo:IAO_0000115 xml:lang="en">A relation between a process and a continuant, in which the continuant is somehow involved in the process</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">a relation between a process and a continuant, in which the continuant is somehow involved in the process</obo:IAO_0000115>
         <rdfs:label xml:lang="en">has participant</rdfs:label>
     </owl:ObjectProperty>
     
@@ -591,7 +590,7 @@ Some currently missing phenomena that should be considered &quot;about&quot; are
         <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/BFO_0000004"/>
         <obo:IAO_0000112 xml:lang="en">my brain is located in my head</obo:IAO_0000112>
         <obo:IAO_0000112 xml:lang="en">this rat is located in this cage</obo:IAO_0000112>
-        <obo:IAO_0000115 xml:lang="en">A relation between two independent continuants, the target and the location, in which the target is entirely within the location.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">a relation between two independent continuants, the target and the location, in which the target is entirely within the location</obo:IAO_0000115>
         <obo:IAO_0000116 xml:lang="en">Location as a relation between instances: The primitive instance-level relation c located_in r at t reflects the fact that each continuant is at any given time associated with exactly one spatial region, namely its exact location. Following we can use this relation to define a further instance-level location relation - not between a continuant and the region which it exactly occupies, but rather between one continuant and another. c is located in c1, in this sense, whenever the spatial region occupied by c is part_of the spatial region occupied by c1.    Note that this relation comprehends both the relation of exact location between one continuant and another which obtains when r and r1 are identical (for example, when a portion of fluid exactly fills a cavity), as well as those sorts of inexact location relations which obtain, for example, between brain and head or between ovum and uterus</obo:IAO_0000116>
         <obo:IAO_0000116 xml:lang="en">Most location relations will only hold at certain times, but this is difficult to specify in OWL. See http://purl.obolibrary.org/obo/ro/docs/temporal-semantics/</obo:IAO_0000116>
         <rdfs:label xml:lang="en">located in</rdfs:label>
@@ -604,7 +603,7 @@ Some currently missing phenomena that should be considered &quot;about&quot; are
     <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0002350">
         <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
         <obo:IAO_0000112 xml:lang="en">An organism that is a member of a population of organisms</obo:IAO_0000112>
-        <obo:IAO_0000115 xml:lang="en">Is member of is a mereological relation between a item and a collection.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">is member of is a mereological relation between a item and a collection.</obo:IAO_0000115>
         <rdfs:label xml:lang="en">member of</rdfs:label>
     </owl:ObjectProperty>
     
@@ -668,6 +667,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D000069437">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D002620"/>
         <obo:IAO_0000115 xml:lang="en">Interactions that occur between a living organism and chemicals that affect normal or abnormal biochemical function.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M000601704</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Pharmacological Phenomena</rdfs:label>
     </owl:Class>
     
@@ -678,6 +678,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D000069550">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D001185"/>
         <obo:IAO_0000115 xml:lang="en">A type of ARTIFICIAL INTELLIGENCE that enable COMPUTERS to independently initiate and execute LEARNING when exposed to new data.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M000606076</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Machine Learning</rdfs:label>
     </owl:Class>
     
@@ -688,6 +689,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D000074823">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D006262"/>
         <obo:IAO_0000115 xml:lang="en">An integrative effort of multiple disciplines working collaboratively and locally, nationally, and globally in all aspects of health care for humans, animals, and the environment.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M000631753</obo:IAO_0000119>
         <rdfs:label xml:lang="en">One Health</rdfs:label>
     </owl:Class>
     
@@ -698,6 +700,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D000077321">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D000069550"/>
         <obo:IAO_0000115 xml:lang="en">Supervised or unsupervised machine learning methods that use multiple layers of data representations generated by nonlinear transformations, instead of individual task-specific ALGORITHMS, to build and train neural network models.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M000640536</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Deep Learning</rdfs:label>
     </owl:Class>
     
@@ -708,6 +711,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D000098435">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D000465"/>
         <obo:IAO_0000115 xml:lang="en">A class of algorithms which enables a computer to learn as it goes, thereby accomplishing its goal without being explicitly programmed to do so.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M000766673</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Machine Learning Algorithms</rdfs:label>
     </owl:Class>
     
@@ -719,6 +723,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D003205"/>
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D055641"/>
         <obo:IAO_0000115 xml:lang="en">A procedure consisting of a sequence of algebraic formulas and/or logical steps to calculate or determine a given task.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0000708</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Algorithms</rdfs:label>
     </owl:Class>
     
@@ -729,6 +734,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D000486">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D008511"/>
         <obo:IAO_0000115 xml:lang="en">A medical specialty concerned with the hypersensitivity of the individual to foreign substances and protection from the resultant infection or disorder.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0000730</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Allergy and Immunology</rdfs:label>
     </owl:Class>
     
@@ -739,6 +745,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D001185">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D000465"/>
         <obo:IAO_0000115 xml:lang="en">Theory and development of COMPUTER SYSTEMS which perform tasks that normally require human intelligence. Such tasks may include speech recognition, LEARNING; VISUAL PERCEPTION; MATHEMATICAL COMPUTING; reasoning, PROBLEM SOLVING, DECISION-MAKING, and translation of language.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0001763</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Artificial Intelligence</rdfs:label>
     </owl:Class>
     
@@ -749,6 +756,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D001686">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
         <obo:IAO_0000115 xml:lang="en">Biological processes, properties, and characteristics of the whole organism in human, animal, microorganisms, and plants, and of the biosphere.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0002531</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Biological Phenomena</rdfs:label>
     </owl:Class>
     
@@ -759,6 +767,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D001690">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D010811"/>
         <obo:IAO_0000115 xml:lang="en">All of the divisions of the natural sciences dealing with the various aspects of the phenomena of life and vital processes. The concept includes anatomy and physiology, biochemistry and biophysics, and the biology of animals, plants, and microorganisms. It should be differentiated from BIOLOGY, one of its subdivisions, concerned specifically with the origin and life processes of living organisms.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0002535</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Biological Science Disciplines</rdfs:label>
     </owl:Class>
     
@@ -769,6 +778,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D001695">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D001690"/>
         <obo:IAO_0000115 xml:lang="en">One of the BIOLOGICAL SCIENCE DISCIPLINES concerned with the origin, structure, development, growth, function, genetics, and reproduction of animals, plants, and microorganisms.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0002541</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Biology</rdfs:label>
     </owl:Class>
     
@@ -779,6 +789,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D002620">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D010829"/>
         <obo:IAO_0000115 xml:lang="en">Synthesis, metabolism, and poisoning associated with drugs, pharmaceuticals, and other active molecules. Toxicological phenomena also include the adverse effects of physical phenomena such as RADIATION and NOISE.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M000602137</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Pharmacological and Toxicological Phenomena</rdfs:label>
     </owl:Class>
     
@@ -789,6 +800,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D002965">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D007254"/>
         <obo:IAO_0000115 xml:lang="en">The systematic arrangement of entities in any field into categories classes based on common characteristics such as properties, morphology, subject matter, etc.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0004539</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Classification</rdfs:label>
     </owl:Class>
     
@@ -799,6 +811,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D003142">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D007254"/>
         <obo:IAO_0000115 xml:lang="en">The exchange or transmission of ideas, attitudes, or beliefs between individuals or groups.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0004869</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Communication</rdfs:label>
     </owl:Class>
     
@@ -809,6 +822,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D003205">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D007254"/>
         <obo:IAO_0000115 xml:lang="en">Computer-assisted analysis and processing of problems in a particular area.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0004979</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Computing Methodologies</rdfs:label>
     </owl:Class>
     
@@ -820,6 +834,8 @@ Every behaviour is associated with mental processes, but not every mental proces
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D004812"/>
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D017531"/>
         <obo:IAO_0000115 xml:lang="en">Systematic gathering of data for a particular purpose from various sources, including questionnaires, interviews, observation, existing records, and electronic devices. The process is usually preliminary to statistical analysis of the data.</obo:IAO_0000115>
+        <obo:IAO_0000118>data collection (MeSH topic)</obo:IAO_0000118>
+        <obo:IAO_0000119>MESH:M0005667</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Data Collection</rdfs:label>
     </owl:Class>
     
@@ -831,6 +847,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D011154"/>
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D012942"/>
         <obo:IAO_0000115 xml:lang="en">Statistical interpretation and description of a population with reference to distribution, composition, or structure.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0005814</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Demography</rdfs:label>
     </owl:Class>
     
@@ -841,6 +858,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D004351">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D000069437"/>
         <obo:IAO_0000115 xml:lang="en">Diminished or failed response of an organism, disease or tissue to the intended effectiveness of a chemical or drug. It should be differentiated from DRUG TOLERANCE which is the progressive diminution of the susceptibility of a human or animal to the effects of a drug, as a result of continued administration.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0006840</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Drug Resistance</rdfs:label>
     </owl:Class>
     
@@ -852,6 +870,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D004351"/>
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D008827"/>
         <obo:IAO_0000115 xml:lang="en">The ability of microorganisms, especially bacteria, to resist or to become tolerant to chemotherapeutic agents, antimicrobial agents, or antibiotics. This resistance may be acquired through gene mutation or foreign DNA in transmissible plasmids (R FACTORS).</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0006841</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Drug Resistance, Microbial</rdfs:label>
     </owl:Class>
     
@@ -862,6 +881,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D004463">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D001695"/>
         <obo:IAO_0000115 xml:lang="en">The branch of science concerned with the interrelationship of organisms and their ENVIRONMENT, especially as manifested by natural cycles and rhythms, community development and structure, interactions between different kinds of organisms, geographic distributions, and population alterations. (Webster&apos;s, 3d ed)</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0006988</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Ecology</rdfs:label>
     </owl:Class>
     
@@ -872,6 +892,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D004778">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
         <obo:IAO_0000115 xml:lang="en">Natural and man-made environments and their impact on public health.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0007503</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Environment and Public Health</rdfs:label>
     </owl:Class>
     
@@ -883,6 +904,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D008919"/>
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D011634"/>
         <obo:IAO_0000115 xml:lang="en">Research techniques that focus on study designs and data gathering methods in human and animal populations.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0007544</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Epidemiologic Methods</rdfs:label>
     </owl:Class>
     
@@ -893,6 +915,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D004813">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D011634"/>
         <obo:IAO_0000115 xml:lang="en">Field concerned with the determination of causes, incidence, and characteristic behavior of disease outbreaks affecting human populations. It includes the interrelationships of host, agent, and environment as related to the distribution and control of disease.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0007545</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Epidemiology</rdfs:label>
     </owl:Class>
     
@@ -904,6 +927,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D001686"/>
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D055614"/>
         <obo:IAO_0000115 xml:lang="en">The process of cumulative change over successive generations through which organisms acquire their distinguishing morphological and physiological characteristics.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0007992</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Biological Evolution</rdfs:label>
     </owl:Class>
     
@@ -914,6 +938,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D006262">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D011154"/>
         <obo:IAO_0000115 xml:lang="en">The state of the organism when it functions optimally without evidence of disease.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0009825</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Health</rdfs:label>
     </owl:Class>
     
@@ -924,6 +949,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D006281">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
         <obo:IAO_0000115 xml:lang="en">Professions or other business activities directed to the cure and prevention of disease. For occupations of medical personnel who are not physicians but who are working in the fields of medical technology, physical therapy, etc., ALLIED HEALTH OCCUPATIONS is available.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0009857</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Health Occupations</rdfs:label>
     </owl:Class>
     
@@ -934,6 +960,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D006304">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D003710"/>
         <obo:IAO_0000115 xml:lang="en">The level of health of the individual, group, or population as subjectively assessed by the individual or by more objective measures.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0009914</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Health Status</rdfs:label>
     </owl:Class>
     
@@ -944,6 +971,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D006306">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D011795"/>
         <obo:IAO_0000115 xml:lang="en">A systematic collection of factual data pertaining to health and disease in a human population within a given geographic area.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0009918</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Health Surveys</rdfs:label>
     </owl:Class>
     
@@ -954,6 +982,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D007254">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
         <obo:IAO_0000115 xml:lang="en">The field of knowledge, theory, and technology dealing with the collection of facts and figures, and the processes and methods involved in their manipulation, storage, dissemination, publication, and retrieval. It includes the fields of COMMUNICATION; PUBLISHING; LIBRARY SCIENCE; and informatics.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0011313</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Information Science</rdfs:label>
     </owl:Class>
     
@@ -964,6 +993,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D008432">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D003205"/>
         <obo:IAO_0000115 xml:lang="en">Computer-assisted interpretation and analysis of various mathematical functions related to a particular problem.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0013122</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Mathematical Computing</rdfs:label>
     </owl:Class>
     
@@ -974,6 +1004,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D008433">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D010811"/>
         <obo:IAO_0000115 xml:lang="en">The deductive study of shape, quantity, and dependence. (From McGraw-Hill Dictionary of Scientific and Technical Terms, 6th ed)</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0013125</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Mathematics</rdfs:label>
     </owl:Class>
     
@@ -984,6 +1015,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D008511">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D006281"/>
         <obo:IAO_0000115 xml:lang="en">The art and science of studying, performing research on, preventing, diagnosing, and treating disease, as well as the maintenance of health.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0013251</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Medicine</rdfs:label>
     </owl:Class>
     
@@ -994,6 +1026,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D008827">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
         <obo:IAO_0000115 xml:lang="en">Physiological processes and properties of microorganisms, such as ARCHAEA; BACTERIA; RICKETTSIA; VIRUSES; and FUNGI.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0013765</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Microbiological Phenomena</rdfs:label>
     </owl:Class>
     
@@ -1004,6 +1037,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D008919">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
         <obo:IAO_0000115 xml:lang="en">Investigative techniques used in pre-clinical and clinical research, epidemiology, chemistry, immunology, genetics, etc. They do not include techniques specifically applied to DIAGNOSIS; THERAPEUTICS; anesthesia and analgesia; SURGICAL PROCEDURES, OPERATIVE; and DENTISTRY.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0013923</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Investigative Techniques</rdfs:label>
     </owl:Class>
     
@@ -1015,6 +1049,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D002965"/>
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D005075"/>
         <obo:IAO_0000115 xml:lang="en">The relationships of groups of organisms as reflected by their genetic makeup.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0016775</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Phylogeny</rdfs:label>
     </owl:Class>
     
@@ -1025,6 +1060,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D010811">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
         <obo:IAO_0000115 xml:lang="en">The sciences dealing with processes observable in nature.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0016787</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Natural Science Disciplines</rdfs:label>
     </owl:Class>
     
@@ -1035,6 +1071,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D010829">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
         <obo:IAO_0000115 xml:lang="en">The functions and properties of living organisms, including both the physical and chemical factors and processes, supporting life in single- or multi-cell organisms from their origin through the progression of life.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0016814</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Physiological Phenomena</rdfs:label>
     </owl:Class>
     
@@ -1045,6 +1082,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D011154">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
         <obo:IAO_0000115 xml:lang="en">Qualities and characterization of various types of populations within a social or geographic group, with emphasis on demography, health status, and socioeconomic factors.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0017292</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Population Characteristics</rdfs:label>
     </owl:Class>
     
@@ -1056,6 +1094,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D006306"/>
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D015980"/>
         <obo:IAO_0000115 xml:lang="en">Ongoing scrutiny of a population (general population, study population, target population, etc.), generally using methods distinguished by their practicability, uniformity, and frequently their rapidity, rather than by complete accuracy.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0017328</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Population Surveillance</rdfs:label>
     </owl:Class>
     
@@ -1068,6 +1107,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D006262"/>
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D008511"/>
         <obo:IAO_0000115 xml:lang="en">Branch of medicine concerned with the prevention and control of disease and disability, and the promotion of physical and mental health of the population on the international, national, state, or municipal level.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0018089</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Public Health</rdfs:label>
     </owl:Class>
     
@@ -1078,6 +1118,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D011787">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D017530"/>
         <obo:IAO_0000115 xml:lang="en">The levels of excellence which characterize the health service or health care provided based on accepted standards of quality.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0018320</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Quality of Health Care</rdfs:label>
     </owl:Class>
     
@@ -1088,6 +1129,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D011795">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D003625"/>
         <obo:IAO_0000115 xml:lang="en">Collections of data obtained from voluntary subjects. The information usually takes the form of answers to questions, or suggestions.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M000605597</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Surveys and Questionnaires</rdfs:label>
     </owl:Class>
     
@@ -1098,6 +1140,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D012106">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D012586"/>
         <obo:IAO_0000115 xml:lang="en">Critical and exhaustive investigation or experimentation, having for its aim the discovery of new facts and their correct interpretation, the revision of accepted conclusions, theories, or laws in the light of newly discovered facts, or the practical application of such new or revised conclusions, theories, or laws. (Webster, 3d ed)</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0018827</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Research</rdfs:label>
     </owl:Class>
     
@@ -1108,6 +1151,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D012586">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D010811"/>
         <obo:IAO_0000115 xml:lang="en">The study of natural phenomena by observation, measurement, and experimentation.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0019526</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Science</rdfs:label>
     </owl:Class>
     
@@ -1118,6 +1162,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D012942">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
         <obo:IAO_0000115 xml:lang="en">Disciplines concerned with the interrelationships of individuals in a social environment including social organizations and institutions. Includes Sociology and Anthropology.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0020047</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Social Sciences</rdfs:label>
     </owl:Class>
     
@@ -1128,6 +1173,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D013223">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D004812"/>
         <obo:IAO_0000115 xml:lang="en">Works about the science and art of collecting, summarizing, and analyzing data that are subject to random variation.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0020458</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Statistics as Topic</rdfs:label>
     </owl:Class>
     
@@ -1139,6 +1185,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D006262"/>
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D008511"/>
         <obo:IAO_0000115 xml:lang="en">A multi- and interdisciplinary field concerned with improving health and achieving equity in health for all people. It transcends national boundaries, promotes cooperation and collaboration within and beyond health science fields, and combines population-based disease prevention with individually-based patient care.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0588145</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Global Health</rdfs:label>
     </owl:Class>
     
@@ -1149,6 +1196,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D015980">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D011634"/>
         <obo:IAO_0000115 xml:lang="en">The activities and endeavors of the public health services in a community on any level.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0024415</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Public Health Practice</rdfs:label>
     </owl:Class>
     
@@ -1159,6 +1207,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D017530">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
         <obo:IAO_0000115 xml:lang="en">The concept concerned with all aspects of the quality, accessibility, and appraisal of health care and health care delivery.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0026589</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Health Care Quality, Access, and Evaluation</rdfs:label>
     </owl:Class>
     
@@ -1169,6 +1218,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D017531">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D011787"/>
         <obo:IAO_0000115 xml:lang="en">Methods and techniques used in evaluating the quality of health care, its planning, and delivery.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0026590</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Health Care Evaluation Mechanisms</rdfs:label>
     </owl:Class>
     
@@ -1179,6 +1229,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D018562">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D011634"/>
         <obo:IAO_0000115 xml:lang="en">The transmission of infectious disease or pathogens. When transmission is within the same species, the mode can be horizontal or vertical (INFECTIOUS DISEASE TRANSMISSION, VERTICAL).</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0027825</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Disease Transmission, Infectious</rdfs:label>
     </owl:Class>
     
@@ -1189,6 +1240,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D055614">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
         <obo:IAO_0000115 xml:lang="en">The biological processes, properties, and objects that are involved in maintaining, expressing, and transmitting from one organism to another, genetically encoded traits.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0518868</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Genetic Phenomena</rdfs:label>
     </owl:Class>
     
@@ -1199,6 +1251,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D055641">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
         <obo:IAO_0000115 xml:lang="en">Numeric or quantitative entities, descriptions, properties, relationships, operations, and events.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0519203</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Mathematical Concepts</rdfs:label>
     </owl:Class>
     
@@ -1209,6 +1262,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D056808">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D013223"/>
         <obo:IAO_0000115 xml:lang="en">The application of STATISTICS to biological systems and organisms involving the retrieval or collection, analysis, reduction, and interpretation of qualitative and quantitative data.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0529218</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Biostatistics</rdfs:label>
     </owl:Class>
     
@@ -1219,6 +1273,7 @@ Every behaviour is associated with mental processes, but not every mental proces
     <owl:Class rdf:about="http://id.nlm.nih.gov/mesh/D062486">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D011159"/>
         <obo:IAO_0000115 xml:lang="en">The ongoing, systematic collection, analysis, and interpretation of health-related data with the purpose of preventing or controlling disease or injury, or of identifying unusual events of public health importance, followed by the dissemination and use of information for public health action. (From Am J Prev Med 2011;41(6):636)</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0568487</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Public Health Surveillance</rdfs:label>
     </owl:Class>
     
@@ -1230,6 +1285,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D006262"/>
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D006304"/>
         <obo:IAO_0000115 xml:lang="en">The circumstances in which people are born, grow up, live, work, and age, as well as the systems put in place to deal with illness. These circumstances are in turn shaped by a wider set of forces: economics, social policies, and politics (http://www.cdc.gov/socialdeterminants/).</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0584632</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Social Determinants of Health</rdfs:label>
     </owl:Class>
     
@@ -2761,7 +2817,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <obo:IAO_0000112 xml:lang="en">an organism</obo:IAO_0000112>
         <obo:IAO_0000112 xml:lang="en">the bottom right portion of a human torso</obo:IAO_0000112>
         <obo:IAO_0000112>the interior of your mouth</obo:IAO_0000112>
-        <obo:IAO_0000115 xml:lang="en">B is an independent continuant = Def. b is a continuant which is such that there is no c and no t such that b s-depends_on c at t. (axiom label in BFO2 Reference: [017-002])</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">b is an independent continuant = Def. b is a continuant which is such that there is no c and no t such that b s-depends_on c at t. (axiom label in BFO2 Reference: [017-002])</obo:IAO_0000115>
         <rdfs:comment xml:lang="en">A continuant that is a bearer of quality and realizable entity entities, in which other entities inhere and which itself cannot inhere in anything.</rdfs:comment>
         <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
         <rdfs:label xml:lang="en">independent continuant</rdfs:label>
@@ -2780,7 +2836,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <obo:IAO_0000112 xml:lang="en">the flight of a bird</obo:IAO_0000112>
         <obo:IAO_0000112 xml:lang="en">the life of an organism</obo:IAO_0000112>
         <obo:IAO_0000112>your process of aging.</obo:IAO_0000112>
-        <obo:IAO_0000115 xml:lang="en">P is a process = Def. p is an occurrent that has temporal proper parts and for some time t, p s-depends_on some material entity at t. (axiom label in BFO2 Reference: [083-003])</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">p is a process = Def. p is an occurrent that has temporal proper parts and for some time t, p s-depends_on some material entity at t. (axiom label in BFO2 Reference: [083-003])</obo:IAO_0000115>
         <obo:IAO_0000116 xml:lang="en">BFO 2 Reference: The realm of occurrents is less pervasively marked by the presence of natural units than is the case in the realm of independent continuants. Thus there is here no counterpart of ‘object’. In BFO 1.0 ‘process’ served as such a counterpart. In BFO 2.0 ‘process’ is, rather, the occurrent counterpart of ‘material entity’. Those natural – as contrasted with engineered, which here means: deliberately executed – units which do exist in the realm of occurrents are typically either parasitic on the existence of natural units on the continuant side, or they are fiat in nature. Thus we can count lives; we can count football games; we can count chemical reactions performed in experiments or in chemical manufacturing. We cannot count the processes taking place, for instance, in an episode of insect mating behavior.Even where natural units are identifiable, for example cycles in a cyclical process such as the beating of a heart or an organism’s sleep/wake cycle, the processes in question form a sequence with no discontinuities (temporal gaps) of the sort that we find for instance where billiard balls or zebrafish or planets are separated by clear spatial gaps. Lives of organisms are process units, but they too unfold in a continuous series from other, prior processes such as fertilization, and they unfold in turn in continuous series of post-life processes such as post-mortem decay. Clear examples of boundaries of processes are almost always of the fiat sort (midnight, a time of death as declared in an operating theater or on a death certificate, the initiation of a state of war)</obo:IAO_0000116>
         <rdfs:comment xml:lang="en">An occurrent that has temporal proper parts and for some time t, p s-depends_on some material entity at t.</rdfs:comment>
         <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
@@ -2844,7 +2900,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <obo:IAO_0000112>the mass of this piece of gold.</obo:IAO_0000112>
         <obo:IAO_0000112>the shape of your nose</obo:IAO_0000112>
         <obo:IAO_0000112>the shape of your nostril</obo:IAO_0000112>
-        <obo:IAO_0000600 xml:lang="en">A quality is a specifically dependent continuant that, in contrast to roles and dispositions, does not require any further process in order to be realized. (axiom label in BFO2 Reference: [055-001])</obo:IAO_0000600>
+        <obo:IAO_0000600 xml:lang="en">a quality is a specifically dependent continuant that, in contrast to roles and dispositions, does not require any further process in order to be realized. (axiom label in BFO2 Reference: [055-001])</obo:IAO_0000600>
         <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
         <rdfs:label xml:lang="en">quality</rdfs:label>
     </owl:Class>
@@ -2872,7 +2928,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <obo:IAO_0000112 xml:lang="en">the role of being a doctor</obo:IAO_0000112>
         <obo:IAO_0000112 xml:lang="en">the shape of this hole.</obo:IAO_0000112>
         <obo:IAO_0000112 xml:lang="en">the smell of this portion of mozzarella</obo:IAO_0000112>
-        <obo:IAO_0000115 xml:lang="en">B is a specifically dependent continuant = Def. b is a continuant &amp; there is some independent continuant c which is not a spatial region and which is such that b s-depends_on c at every time t during the course of b’s existence. (axiom label in BFO2 Reference: [050-003])</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">b is a specifically dependent continuant = Def. b is a continuant &amp; there is some independent continuant c which is not a spatial region and which is such that b s-depends_on c at every time t during the course of b’s existence. (axiom label in BFO2 Reference: [050-003])</obo:IAO_0000115>
         <obo:IAO_0000116 xml:lang="en">Specifically dependent continuant doesn&apos;t have a closure axiom because the subclasses don&apos;t necessarily exhaust all possibilites. We&apos;re not sure what else will develop here, but for example there are questions such as what are promises, obligation, etc.</obo:IAO_0000116>
         <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
         <rdfs:label xml:lang="en">specifically dependent continuant</rdfs:label>
@@ -2941,7 +2997,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <obo:IAO_0000112 xml:lang="en">The entries in your database are patterns instantiated as quality instances in your hard drive. The database itself is an aggregate of such patterns. When you create the database you create a particular instance of the generically dependent continuant type database. Each entry in the database is an instance of the generically dependent continuant type IAO: information content entity.</obo:IAO_0000112>
         <obo:IAO_0000112 xml:lang="en">the pdf file on your laptop, the pdf file that is a copy thereof on my laptop</obo:IAO_0000112>
         <obo:IAO_0000112 xml:lang="en">the sequence of this protein molecule; the sequence that is a copy thereof in that protein molecule.</obo:IAO_0000112>
-        <obo:IAO_0000115 xml:lang="en">B is a generically dependent continuant = Def. b is a continuant that g-depends_on one or more other entities. (axiom label in BFO2 Reference: [074-001])</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">b is a generically dependent continuant = Def. b is a continuant that g-depends_on one or more other entities. (axiom label in BFO2 Reference: [074-001])</obo:IAO_0000115>
         <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
         <rdfs:label xml:lang="en">generically dependent continuant</rdfs:label>
     </owl:Class>
@@ -3252,8 +3308,8 @@ Previous. An information content entity is a non-realizable information entity t
         <obo:IAO_0000115 xml:lang="en">A plan specification which describes the inputs and output of mathematical functions as well as workflow of execution for achieving an predefined objective. Algorithms are realized usually by means of implementation as computer programs for execution by automata.</obo:IAO_0000115>
         <obo:IAO_0000117 xml:lang="en">Philippe Rocca-Serra</obo:IAO_0000117>
         <obo:IAO_0000117 xml:lang="en">PlanAndPlannedProcess Branch</obo:IAO_0000117>
-        <obo:IAO_0000119>OBI_0000270</obo:IAO_0000119>
         <obo:IAO_0000119 xml:lang="en">adapted from discussion on OBI list (Matthew Pocock, Christian Cocos, Alan Ruttenberg)</obo:IAO_0000119>
+        <obo:IAO_0000119>OBI_0000270</obo:IAO_0000119>
         <rdfs:label xml:lang="en">algorithm</rdfs:label>
     </owl:Class>
     
@@ -3297,9 +3353,9 @@ whole sentence is deleted.</obo:IAO_0000116>
         <obo:IAO_0000117 xml:lang="en">person:Allyson Lister</obo:IAO_0000117>
         <obo:IAO_0000117 xml:lang="en">person:Chris Stoeckert</obo:IAO_0000117>
         <obo:IAO_0000118 xml:lang="en">data set</obo:IAO_0000118>
-        <obo:IAO_0000119>OBI_0000042</obo:IAO_0000119>
         <obo:IAO_0000119 xml:lang="en">OBI_0000042</obo:IAO_0000119>
         <obo:IAO_0000119 xml:lang="en">group:OBI</obo:IAO_0000119>
+        <obo:IAO_0000119>OBI_0000042</obo:IAO_0000119>
         <obo:IAO_0000412>http://purl.obolibrary.org/obo/apollo_sv/v4.1.1./apollo_sv.owl</obo:IAO_0000412>
         <apollo_sv:APOLLO_SV_0000040>dataSets</apollo_sv:APOLLO_SV_0000040>
         <rdfs:label xml:lang="en">homogenous data collection</rdfs:label>
@@ -3443,7 +3499,7 @@ Request that IAO either clarify these or change definitions not to use them</rdf
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/IDO_0000509"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/PCO_0000001"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A quality that inheres in an organism population and is the number of organisms in the population that have antibody specific for an infectious agent in their serum at a specified time.</obo:IAO_0000115>
@@ -3453,16 +3509,6 @@ Request that IAO either clarify these or change definitions not to use them</rdf
         <rdfs:comment>Prevalence is sometimes defined as a proportion with total population size in the denominator.  A particular instance of infectious
 agent seroprevalence will depend on a type of infectious agent and a population.  Actual measures of seroprevalence are based only on tested individuals and usually specify a geographic location.  Other constraints may include population demographics.</rdfs:comment>
         <rdfs:label xml:lang="en">infectious agent seroprevalence</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/IDO_0000509 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/IDO_0000509">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000027"/>
-        <obo:IAO_0000115 xml:lang="en">An aggregate of organisms of the same Species.</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">organism population</rdfs:label>
     </owl:Class>
     
 
@@ -5652,7 +5698,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
     <!-- http://purl.obolibrary.org/obo/SO_0001260 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/SO_0001260">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000027"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000031"/>
         <obo:IAO_0000115 xml:lang="en">A collection of discontinuous sequences.</obo:IAO_0000115>
         <obo:IAO_0000412>http://purl.obolibrary.org/obo/so/2021-11-22/so.owl</obo:IAO_0000412>
         <oboInOwl:hasDbXref>SO:ke</oboInOwl:hasDbXref>
@@ -5669,10 +5715,10 @@ agent seroprevalence will depend on a type of infectious agent and a population.
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/STATO_0000107">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas157"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000428"/>
-        <obo:IAO_0000115 xml:lang="en">A statistical model is an information content entity which is a formalization of relationships between variables in the form of mathematical equations. A statistical model describes how one or more random variables are related to one or more other variables. The model is statistical as the variables are not deterministically but stochastically related.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">a statistical model is an information content entity which is a formalization of relationships between variables in the form of mathematical equations. A statistical model describes how one or more random variables are related to one or more other variables. The model is statistical as the variables are not deterministically but stochastically related.</obo:IAO_0000115>
         <obo:IAO_0000117 xml:lang="en">Alejandra Gonzalez-Beltran</obo:IAO_0000117>
-        <obo:IAO_0000117>Orlaith Burke</obo:IAO_0000117>
         <obo:IAO_0000117 xml:lang="en">Philippe Rocca-Serra</obo:IAO_0000117>
+        <obo:IAO_0000117>Orlaith Burke</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">adapted from Wikipedia:
 http://en.wikipedia.org/wiki/Statistical_model
 
@@ -5688,7 +5734,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/STATO_0000530">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/STATO_0000107"/>
-        <obo:IAO_0000115 xml:lang="en">A Bayesian model is a statistical model where inference is based on using Bayes theorem to obtain a posterior distribution for a quantity (or quantities) of interest for some model (such as parameter values) based on some prior distribution for the relevant unknown parameters and the likelihood from the model.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">a Bayesian model is a statistical model where inference is based on using Bayes theorem to obtain a posterior distribution for a quantity (or quantities) of interest for some model (such as parameter values) based on some prior distribution for the relevant unknown parameters and the likelihood from the model.</obo:IAO_0000115>
         <rdfs:label xml:lang="en">bayesian model</rdfs:label>
     </owl:Class>
     
@@ -5876,7 +5922,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/VO_0000590">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/COB_0000035"/>
-        <obo:IAO_0000115 xml:lang="en">Vaccine preparation is a manufacturing process to produce a vaccine.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">vaccine preparation is a manufacturing process to produce a vaccine.</obo:IAO_0000115>
         <rdfs:label xml:lang="en">vaccine preparation</rdfs:label>
     </owl:Class>
     
@@ -7781,5 +7827,5 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
 
 
-<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+<!-- Generated by the OWL API (version 4.5.25) https://github.com/owlcs/owlapi -->
 
