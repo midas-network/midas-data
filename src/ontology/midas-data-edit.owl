@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
-<rdf:RDF xmlns="http://midasnetwork.us/ontology/midas-data.owl#"
-     xml:base="http://midasnetwork.us/ontology/midas-data.owl"
+<rdf:RDF xmlns="http://midasnetwork.us/ontology/"
+     xml:base="http://midasnetwork.us/ontology/"
      xmlns:dc="http://purl.org/dc/elements/1.1/"
      xmlns:obo="http://purl.obolibrary.org/obo/"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
@@ -10,8 +10,10 @@
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
      xmlns:foaf="http://xmlns.com/foaf/0.1/"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:protege="http://protege.stanford.edu/plugins/owl/protege#"
+     xmlns:datasets="http://w3id.org/midas-metadata/"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
      xmlns:apollo_sv="http://purl.obolibrary.org/obo/apollo_sv.owl/">
     <owl:Ontology rdf:about="http://midasnetwork.us/ontology/midas-data.owl">
@@ -3308,8 +3310,8 @@ Previous. An information content entity is a non-realizable information entity t
         <obo:IAO_0000115 xml:lang="en">A plan specification which describes the inputs and output of mathematical functions as well as workflow of execution for achieving an predefined objective. Algorithms are realized usually by means of implementation as computer programs for execution by automata.</obo:IAO_0000115>
         <obo:IAO_0000117 xml:lang="en">Philippe Rocca-Serra</obo:IAO_0000117>
         <obo:IAO_0000117 xml:lang="en">PlanAndPlannedProcess Branch</obo:IAO_0000117>
-        <obo:IAO_0000119 xml:lang="en">adapted from discussion on OBI list (Matthew Pocock, Christian Cocos, Alan Ruttenberg)</obo:IAO_0000119>
         <obo:IAO_0000119>OBI_0000270</obo:IAO_0000119>
+        <obo:IAO_0000119 xml:lang="en">adapted from discussion on OBI list (Matthew Pocock, Christian Cocos, Alan Ruttenberg)</obo:IAO_0000119>
         <rdfs:label xml:lang="en">algorithm</rdfs:label>
     </owl:Class>
     
@@ -3353,9 +3355,9 @@ whole sentence is deleted.</obo:IAO_0000116>
         <obo:IAO_0000117 xml:lang="en">person:Allyson Lister</obo:IAO_0000117>
         <obo:IAO_0000117 xml:lang="en">person:Chris Stoeckert</obo:IAO_0000117>
         <obo:IAO_0000118 xml:lang="en">data set</obo:IAO_0000118>
+        <obo:IAO_0000119>OBI_0000042</obo:IAO_0000119>
         <obo:IAO_0000119 xml:lang="en">OBI_0000042</obo:IAO_0000119>
         <obo:IAO_0000119 xml:lang="en">group:OBI</obo:IAO_0000119>
-        <obo:IAO_0000119>OBI_0000042</obo:IAO_0000119>
         <obo:IAO_0000412>http://purl.obolibrary.org/obo/apollo_sv/v4.1.1./apollo_sv.owl</obo:IAO_0000412>
         <apollo_sv:APOLLO_SV_0000040>dataSets</apollo_sv:APOLLO_SV_0000040>
         <rdfs:label xml:lang="en">homogenous data collection</rdfs:label>
@@ -5717,8 +5719,8 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000428"/>
         <obo:IAO_0000115 xml:lang="en">a statistical model is an information content entity which is a formalization of relationships between variables in the form of mathematical equations. A statistical model describes how one or more random variables are related to one or more other variables. The model is statistical as the variables are not deterministically but stochastically related.</obo:IAO_0000115>
         <obo:IAO_0000117 xml:lang="en">Alejandra Gonzalez-Beltran</obo:IAO_0000117>
-        <obo:IAO_0000117 xml:lang="en">Philippe Rocca-Serra</obo:IAO_0000117>
         <obo:IAO_0000117>Orlaith Burke</obo:IAO_0000117>
+        <obo:IAO_0000117 xml:lang="en">Philippe Rocca-Serra</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">adapted from Wikipedia:
 http://en.wikipedia.org/wiki/Statistical_model
 
@@ -5932,7 +5934,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas0">
         <obo:IAO_0000115 xml:lang="en">A medical diagnosis associated with a given outbreak or dataset related to that outbreak. Usually will refer to an ICD, NCIT, UMLS, or similar code.</obo:IAO_0000115>
-        <rdfs:comment></rdfs:comment>
+        <rdfs:comment xml:lang="en">Obsoleted without replacement.</rdfs:comment>
         <rdfs:label xml:lang="en">obsolete diagnosis</rdfs:label>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
@@ -5964,6 +5966,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas10">
         <obo:IAO_0000115 xml:lang="en">An information content entity that broadly categorizes the kinds of entries that might be annotated with this ontology.</obo:IAO_0000115>
+        <rdfs:comment xml:lang="en">Obsoleted after July 2026. The kind of digital object is now recorded with the Dublin Core property dc:type (http://purl.org/dc/elements/1.1/type); its values are the classes for each kind, such as catalog, dashboard, repository, educational resource, software and data collection.</rdfs:comment>
         <rdfs:label xml:lang="en">obsolete digital object type</rdfs:label>
         <rdfs:seeAlso rdf:resource="http://purl.org/dc/elements/1.1/type"/>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
@@ -6091,6 +6094,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas110">
         <obo:IAO_0000115 xml:lang="en">Decision support systems (DSS) utilize technology to aid in the prevention, detection, and response to infectious disease</obo:IAO_0000115>
+        <rdfs:comment xml:lang="en">Obsoleted without replacement.</rdfs:comment>
         <rdfs:label xml:lang="en">obsolete Decision Support Systems</rdfs:label>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
@@ -6355,8 +6359,8 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas13">
         <obo:IAO_0000115 xml:lang="en">Code that allows users to change input and obtain modified output (interactive)</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">link to some external entity?</obo:IAO_0000116>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000010"/>
-        <rdfs:comment>link to some external entity?</rdfs:comment>
         <rdfs:label xml:lang="en">obsolete Software</rdfs:label>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
@@ -6515,8 +6519,9 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas14">
         <obo:IAO_0000115 xml:lang="en">A collection of data presented in a formatted and defined manner, along with metadata enabling interpretation of that data. Might be one of the elements in a catalog or repository</obo:IAO_0000115>
-        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
-        <rdfs:comment>is there some existing external definition to tie this to?</rdfs:comment>
+        <obo:IAO_0000116 xml:lang="en">is there some existing external definition to tie this to?</obo:IAO_0000116>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/IAO_0001000"/>
+        <oboInOwl:consider rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
         <rdfs:label xml:lang="en">obsolete Dataset</rdfs:label>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
@@ -6776,6 +6781,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas16">
         <obo:IAO_0000115 xml:lang="en">An algorithm that specifies the method or type of model used to achieve a modeling purpose.</obo:IAO_0000115>
+        <oboInOwl:consider rdf:resource="http://purl.obolibrary.org/obo/IAO_0000064"/>
         <rdfs:label xml:lang="en">obsolete modeling method</rdfs:label>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
@@ -6878,6 +6884,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas2">
         <obo:IAO_0000115 xml:lang="en">The subject of the digital object - what it is about.</obo:IAO_0000115>
         <rdfs:label xml:lang="en">obsolete topic</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://purl.org/dc/elements/1.1/subject"/>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
     
@@ -7359,6 +7366,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas61">
         <obo:IAO_0000115 xml:lang="en">Places where outbreaks are transmitted.</obo:IAO_0000115>
+        <rdfs:comment xml:lang="en">Obsoleted without replacement.</rdfs:comment>
         <rdfs:label xml:lang="en">obsolete Transmission settings</rdfs:label>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
@@ -7529,6 +7537,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas76">
         <obo:IAO_0000115 xml:lang="en">Groups of people relevant to specific locations - schools, nursing homes, prisons, etc.</obo:IAO_0000115>
+        <rdfs:comment xml:lang="en">Obsoleted without replacement.</rdfs:comment>
         <rdfs:label xml:lang="en">obsolete location-specific</rdfs:label>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
@@ -7582,6 +7591,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas80">
         <obo:IAO_0000115 xml:lang="en">data about high-risk areas, and places where transmission is likely to happen.</obo:IAO_0000115>
+        <rdfs:comment xml:lang="en">Obsoleted without replacement.</rdfs:comment>
         <rdfs:label xml:lang="en">obsolete Transmission settings</rdfs:label>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
@@ -7827,5 +7837,5 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
 
 
-<!-- Generated by the OWL API (version 4.5.25) https://github.com/owlcs/owlapi -->
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
 
