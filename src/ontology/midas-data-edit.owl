@@ -21,7 +21,7 @@
         <owl:imports rdf:resource="http://midasnetwork.us/ontology/imports/mondo_import.owl"/>
         <owl:imports rdf:resource="http://midasnetwork.us/ontology/imports/ncbitaxon_import.owl"/>
         <owl:imports rdf:resource="http://midasnetwork.us/ontology/imports/ncit_import.owl"/>
-        <dc:creator xml:lang="en">MIDAS Coordination Center</dc:creator>
+        <terms:creator xml:lang="en">MIDAS Coordination Center</terms:creator>
         <terms:description xml:lang="en">An ontology for describing resources in the MIDAS (Models of Infectious Disease Agent Study) Catalog, covering biological scale, artifact type, modeling topics and other topics of interest.</terms:description>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <terms:title xml:lang="en">MIDAS Ontology</terms:title>
@@ -181,23 +181,19 @@
 
     <!-- http://purl.org/dc/elements/1.1/contributor -->
 
-    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/contributor"/>
-    
-
-
-    <!-- http://purl.org/dc/elements/1.1/creator -->
-
-    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/creator">
-        <obo:IAO_0000115 xml:lang="en">An entity primarily responsible for making the resource.</obo:IAO_0000115>
-        <rdfs:comment xml:lang="en">Examples of a Creator include a person, an organization, or a service. Typically, the name of a Creator should be used to indicate the entity.</rdfs:comment>
-        <rdfs:label xml:lang="en">Creator</rdfs:label>
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/contributor">
+        <obo:IAO_0000115 xml:lang="en">An entity responsible for making contributions to the resource.</obo:IAO_0000115>
+        <rdfs:comment xml:lang="en">An entity responsible for making contributions to the resource.</rdfs:comment>
+        <rdfs:label xml:lang="en">Contributor</rdfs:label>
     </owl:AnnotationProperty>
     
 
 
     <!-- http://purl.org/dc/elements/1.1/date -->
 
-    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/date"/>
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/date">
+        <rdfs:label xml:lang="en">Date</rdfs:label>
+    </owl:AnnotationProperty>
     
 
 
@@ -206,26 +202,41 @@
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/type">
         <obo:IAO_0000115 xml:lang="en">The nature or genre of the resource.</obo:IAO_0000115>
         <rdfs:comment xml:lang="en">Recommended practice is to use a controlled vocabulary such as the DCMI Type Vocabulary [DCMI-TYPE]. To describe the file format, physical medium, or dimensions of the resource, use the Format element.</rdfs:comment>
-        <rdfs:label xml:lang="en">dc:type</rdfs:label>
+        <rdfs:label xml:lang="en">Type</rdfs:label>
     </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+    <rdf:Description rdf:about="http://purl.org/dc/terms/creator">
+        <obo:IAO_0000115 xml:lang="en">An entity responsible for making the resource.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Creator</rdfs:label>
+    </rdf:Description>
     
 
 
     <!-- http://purl.org/dc/terms/description -->
 
-    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description">
+        <rdfs:label xml:lang="en">Description</rdfs:label>
+    </owl:AnnotationProperty>
     
 
 
     <!-- http://purl.org/dc/terms/license -->
 
-    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license">
+        <rdfs:label xml:lang="en">License</rdfs:label>
+    </owl:AnnotationProperty>
     
 
 
     <!-- http://purl.org/dc/terms/title -->
 
-    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title">
+        <rdfs:label xml:lang="en">Title</rdfs:label>
+    </owl:AnnotationProperty>
     
 
 
@@ -240,7 +251,9 @@
 
     <!-- http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym -->
 
-    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym"/>
+    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym">
+        <rdfs:label>has_broad_synonym</rdfs:label>
+    </owl:AnnotationProperty>
     
 
 
@@ -290,7 +303,9 @@
 
     <!-- http://www.geneontology.org/formats/oboInOwl#source -->
 
-    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#source"/>
+    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#source">
+        <rdfs:label xml:lang="en">source</rdfs:label>
+    </owl:AnnotationProperty>
     
 
 

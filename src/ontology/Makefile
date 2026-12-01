@@ -98,9 +98,9 @@ $(eval $(call mirror_ontology,ncit,ncit.owl))
 
 # Create the imports
 $(eval $(call create_import,mondo,http://purl.obolibrary.org/obo/MONDO_,false,$(IMPORTDIR)/remove_listeriosis_vbd.ru))
-$(eval $(call create_import,apollo-sv,http://purl.obolibrary.org/obo/APOLLO_SV_,true))
-$(eval $(call create_import,ncbitaxon,http://purl.obolibrary.org/obo/NCBITaxon_,true))
-$(eval $(call create_import,ncit,http://purl.obolibrary.org/obo/NCIT_,true))
+$(eval $(call create_import,apollo-sv,http://purl.obolibrary.org/obo/APOLLO_SV_,false))
+$(eval $(call create_import,ncbitaxon,http://purl.obolibrary.org/obo/NCBITaxon_,false))
+$(eval $(call create_import,ncit,http://purl.obolibrary.org/obo/NCIT_,false))
 
 midas-data.owl: $(SRC) $(IMPORTS) $(MIRRORS) $(IMPORTDIR)/add-defined-by.ru | build/robot.jar
 	@echo "-- Creating MIDAS data ontology in $(realpath .) --"
