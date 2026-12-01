@@ -6019,7 +6019,8 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas04">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that consists of expertise-driven estimates from epidemiologists, modelers or others with domain knowledge.</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">expert assessment / opinion</rdfs:label>
+        <oboInOwl:hasExactSynonym xml:lang="en">expert opinion</oboInOwl:hasExactSynonym>
+        <rdfs:label xml:lang="en">expert assessment</rdfs:label>
     </owl:Class>
     
 
@@ -6137,6 +6138,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas109">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
         <obo:IAO_0000115 xml:lang="en">A data set that is about variability or diversity within a population that can influence their health outcomes, risk factors, and response to interventions.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">The release of July 2026 named the variability itself (&apos;Health Heterogeneity&apos;). The term now denotes the data sets about it.</obo:IAO_0000116>
         <rdfs:label xml:lang="en">health heterogeneity data set</rdfs:label>
     </owl:Class>
     
@@ -6225,7 +6227,8 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas116">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000189"/>
         <obo:IAO_0000115 xml:lang="en">A census about personal protective equipment supplies (masks, gloves, gowns, shields, boots, etc.) in a particular geographical region.</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">census of PPE supplies</rdfs:label>
+        <oboInOwl:hasExactSynonym xml:lang="en">census of PPE supplies</oboInOwl:hasExactSynonym>
+        <rdfs:label xml:lang="en">census of personal protective equipment supplies</rdfs:label>
     </owl:Class>
     
 
@@ -6936,6 +6939,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A count of emergency department visits that occurred in a population in a given temporal region.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">The release of July 2026 defined this term as a data set about emergency department visits (&apos;emergency department visit dataset&apos;). It now denotes the count those data sets contain, following the Apollo-SV count pattern.</obo:IAO_0000116>
         <rdfs:label xml:lang="en">count of emergency department visits in a population</rdfs:label>
     </owl:Class>
     
@@ -7147,7 +7151,8 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas35">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas43"/>
         <obo:IAO_0000115 xml:lang="en">A socio-economic impact data set that is about the impact of an outbreak on humanitarian efforts.</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">aid/response data set</rdfs:label>
+        <oboInOwl:hasExactSynonym xml:lang="en">aid/response data set</oboInOwl:hasExactSynonym>
+        <rdfs:label xml:lang="en">humanitarian aid and response data set</rdfs:label>
     </owl:Class>
     
 
@@ -7212,6 +7217,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas40">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas157"/>
         <obo:IAO_0000115 xml:lang="en">A mathematical model that divides a population into compartments, such as susceptible, infected and recovered (SIR), or any of the many variants of this basic framework.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">The release of July 2026 defined this term as &apos;Forecasts based on SIR (Susceptible, Infected, Recovered) models or any of the many variants of this basic framework&apos;. The term has always been used for the models themselves, which the current definition states.</obo:IAO_0000116>
         <rdfs:label xml:lang="en">compartmental model</rdfs:label>
     </owl:Class>
     
@@ -7244,6 +7250,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas43">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
         <obo:IAO_0000115 xml:lang="en">A data set including data about social, economic, and/or mental health impact.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">The release of July 2026 named the impacts themselves (&apos;socio-economic impacts&apos;). The term now denotes the data sets about them.</obo:IAO_0000116>
         <rdfs:label xml:lang="en">socio-economic impact data set</rdfs:label>
     </owl:Class>
     
@@ -7435,6 +7442,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas6">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that describes a feature of a model or modeling study.</obo:IAO_0000115>
+        <obo:IAO_0000116>The release of July 2026 defined this term as &apos;Descriptors of the behavior of an outbreak&apos;. The current definition states what the term groups: features of a model or modeling study.</obo:IAO_0000116>
         <oboInOwl:hasExactSynonym xml:lang="en">modeling</oboInOwl:hasExactSynonym>
         <rdfs:label xml:lang="en">modeling feature</rdfs:label>
     </owl:Class>
