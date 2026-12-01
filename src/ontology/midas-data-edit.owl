@@ -7026,7 +7026,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas19 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas19">
-        <obo:IAO_0000115 xml:lang="en">data on occurrences of different pathogen species, strains, clades, or variants</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Data on occurrences of different pathogen species, strains, clades, or variants.</obo:IAO_0000115>
         <oboInOwl:consider rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000497"/>
         <oboInOwl:consider rdf:resource="http://purl.obolibrary.org/obo/NCIT_C14419"/>
         <oboInOwl:consider rdf:resource="http://w3id.org/midas-metadata/midas145"/>
@@ -7792,7 +7792,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas80 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas80">
-        <obo:IAO_0000115 xml:lang="en">data about high-risk areas, and places where transmission is likely to happen.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">Data about high-risk areas, and places where transmission is likely to happen.</obo:IAO_0000115>
         <rdfs:comment xml:lang="en">Obsoleted without replacement.</rdfs:comment>
         <rdfs:label xml:lang="en">obsolete Transmission settings</rdfs:label>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
