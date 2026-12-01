@@ -44,7 +44,7 @@ RELEASE_ASSETS = midas-data.owl
 RELEASEDIR = ../..
 MIRRORDIR = mirror
 IMPORTDIR = imports
-ANNOTATION_PROPERTIES = IAO:0000115 rdfs:label  dc:creator dc:date IAO:0000111 IAO:0000112 IAO:0000117 rdfs:comment IAO:0000118 IAO:0000412 IAO:0000600 http://purl.obolibrary.org/obo/apollo_sv.owl/APOLLO_SV_0000040
+ANNOTATION_PROPERTIES = IAO:0000115 rdfs:label  rdfs:isDefinedBy dc:creator dc:date IAO:0000111 IAO:0000112 IAO:0000117 rdfs:comment IAO:0000118 IAO:0000412 IAO:0000600 http://purl.obolibrary.org/obo/apollo_sv.owl/APOLLO_SV_0000040
 IMPORTS = $(IMPORTDIR)/apollo-sv_import.owl $(IMPORTDIR)/ncbitaxon_import.owl $(IMPORTDIR)/mondo_import.owl $(IMPORTDIR)/ncit_import.owl
 MIRRORS = $(MIRRORDIR)/apollo-sv.owl $(MIRRORDIR)/ncbitaxon.owl $(MIRRORDIR)/mondo.owl $(MIRRORDIR)/ncit.owl
 
@@ -102,9 +102,10 @@ $(eval $(call create_import,apollo-sv,http://purl.obolibrary.org/obo/APOLLO_SV_,
 $(eval $(call create_import,ncbitaxon,http://purl.obolibrary.org/obo/NCBITaxon_,true))
 $(eval $(call create_import,ncit,http://purl.obolibrary.org/obo/NCIT_,true))
 
-midas-data.owl: $(SRC) $(IMPORTS) $(MIRRORS) | build/robot.jar
+midas-data.owl: $(SRC) $(IMPORTS) $(MIRRORS) $(IMPORTDIR)/add-defined-by.ru | build/robot.jar
 	@echo "-- Creating MIDAS data ontology in $(realpath .) --"
 	$(ROBOT) merge --input $< $(patsubst %, --input %, $(IMPORTS)) \
+	query --update $(IMPORTDIR)/add-defined-by.ru \
 	reason --reasoner HermiT --equivalent-classes-allowed none \
 	annotate \
 	--ontology-iri "$(MIDAS)/midas-data.owl" \
