@@ -142,6 +142,16 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/IAO_0000589 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000589">
+        <obo:IAO_0000115>An alternative name for a class or property which is unique across the OBO Foundry.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">molecular biological scale</obo:IAO_0000589>
+        <rdfs:label xml:lang="en">OBO foundry unique label</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/IAO_0000600 -->
 
     <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000600">
@@ -6137,6 +6147,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas11">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that is a collection of links to other items, often found in external repositories. No claims are made as to the format or consistency of the items associated with those links.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">resource catalog</obo:IAO_0000589>
         <rdfs:label xml:lang="en">catalog</rdfs:label>
     </owl:Class>
     
@@ -6275,6 +6286,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas12">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that is an interactive display, usually in the form of a web page, that provides a summary of the current state of some dataset, usually from multiple perspectives. May include both counts and forecasts.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">interactive dashboard</obo:IAO_0000589>
         <rdfs:label xml:lang="en">dashboard</rdfs:label>
     </owl:Class>
     
@@ -6934,6 +6946,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas18">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas15"/>
         <obo:IAO_0000115 xml:lang="en">A modeling purpose of projecting outbreak behavior into some future time, determined relative to a defined starting point. Might include retrospective projections or projections for current activity (known as &quot;nowcasting&quot;).</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">forecasting modeling purpose</obo:IAO_0000589>
         <rdfs:label xml:lang="en">forecasting</rdfs:label>
     </owl:Class>
     
@@ -7101,6 +7114,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas32">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that is a collection of information in various types of structured or unstructured formats.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">information repository</obo:IAO_0000589>
         <rdfs:label xml:lang="en">repository</rdfs:label>
     </owl:Class>
     
@@ -7175,6 +7189,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas39">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas48"/>
         <obo:IAO_0000115 xml:lang="en">A modeling characteristic describing a model that incorporates randomness, such that running it multiple times with the same initial conditions and parameters can produce different outputs.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">stochastic model characteristic</obo:IAO_0000589>
         <rdfs:label xml:lang="en">stochastic</rdfs:label>
     </owl:Class>
     
@@ -7218,6 +7233,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas42">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas48"/>
         <obo:IAO_0000115 xml:lang="en">A modeling characteristic describing a model whose output is fully determined by its initial conditions and parameters, producing the same result every time it is run with the same inputs.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">deterministic model characteristic</obo:IAO_0000589>
         <rdfs:label xml:lang="en">deterministic</rdfs:label>
     </owl:Class>
     
@@ -7271,6 +7287,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas47">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000064"/>
         <obo:IAO_0000115 xml:lang="en">An algorithm that identifies parameters that can be used to recreate the measured history of an outbreak, with the intent of using those parameter values to inform projections.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">calibration algorithm</obo:IAO_0000589>
         <rdfs:comment xml:lang="en">Use for the method of fitting parameters so the model reproduces observed data, usually before projecting. For studies whose goal is the parameter values themselves, see parameter estimation.</rdfs:comment>
         <rdfs:label xml:lang="en">calibration</rdfs:label>
     </owl:Class>
@@ -7537,6 +7554,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas7">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas11"/>
         <obo:IAO_0000115 xml:lang="en">A catalog of items from the research literature, or derived from it.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">literature catalog</obo:IAO_0000589>
         <rdfs:label xml:lang="en">literature</rdfs:label>
     </owl:Class>
     
@@ -7655,6 +7673,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas8">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas5"/>
         <obo:IAO_0000115 xml:lang="en">A biological scale referring to sequence level, including genomics, microbiomics, proteomics, etc.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">molecular biological scale</obo:IAO_0000589>
         <rdfs:label xml:lang="en">molecular</rdfs:label>
     </owl:Class>
     
@@ -7794,6 +7813,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas9">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas5"/>
         <obo:IAO_0000115 xml:lang="en">A biological scale corresponding to entire populations or subpopulations, which may be limited in place or time.</obo:IAO_0000115>
+        <obo:IAO_0000589 xml:lang="en">population biological scale</obo:IAO_0000589>
         <rdfs:label xml:lang="en">population</rdfs:label>
     </owl:Class>
     
