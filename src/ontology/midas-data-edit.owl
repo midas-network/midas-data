@@ -6008,6 +6008,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas03">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that specifies the level of detail of a location, such as ADMIN0, ADMIN1, country or state (several levels can apply).</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:comment xml:lang="en">The allowed values (e.g. country, ADMIN1) are maintained in the MIDAS Catalog. They are based on GeoNames feature classes, such as &quot;Dependent political entity&quot; or &quot;First-order administrative division&quot;, plus common terms (e.g. from https://en.wikipedia.org/wiki/Administrative_division) to help with data entry.</rdfs:comment>
         <rdfs:label xml:lang="en">geographical resolution</rdfs:label>
     </owl:Class>
@@ -6019,6 +6020,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas04">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that consists of expertise-driven estimates from epidemiologists, modelers or others with domain knowledge.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <oboInOwl:hasExactSynonym xml:lang="en">expert opinion</oboInOwl:hasExactSynonym>
         <rdfs:label xml:lang="en">expert assessment</rdfs:label>
     </owl:Class>
@@ -6042,6 +6044,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas100">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000627"/>
         <obo:IAO_0000115 xml:lang="en">A count of hospital stays in a population that is the magnitude of the peak of incident hospitalizations during a proper occurrent part of a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">peak hospitalization count</rdfs:label>
     </owl:Class>
     
@@ -6052,6 +6055,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas101">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0302867"/>
         <obo:IAO_0000115 xml:lang="en">A predicted data item that is the cumulative probability of the incident hospitalization peak occurring during a proper occurrent part of a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">peak hospitalization time cumulative distribution</rdfs:label>
     </owl:Class>
     
@@ -6062,6 +6066,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas102">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D004813"/>
         <obo:IAO_0000115 xml:lang="en">An interdisciplinary area of epidemiology that focuses on developing and using computer models to understand and control the spatiotemporal diffusion of disease through populations.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">From Computational Epidemiology – Communications of the ACM. 2013. https://cacm.acm.org/research/computational-epidemiology/.</obo:IAO_0000119>
         <rdfs:label xml:lang="en">computational epidemiology</rdfs:label>
     </owl:Class>
@@ -6084,6 +6089,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas104">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D004813"/>
         <obo:IAO_0000115 xml:lang="en">An interdisciplinary field to improve the implementation of models and critical data analyses in epidemic response.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">From Rivers, Caitlin, Jean-Paul Chretien, Steven Riley, et al. 2019. “Using ‘Outbreak Science’ to Strengthen the Use of Models during Epidemics.” Nature Communications 10 (1). https://doi.org/10.1038/s41467-019-11067-2.</obo:IAO_0000119>
         <rdfs:label xml:lang="en">outbreak science</rdfs:label>
     </owl:Class>
@@ -6095,6 +6101,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas105">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D004463"/>
         <obo:IAO_0000115 xml:lang="en">An area of ecology that studies how parasites interact with their environment, including their hosts, other parasites and the surrounding ecosystem.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">parasite ecology</rdfs:label>
     </owl:Class>
     
@@ -6105,6 +6112,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas106">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D005075"/>
         <obo:IAO_0000115 xml:lang="en">A biological evolution that consists of the genetic changes occurring within a pathogen population over time.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">pathogen evolution</rdfs:label>
     </owl:Class>
     
@@ -6116,6 +6124,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D002965"/>
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D010802"/>
         <obo:IAO_0000115 xml:lang="en">A field of study that refers to the reconstruction of epidemiological and immunological processes from the shape of phylogenetic tree relating infections.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">From Ferreira, Roux-Cil, Connor Chato, Laura Muñoz Baena, et al. 2024. “Chapter 130 - Molecular Epidemiology of Viral Infections.” In Molecular Medical Microbiology (Third Edition), edited by Yi-Wei Tang, Musa Y. Hindiyeh, Dongyou Liu, Andrew Sails, Paul Spearman, and Jing-Ren Zhang. Academic Press. https://doi.org/10.1016/B978-0-12-818619-0.00137-4.</obo:IAO_0000119>
         <rdfs:label xml:lang="en">phylodynamics</rdfs:label>
     </owl:Class>
@@ -6127,6 +6136,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas108">
         <rdfs:subClassOf rdf:resource="http://id.nlm.nih.gov/mesh/D003142"/>
         <obo:IAO_0000115 xml:lang="en">A communication that is the practice of informing about, and raising awareness of, science-related topics, and of engaging audiences that include, at least in part, people from outside the science community.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">From Europe, Science. n.d. “Science Communication.” Science Europe. Accessed July 25, 2025. https://scienceeurope.org/our-priorities/science-communication/.</obo:IAO_0000119>
         <rdfs:label xml:lang="en">science communication</rdfs:label>
     </owl:Class>
@@ -6139,6 +6149,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
         <obo:IAO_0000115 xml:lang="en">A data set that is about variability or diversity within a population that can influence their health outcomes, risk factors, and response to interventions.</obo:IAO_0000115>
         <obo:IAO_0000116 xml:lang="en">The release of July 2026 named the variability itself (&apos;Health Heterogeneity&apos;). The term now denotes the data sets about it.</obo:IAO_0000116>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">health heterogeneity data set</rdfs:label>
     </owl:Class>
     
@@ -6149,6 +6160,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas11">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that is a collection of links to other items, often found in external repositories. No claims are made as to the format or consistency of the items associated with those links.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000589 xml:lang="en">resource catalog</obo:IAO_0000589>
         <rdfs:label xml:lang="en">catalog</rdfs:label>
     </owl:Class>
@@ -6171,6 +6183,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas111">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/COB_0000035"/>
         <obo:IAO_0000115 xml:lang="en">A planned process that uses various metrics to assess the performance and effectiveness of a model.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">model evaluation</rdfs:label>
     </owl:Class>
     
@@ -6194,6 +6207,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas113">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas115"/>
         <obo:IAO_0000115 xml:lang="en">An antibody treatment against respiratory syncytial virus via the administration of the monoclonal antibody nirsevimab.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">immunization with nirsevimab</rdfs:label>
         <rdfs:seeAlso rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000639"/>
     </owl:Class>
@@ -6205,6 +6219,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas114">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000795"/>
         <obo:IAO_0000115 xml:lang="en">An action specification giving the number of drug administrations possible in a population during a specific time interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">drug administration capacity</rdfs:label>
     </owl:Class>
     
@@ -6215,6 +6230,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas115">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000318"/>
         <obo:IAO_0000115 xml:lang="en">A drug treatment in which antibodies are administered to prevent or treat a disease, such as an infection.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">Adapted from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/antibody-therapy</obo:IAO_0000119>
         <rdfs:comment xml:lang="en">Antibodies are proteins made by the immune system that bind to specific markers on cells or tissues.</rdfs:comment>
         <rdfs:label xml:lang="en">antibody treatment</rdfs:label>
@@ -6227,6 +6243,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas116">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000189"/>
         <obo:IAO_0000115 xml:lang="en">A census about personal protective equipment supplies (masks, gloves, gowns, shields, boots, etc.) in a particular geographical region.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <oboInOwl:hasExactSynonym xml:lang="en">census of PPE supplies</oboInOwl:hasExactSynonym>
         <rdfs:label xml:lang="en">census of personal protective equipment supplies</rdfs:label>
     </owl:Class>
@@ -6259,6 +6276,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A count of antibody administration events that occurred in a population during a temporal region.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">count of antibody administrations in a population</rdfs:label>
     </owl:Class>
     
@@ -6269,6 +6287,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas118">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas117"/>
         <obo:IAO_0000115 xml:lang="en">A count of antibody administrations in a population that is the total number of a given type of antibody administered during a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">cumulative antibody administration count</rdfs:label>
     </owl:Class>
     
@@ -6279,6 +6298,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas119">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas117"/>
         <obo:IAO_0000115 xml:lang="en">A count of antibody administrations in a population that is the number of a given type of antibody administered during a proper occurrent part of a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">incident antibody administration count</rdfs:label>
     </owl:Class>
     
@@ -6289,6 +6309,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas12">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that is an interactive display, usually in the form of a web page, that provides a summary of the current state of some dataset, usually from multiple perspectives. May include both counts and forecasts.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000589 xml:lang="en">interactive dashboard</obo:IAO_0000589>
         <rdfs:label xml:lang="en">dashboard</rdfs:label>
     </owl:Class>
@@ -6321,6 +6342,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A count of drug treatment events that occurred in a population during a temporal region.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">count of drug treatments in a population</rdfs:label>
     </owl:Class>
     
@@ -6331,6 +6353,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas121">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas120"/>
         <obo:IAO_0000115 xml:lang="en">A count of drug treatments in a population that is the total number of a given type of drug treatments administered during a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">cumulative drug treatment count</rdfs:label>
     </owl:Class>
     
@@ -6341,6 +6364,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas122">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas120"/>
         <obo:IAO_0000115 xml:lang="en">A count of drug treatments in a population that is the number of a given type of drug treatments administered during a proper occurrent part of a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">incident drug treatment count</rdfs:label>
     </owl:Class>
     
@@ -6351,6 +6375,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas123">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas124"/>
         <obo:IAO_0000115 xml:lang="en">A personal protective measure control strategy whereby people clean or disinfect their hands to prevent the transmission of diseases via the hands.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">hand hygiene control strategy</rdfs:label>
     </owl:Class>
     
@@ -6361,6 +6386,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas124">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000086"/>
         <obo:IAO_0000115 xml:lang="en">An infectious disease control strategy that has an action specification that is realized in individuals adopting behaviors or equipment that reduce their exposure to or transmission of infectious agents.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">personal protective measure control strategy</rdfs:label>
     </owl:Class>
     
@@ -6371,6 +6397,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas125">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas124"/>
         <obo:IAO_0000115 xml:lang="en">A personal protective measure control strategy in which masks, shields, gloves, gowns, boots, or other equipment are used to provide coverage against infectious agents or environmental hazards.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">personal protective equipment control strategy</rdfs:label>
     </owl:Class>
     
@@ -6381,6 +6408,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas126">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas125"/>
         <obo:IAO_0000115 xml:lang="en">A personal protective equipment control strategy in which face masks are used to provide coverage against infectious agents or environmental hazards.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">protective face mask control strategy</rdfs:label>
     </owl:Class>
     
@@ -6397,6 +6425,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">An infectious disease control strategy that has a media campaign action specification as part.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">media campaign control strategy</rdfs:label>
     </owl:Class>
     
@@ -6407,6 +6436,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas128">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000086"/>
         <obo:IAO_0000115 xml:lang="en">An infectious disease control strategy that has an action specification that is realized in testing organisms to determine infection status.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">testing control strategy</rdfs:label>
     </owl:Class>
     
@@ -6417,6 +6447,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas129">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas21"/>
         <obo:IAO_0000115 xml:lang="en">A census about the number of hospital beds in a particular geographical region.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">hospital bed census</rdfs:label>
     </owl:Class>
     
@@ -6439,6 +6470,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas130">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000189"/>
         <obo:IAO_0000115 xml:lang="en">A control strategy inventory census that counts available tests of one or more similar types.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">census of testing supplies</rdfs:label>
     </owl:Class>
     
@@ -6455,6 +6487,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A data set that is about the behavior of one or more humans.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">individual human behavior data set</rdfs:label>
     </owl:Class>
     
@@ -6471,6 +6504,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A data set that is about the intent of one or more organisms to participate in some future process.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">intent data set</rdfs:label>
     </owl:Class>
     
@@ -6487,6 +6521,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A data set that is about the vaccination intent of one or more organisms in a population.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">vaccination intent data set</rdfs:label>
     </owl:Class>
     
@@ -6503,6 +6538,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A data set that is about the intention to participate in a future vaccination as the recipient of a vaccine or other immunization.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">intent to be vaccinated data set</rdfs:label>
     </owl:Class>
     
@@ -6519,6 +6555,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A data set that is about the intention in a person bearing a guardian role and that is directed at their future participation in an authorization for the vaccination or other immunization of a person under their care and who bears a ward role.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">intent to have a ward vaccinated data set</rdfs:label>
     </owl:Class>
     
@@ -6535,6 +6572,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A data set that is about the intention of organisms to have a ward vaccinated where the guardian is a parent (natural or adoptive) and the ward is a child (natural or adopted) of that parent, and the parent has not otherwise been legally barred from making healthcare decisions for the child.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">intent to have a child vaccinated data set</rdfs:label>
     </owl:Class>
     
@@ -6551,6 +6589,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A data set that is about the intention to participate in a future vaccination as the administrator of a vaccine or other immunization to an organism with an immune system.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">intent to vaccinate data set</rdfs:label>
     </owl:Class>
     
@@ -6567,6 +6606,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A data set that is about one or more clinical trials.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">clinical trial data set</rdfs:label>
     </owl:Class>
     
@@ -6577,6 +6617,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas139">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000624"/>
         <obo:IAO_0000115 xml:lang="en">A count of diagnostic tests that occurred in a population in a given temporal region.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">count of diagnostic tests performed in a population</rdfs:label>
     </owl:Class>
     
@@ -6600,6 +6641,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas140">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas139"/>
         <obo:IAO_0000115 xml:lang="en">A count of diagnostic tests performed in a population that is the total number of diagnostic tests performed during a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">cumulative diagnostic test count</rdfs:label>
     </owl:Class>
     
@@ -6610,6 +6652,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas141">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas139"/>
         <obo:IAO_0000115 xml:lang="en">A count of diagnostic tests performed in a population that is the number of diagnostic tests performed during a proper occurrent part of a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">incident diagnostic test count</rdfs:label>
     </owl:Class>
     
@@ -6620,6 +6663,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas142">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas21"/>
         <obo:IAO_0000115 xml:lang="en">A census about nursing home beds or capacity in a particular geographical region.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">nursing home capacity census</rdfs:label>
     </owl:Class>
     
@@ -6630,6 +6674,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas143">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas21"/>
         <obo:IAO_0000115 xml:lang="en">A census about therapeutics supplies or treatment in a particular geographical region.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">therapeutics census</rdfs:label>
     </owl:Class>
     
@@ -6646,6 +6691,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A data set representing one or more phylogenetic trees.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">phylogenetic tree data set</rdfs:label>
     </owl:Class>
     
@@ -6662,6 +6708,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A data set that is about a collection of genomic sequences.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">sequence data set</rdfs:label>
     </owl:Class>
     
@@ -6678,6 +6725,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A data set that is about infectious agent seroprevalence in a population.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">seroprevalence data set</rdfs:label>
     </owl:Class>
     
@@ -6688,6 +6736,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas147">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
         <obo:IAO_0000115 xml:lang="en">A data set, generated by a model from data and statistical methods, that samples or resembles a real population of organisms through artificially created individuals.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">From The Decision Lab. n.d. “The Decision Lab - Behavioral Science, Applied.” Accessed July 25, 2025. https://thedecisionlab.com/reference-guide/statistics/synthetic-population.</obo:IAO_0000119>
         <oboInOwl:hasExactSynonym xml:lang="en">synthetic population</oboInOwl:hasExactSynonym>
         <rdfs:comment xml:lang="en">By accurately representing a population, it can then be used for various simulations, analyses, and decision-making processes across multiple fields such as public health, urban planning, and social sciences.</rdfs:comment>
@@ -6701,6 +6750,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas148">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
         <obo:IAO_0000115 xml:lang="en">A data set compiling performance data for diagnostic tests for a specific pathogen.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">diagnostic test performance data set</rdfs:label>
     </owl:Class>
     
@@ -6717,6 +6767,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A data set that is about one or multiple specific metrics used to assess the performance or effectiveness of a model.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">modeling evaluation metric data set</rdfs:label>
     </owl:Class>
     
@@ -6727,6 +6778,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas15">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas6"/>
         <obo:IAO_0000115 xml:lang="en">A modeling feature that describes the goal or purpose of a modeling study.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">modeling purpose</rdfs:label>
     </owl:Class>
     
@@ -6737,6 +6789,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas150">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
         <obo:IAO_0000115 xml:lang="en">A data set about environmental material, environmental feature, environmental system, etc.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">http://purl.obolibrary.org/obo/EUPATH_0000587</obo:IAO_0000119>
         <rdfs:label xml:lang="en">environment information data set</rdfs:label>
     </owl:Class>
@@ -6748,6 +6801,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas151">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas150"/>
         <obo:IAO_0000115 xml:lang="en">An environment information dataset about the observed physical and biological cover of the Earth’s land surface including natural features such as vegetation, soils and waterbodies, as well as human-made features such as buildings and roads. Land cover is distinct from land use, which refers to the activities people undertake on a particular land cover type.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119>https://agrovoc.fao.org/browse/agrovoc/en/page/c_37897</obo:IAO_0000119>
         <rdfs:label xml:lang="en">land cover data set</rdfs:label>
     </owl:Class>
@@ -6759,6 +6813,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas152">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas150"/>
         <obo:IAO_0000115 xml:lang="en">An environment information dataset about the activities, arrangements and inputs that people undertake on a particular land cover type to produce, change or maintain it. Land use encompasses a wide range of human activities, from farming and forestry to urban development and infrastructure, and is a key aspect of land management and sustainable development.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119>https://agrovoc.fao.org/browse/agrovoc/en/page/c_4182</obo:IAO_0000119>
         <rdfs:label xml:lang="en">land use data set</rdfs:label>
     </owl:Class>
@@ -6776,6 +6831,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">An infectious disease control strategy action specification that is realized in public communication via television, radio, newspapers, pamphlets, telephone, or other media, intended to influence health or social behaviors.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">media campaign action specification</rdfs:label>
     </owl:Class>
     
@@ -6786,6 +6842,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas154">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas157"/>
         <obo:IAO_0000115 xml:lang="en">A model that represents trait evolution and predicts trait values using phylogeny as a basis.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119>http://edamontology.org/operation_0324</obo:IAO_0000119>
         <rdfs:label xml:lang="en">phylogenetic model</rdfs:label>
     </owl:Class>
@@ -6797,6 +6854,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas155">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas15"/>
         <obo:IAO_0000115 xml:lang="en">A modeling purpose to estimate the probability that one or more adverse event(s) will occur as a result of exposure to an actual or potential hazardous situation or chemical.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119>http://purl.obolibrary.org/obo/NCIT_C15367</obo:IAO_0000119>
         <rdfs:label xml:lang="en">health risk assessment</rdfs:label>
     </owl:Class>
@@ -6808,6 +6866,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas156">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas15"/>
         <obo:IAO_0000115 xml:lang="en">A modeling purpose of using a method to project outbreak trajectories under different assumptions.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">scenario projection</rdfs:label>
     </owl:Class>
     
@@ -6818,6 +6877,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas157">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000064"/>
         <obo:IAO_0000115 xml:lang="en">A model that represents a system, process or phenomenon with mathematical concepts and equations, in order to simulate, analyze or predict its behavior.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">http://purl.obolibrary.org/obo/NCIT_C16870</obo:IAO_0000119>
         <rdfs:label xml:lang="en">mathematical model</rdfs:label>
     </owl:Class>
@@ -6829,6 +6889,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas158">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000594"/>
         <obo:IAO_0000115 xml:lang="en">A software application that combines the outputs of multiple independent models into a single combined projection, typically to improve accuracy and robustness over any individual model.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">ensemble software</rdfs:label>
     </owl:Class>
     
@@ -6839,6 +6900,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas159">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000086"/>
         <obo:IAO_0000115 xml:lang="en">An infectious disease control strategy that has an action specification that is realized in the cancellation of events due to an outbreak.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">event cancellation control strategy</rdfs:label>
     </owl:Class>
     
@@ -6877,6 +6939,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115>A control strategy census that is about event cancellation control strategies implemented in a particular geographical region.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">event cancellation control strategy census</rdfs:label>
     </owl:Class>
     
@@ -6887,6 +6950,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas161">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000086"/>
         <obo:IAO_0000115 xml:lang="en">An infectious disease control strategy focused on preventing, managing, and mitigating health issues in wild animal populations, including disease prevention and public health measures.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">wildlife health control strategy</rdfs:label>
     </owl:Class>
     
@@ -6908,6 +6972,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
         </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000604"/>
         <obo:IAO_0000115 xml:lang="en">A control strategy census that is about wildlife health control strategies implemented in a particular geographical region.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">wildlife health control strategy census</rdfs:label>
     </owl:Class>
     
@@ -6940,6 +7005,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A count of emergency department visits that occurred in a population in a given temporal region.</obo:IAO_0000115>
         <obo:IAO_0000116 xml:lang="en">The release of July 2026 defined this term as a data set about emergency department visits (&apos;emergency department visit dataset&apos;). It now denotes the count those data sets contain, following the Apollo-SV count pattern.</obo:IAO_0000116>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">count of emergency department visits in a population</rdfs:label>
     </owl:Class>
     
@@ -6950,6 +7016,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas18">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas15"/>
         <obo:IAO_0000115 xml:lang="en">A modeling purpose of projecting outbreak behavior into some future time, determined relative to a defined starting point. Might include retrospective projections or projections for current activity (known as &quot;nowcasting&quot;).</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000589 xml:lang="en">forecasting modeling purpose</obo:IAO_0000589>
         <rdfs:label xml:lang="en">forecasting</rdfs:label>
     </owl:Class>
@@ -6997,6 +7064,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas21">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000173"/>
         <obo:IAO_0000115 xml:lang="en">A census about health system capacity in a particular geographical region, such as hospital beds, PPE supplies, nursing home capacity, testing sites or therapeutics.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">health system capacity census</rdfs:label>
     </owl:Class>
     
@@ -7013,6 +7081,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">An environment information dataset about air contaminants that threaten human health.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">air quality data set</rdfs:label>
     </owl:Class>
     
@@ -7023,6 +7092,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas23">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas150"/>
         <obo:IAO_0000115 xml:lang="en">An environment information dataset about destruction of entities in an ecosystem including living things and human-built structures and artifacts by overwhelming natural phenomena such as hurricanes, tornadoes, tsunamis, earthquakes, and volcano eruptions.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">natural disaster data set</rdfs:label>
     </owl:Class>
     
@@ -7033,6 +7103,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas24">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas17"/>
         <obo:IAO_0000115 xml:lang="en">A count of emergency department visits in a population that is the total number of emergency department visits that occur during a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">cumulative emergency department visit count</rdfs:label>
     </owl:Class>
     
@@ -7054,6 +7125,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas26">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas17"/>
         <obo:IAO_0000115 xml:lang="en">A count of emergency department visits in a population that is the number of emergency department visits that occurred during a proper occurrent part of a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">incident emergency department visit count</rdfs:label>
     </owl:Class>
     
@@ -7064,6 +7136,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas27">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000073"/>
         <obo:IAO_0000115 xml:lang="en">An intentionality directed at future participation in a vaccination.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">vaccination intent</rdfs:label>
     </owl:Class>
     
@@ -7097,6 +7170,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas30">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas7"/>
         <obo:IAO_0000115 xml:lang="en">A literature catalog of papers that describe modeling studies.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000118>modeling study</obo:IAO_0000118>
         <rdfs:label xml:lang="en">modeling study catalog</rdfs:label>
     </owl:Class>
@@ -7108,6 +7182,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas31">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000594"/>
         <obo:IAO_0000115 xml:lang="en">A software application that uses available data to infer possible values (including ranges) of model parameters.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">parameter estimation software</rdfs:label>
     </owl:Class>
     
@@ -7118,6 +7193,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas32">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that is a collection of information in various types of structured or unstructured formats.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000589 xml:lang="en">information repository</obo:IAO_0000589>
         <rdfs:label xml:lang="en">repository</rdfs:label>
     </owl:Class>
@@ -7129,6 +7205,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas33">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas7"/>
         <obo:IAO_0000115 xml:lang="en">A literature catalog focused on a specific disease.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">disease-specific collection</rdfs:label>
     </owl:Class>
     
@@ -7151,6 +7228,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas35">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas43"/>
         <obo:IAO_0000115 xml:lang="en">A socio-economic impact data set that is about the impact of an outbreak on humanitarian efforts.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <oboInOwl:hasExactSynonym xml:lang="en">aid/response data set</oboInOwl:hasExactSynonym>
         <rdfs:label xml:lang="en">humanitarian aid and response data set</rdfs:label>
     </owl:Class>
@@ -7173,6 +7251,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas37">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas97"/>
         <obo:IAO_0000115 xml:lang="en">A modeling output of a method that statistically combines the outputs of multiple independent models into a single combined projection, typically to improve accuracy and robustness over any individual model.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">ensemble projection</rdfs:label>
     </owl:Class>
     
@@ -7194,6 +7273,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas39">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas48"/>
         <obo:IAO_0000115 xml:lang="en">A modeling characteristic describing a model that incorporates randomness, such that running it multiple times with the same initial conditions and parameters can produce different outputs.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000589 xml:lang="en">stochastic model characteristic</obo:IAO_0000589>
         <rdfs:label xml:lang="en">stochastic</rdfs:label>
     </owl:Class>
@@ -7218,6 +7298,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas157"/>
         <obo:IAO_0000115 xml:lang="en">A mathematical model that divides a population into compartments, such as susceptible, infected and recovered (SIR), or any of the many variants of this basic framework.</obo:IAO_0000115>
         <obo:IAO_0000116 xml:lang="en">The release of July 2026 defined this term as &apos;Forecasts based on SIR (Susceptible, Infected, Recovered) models or any of the many variants of this basic framework&apos;. The term has always been used for the models themselves, which the current definition states.</obo:IAO_0000116>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">compartmental model</rdfs:label>
     </owl:Class>
     
@@ -7239,6 +7320,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas42">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas48"/>
         <obo:IAO_0000115 xml:lang="en">A modeling characteristic describing a model whose output is fully determined by its initial conditions and parameters, producing the same result every time it is run with the same inputs.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000589 xml:lang="en">deterministic model characteristic</obo:IAO_0000589>
         <rdfs:label xml:lang="en">deterministic</rdfs:label>
     </owl:Class>
@@ -7251,6 +7333,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
         <obo:IAO_0000115 xml:lang="en">A data set including data about social, economic, and/or mental health impact.</obo:IAO_0000115>
         <obo:IAO_0000116 xml:lang="en">The release of July 2026 named the impacts themselves (&apos;socio-economic impacts&apos;). The term now denotes the data sets about them.</obo:IAO_0000116>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">socio-economic impact data set</rdfs:label>
     </owl:Class>
     
@@ -7261,6 +7344,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas44">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000064"/>
         <obo:IAO_0000115 xml:lang="en">A model built using machine learning methods.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">machine learning model</rdfs:label>
     </owl:Class>
     
@@ -7294,6 +7378,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas47">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000064"/>
         <obo:IAO_0000115 xml:lang="en">An algorithm that identifies parameters that can be used to recreate the measured history of an outbreak, with the intent of using those parameter values to inform projections.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000589 xml:lang="en">calibration algorithm</obo:IAO_0000589>
         <rdfs:comment xml:lang="en">Use for the method of fitting parameters so the model reproduces observed data, usually before projecting. For studies whose goal is the parameter values themselves, see parameter estimation.</rdfs:comment>
         <rdfs:label xml:lang="en">calibration</rdfs:label>
@@ -7306,6 +7391,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas48">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas6"/>
         <obo:IAO_0000115 xml:lang="en">A modeling feature that describes an aspect of a model’s approach that influences the model’s behavior.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">modeling characteristic</rdfs:label>
     </owl:Class>
     
@@ -7327,6 +7413,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas5">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that describes the biological &quot;domain&quot; of the entity - specifically, the focus of the data contained therein.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">biological scale</rdfs:label>
     </owl:Class>
     
@@ -7359,6 +7446,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas52">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/STATO_0000107"/>
         <obo:IAO_0000115 xml:lang="en">A statistical model that describes how a variable changes over time, based on the ordered sequence of its past observed values.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">time series model</rdfs:label>
     </owl:Class>
     
@@ -7369,6 +7457,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas53">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas157"/>
         <obo:IAO_0000115 xml:lang="en">A mathematical model based on simulated actions of individuals and the interactions between those individuals.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">agent-based model</rdfs:label>
     </owl:Class>
     
@@ -7390,6 +7479,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas55">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000594"/>
         <obo:IAO_0000115 xml:lang="en">A software application for assessing the performance of models relative to ground-truth observed data, or to other models, generally using quantitative measures.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">modeling output evaluation software</rdfs:label>
     </owl:Class>
     
@@ -7400,6 +7490,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas56">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas31"/>
         <obo:IAO_0000115 xml:lang="en">A parameter estimation software designed to identify parameters that can be used to recreate the measured history of an outbreak, with the intent of using those parameter values to inform projections.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">model calibration software</rdfs:label>
     </owl:Class>
     
@@ -7410,6 +7501,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas57">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas109"/>
         <obo:IAO_0000115 xml:lang="en">A health heterogeneity data set that aggregates descriptions of multiple factors affecting susceptibility to infection or disease.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">risk factor data set</rdfs:label>
     </owl:Class>
     
@@ -7443,6 +7535,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that describes a feature of a model or modeling study.</obo:IAO_0000115>
         <obo:IAO_0000116>The release of July 2026 defined this term as &apos;Descriptors of the behavior of an outbreak&apos;. The current definition states what the term groups: features of a model or modeling study.</obo:IAO_0000116>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <oboInOwl:hasExactSynonym xml:lang="en">modeling</oboInOwl:hasExactSynonym>
         <rdfs:label xml:lang="en">modeling feature</rdfs:label>
     </owl:Class>
@@ -7476,6 +7569,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas62">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000088"/>
         <obo:IAO_0000115 xml:lang="en">A report of a violation of a policy or regulation.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">regulatory complaint</rdfs:label>
     </owl:Class>
     
@@ -7486,6 +7580,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas63">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000075"/>
         <obo:IAO_0000115 xml:lang="en">A mental quality characterizing reluctance, doubt, or ambivalence toward being vaccinated.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">vaccine hesitancy</rdfs:label>
     </owl:Class>
     
@@ -7518,6 +7613,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas66">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000594"/>
         <obo:IAO_0000115 xml:lang="en">A software application for the initial stages of data processing, usually prior to modeling, such as pre-processing, cleaning and exploratory analysis.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">data preparation software</rdfs:label>
     </owl:Class>
     
@@ -7528,6 +7624,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas67">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas15"/>
         <obo:IAO_0000115 xml:lang="en">A modeling purpose of predicting the values of key outbreak parameters, such as fatality rate or R_0.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:comment xml:lang="en">Use when the goal of the study is the parameter values themselves (e.g. R0, fatality rate). For tuning a model to observed data before projecting, see calibration.</rdfs:comment>
         <rdfs:label xml:lang="en">parameter estimation</rdfs:label>
     </owl:Class>
@@ -7562,6 +7659,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas7">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas11"/>
         <obo:IAO_0000115 xml:lang="en">A catalog of items from the research literature, or derived from it.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000589 xml:lang="en">literature catalog</obo:IAO_0000589>
         <rdfs:label xml:lang="en">literature</rdfs:label>
     </owl:Class>
@@ -7573,6 +7671,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas70">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity focused on educational or instructional content.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">educational resource</rdfs:label>
     </owl:Class>
     
@@ -7627,6 +7726,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas75">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000159"/>
         <obo:IAO_0000115 xml:lang="en">A population demographic census in which the population data are divided by age range.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">age-stratified population census</rdfs:label>
     </owl:Class>
     
@@ -7648,6 +7748,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas77">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that names the locations covered, in English, at country or ADMIN1 level as given in GeoNames (if more than 10 different countries, &quot;Earth&quot; can be used).</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:comment xml:lang="en">Also have Continent and Earth information as some data sets have data for multiple countries but in the same continent.</rdfs:comment>
         <rdfs:label xml:lang="en">geographical scope</rdfs:label>
     </owl:Class>
@@ -7681,6 +7782,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas8">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas5"/>
         <obo:IAO_0000115 xml:lang="en">A biological scale referring to sequence level, including genomics, microbiomics, proteomics, etc.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000589 xml:lang="en">molecular biological scale</obo:IAO_0000589>
         <rdfs:label xml:lang="en">molecular</rdfs:label>
     </owl:Class>
@@ -7703,6 +7805,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas81">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas131"/>
         <obo:IAO_0000115 xml:lang="en">A data set about the frequency of interactions between individuals in different settings, at different times, etc.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">contact rate data set</rdfs:label>
     </owl:Class>
     
@@ -7724,6 +7827,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas83">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
         <obo:IAO_0000115 xml:lang="en">A data set that is about false or unsubstantiated claims about any aspect of an outbreak, such as rumors or conspiracy theories.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">conspiracy theory data set</rdfs:label>
     </owl:Class>
     
@@ -7740,6 +7844,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115>A data set that is an aggregate of estimates of reluctance to be vaccinated.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">vaccine hesitancy data set</rdfs:label>
     </owl:Class>
     
@@ -7750,6 +7855,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas85">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
         <obo:IAO_0000115 xml:lang="en">A data set that is about discussions of an outbreak on social media platforms.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">social media outbreak data set</rdfs:label>
     </owl:Class>
     
@@ -7760,6 +7866,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas86">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000624"/>
         <obo:IAO_0000115 xml:lang="en">A count of recoveries that occurred in a population in a given temporal region.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">count of recoveries in a population</rdfs:label>
     </owl:Class>
     
@@ -7770,6 +7877,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas87">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas86"/>
         <obo:IAO_0000115 xml:lang="en">A count of recoveries in a population that is the total number of recoveries that occur during a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">cumulative recovery count</rdfs:label>
     </owl:Class>
     
@@ -7780,6 +7888,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas88">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas86"/>
         <obo:IAO_0000115 xml:lang="en">A count of recoveries in a population that is the number of recoveries that occurred during a proper occurrent part of a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">incident recovery count</rdfs:label>
     </owl:Class>
     
@@ -7811,6 +7920,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A count of outpatient visits that occurred in a population in a given temporal region.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">count of outpatient visits in a population</rdfs:label>
     </owl:Class>
     
@@ -7821,6 +7931,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas9">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas5"/>
         <obo:IAO_0000115 xml:lang="en">A biological scale corresponding to entire populations or subpopulations, which may be limited in place or time.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000589 xml:lang="en">population biological scale</obo:IAO_0000589>
         <rdfs:label xml:lang="en">population</rdfs:label>
     </owl:Class>
@@ -7832,6 +7943,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas90">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas89"/>
         <obo:IAO_0000115 xml:lang="en">A count of outpatient visits in a population that is the total number of outpatient visits that occur during a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">cumulative outpatient visit count</rdfs:label>
     </owl:Class>
     
@@ -7842,6 +7954,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas91">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas89"/>
         <obo:IAO_0000115 xml:lang="en">A count of outpatient visits in a population that is the number of outpatient visits that occurred during a proper occurrent part of a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">incident outpatient visit count</rdfs:label>
     </owl:Class>
     
@@ -7864,6 +7977,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas93">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
         <obo:IAO_0000115 xml:lang="en">A disease that the World Health Organization lists as a neglected tropical disease. Neglected tropical diseases (NTDs) are a diverse group of conditions caused by a variety of pathogens (including viruses, bacteria, parasites, fungi and toxins) and associated with devastating health, social and economic consequences.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">From “Neglected Tropical Diseases.” n.d. Accessed July 25, 2025. https://www.who.int/news-room/questions-and-answers/item/neglected-tropical-diseases.</obo:IAO_0000119>
         <rdfs:comment xml:lang="en">List follows the WHO list of neglected tropical diseases and must be reviewed when WHO updates it (last checked July 2025).</rdfs:comment>
         <rdfs:label xml:lang="en">neglected tropical disease</rdfs:label>
@@ -7876,6 +7990,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas94">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IDO_0000436"/>
         <obo:IAO_0000115 xml:lang="en">An infectious disease for which at least one vaccine is available that is either listed by the World Health Organization (WHO) on its vaccine-preventable diseases page or prequalified by WHO.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">From: https://www.who.int/news-room/q-a-detail/ebola-vaccines, accessed on Nov 18, 2026</obo:IAO_0000119>
         <obo:IAO_0000119 xml:lang="en">From: https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases, accessed on Nov 4, 2026</obo:IAO_0000119>
         <rdfs:comment xml:lang="en">List follows the WHO lists cited in the definition sources and must be reviewed when WHO updates them (last checked November 2026).</rdfs:comment>
@@ -7901,6 +8016,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas96">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas157"/>
         <obo:IAO_0000115 xml:lang="en">A mathematical model that uses statistical or deterministic methods to account for spatial relationships and/or spatiotemporal correlation in the fixed effects (e.g., covariates, mechanisms) and/or random effects (e.g., error terms).</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">Clark, L.P., Zilber, D., Schmitt, C. et al. A review of geospatial exposure models and approaches for health data integration. J Expo Sci Environ Epidemiol 35, 131–148 (2025). https://doi.org/10.1038/s41370-024-00712-8</obo:IAO_0000119>
         <rdfs:label xml:lang="en">geospatial model</rdfs:label>
     </owl:Class>
@@ -7912,6 +8028,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas97">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas6"/>
         <obo:IAO_0000115 xml:lang="en">A modeling feature that describes the output produced by a model.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">modeling output</rdfs:label>
     </owl:Class>
     
@@ -7922,6 +8039,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas98">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas15"/>
         <obo:IAO_0000115 xml:lang="en">A modeling purpose using decision models to provide an approach to defining and evaluating alternative policy options under complex and changing conditions.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">Shearer, Freya M., Robert Moss, Jodie McVernon, Joshua V. Ross, and James M. McCaw. 2020. “Infectious Disease Pandemic Planning and Response: Incorporating Decision Analysis.” PLOS Medicine 17 (1): e1003018. https://doi.org/10.1371/journal.pmed.1003018.</obo:IAO_0000119>
         <rdfs:label xml:lang="en">decision support</rdfs:label>
     </owl:Class>
@@ -7933,6 +8051,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas99">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas157"/>
         <obo:IAO_0000115 xml:lang="en">A mathematical model whose scope is the dynamics of an infection within a single individual host.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">intra-host model</rdfs:label>
     </owl:Class>
     
