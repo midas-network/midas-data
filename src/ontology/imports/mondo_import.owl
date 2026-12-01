@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
-<rdf:RDF xmlns="http://midasnetwork.us/datasets/imports/mondo_import.owl#"
-     xml:base="http://midasnetwork.us/datasets/imports/mondo_import.owl"
+<rdf:RDF xmlns="http://midasnetwork.us/ontology/imports/mondo_import.owl#"
+     xml:base="http://midasnetwork.us/ontology/imports/mondo_import.owl"
      xmlns:obo="http://purl.obolibrary.org/obo/"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -8,7 +8,7 @@
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:terms="http://purl.org/dc/terms/">
-    <owl:Ontology rdf:about="http://midasnetwork.us/datasets/imports/mondo_import.owl"/>
+    <owl:Ontology rdf:about="http://midasnetwork.us/ontology/imports/mondo_import.owl"/>
     
 
 
@@ -133,6 +133,25 @@
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MONDO_0100120"/>
         <obo:IAO_0000115>A mosquito-borne viral illness caused by the west nile virus, a flavivirus and endemic to regions of Africa, Asia, and Europe. Common clinical features include headache; fever; maculopapular rash; gastrointestinal symptoms; and lymphadenopathy. meningitis; encephalitis; and myelitis may also occur. The disease may occasionally be fatal or leave survivors with residual neurologic deficits. (From Joynt, Clinical Neurology, 1996, Ch26, p13; Lancet 1998 Sep 5;352(9130):767-71)</obo:IAO_0000115>
         <rdfs:label>West Nile fever</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MONDO_0002494 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_0002494">
+        <obo:IAO_0000115>A category of psychiatric disorders which include disorders related to the taking of a drug of abuse (including alcohol, prescribed medications and recreational drugs).</obo:IAO_0000115>
+        <rdfs:label>substance-related disorder</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MONDO_0002594 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_0002594">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MONDO_0005108"/>
+        <obo:IAO_0000115>An infection that is caused by an Orthopoxvirus, which is transmitted by primates or rodents, and which is characterized by a prodromal syndrome of fever, chills, headache, myalgia, and lymphedema; initial symptoms are followed by a generalized papular rash that typically progresses from vesiculation through crusting over the course of two weeks.</obo:IAO_0000115>
+        <rdfs:label>monkeypox</rdfs:label>
     </owl:Class>
     
 
@@ -391,6 +410,16 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/MONDO_0005780 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_0005780">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MONDO_0005108"/>
+        <obo:IAO_0000115>Any infection caused by a virus of the genus Hantavirus, which is transmitted by aerosolized rodent excreta or rodent bites, that can result in a variety of clinical manifestations from hemorrhagic fever with renal syndrome to a pulmonary syndrome.</obo:IAO_0000115>
+        <rdfs:label>hantavirus infectious disease</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/MONDO_0005790 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_0005790">
@@ -426,7 +455,6 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_0005828">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MONDO_0005113"/>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MONDO_0100120"/>
         <obo:IAO_0000115>A bacterial infection caused by Listeria monocytogenes. It occurs in newborns, elderly, and immunocompromised patients. The bacteria are transmitted through ingestion of contaminated food. Clinical manifestations include fever, muscle pain, respiratory distress, nausea, diarrhea, neck stiffness, irritability, seizures, and lethargy.</obo:IAO_0000115>
         <rdfs:label>listeriosis</rdfs:label>
     </owl:Class>
@@ -501,6 +529,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_0018087">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MONDO_0005108"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MONDO_0600002"/>
         <obo:IAO_0000115>A viral infectious disease caused by RNA viruses in the Arenaviridae, Bunyaviridae, Filoviridae, or Flaviviridae family, and characterized by a severe multisystem syndrome, with damage to the vascular system and hemorrhaging.</obo:IAO_0000115>
         <rdfs:label>viral hemorrhagic fever</rdfs:label>
     </owl:Class>
@@ -611,6 +640,17 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/MONDO_0100096 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_0100096">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MONDO_0005108"/>
+        <obo:IAO_0000115>A disease caused by infection with severe acute respiratory syndrome coronavirus 2.</obo:IAO_0000115>
+        <terms:creator rdf:resource="https://orcid.org/0000-0001-5208-3432"/>
+        <rdfs:label>COVID-19</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/MONDO_0100120 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_0100120">
@@ -618,6 +658,16 @@
         <terms:creator rdf:resource="https://orcid.org/0000-0001-5208-3432"/>
         <terms:creator rdf:resource="https://orcid.org/0000-0002-2825-0621"/>
         <rdfs:label>vector-borne disease</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MONDO_0600002 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MONDO_0600002">
+        <obo:IAO_0000115>An infectious disease caused by certain viruses or bacteria that can damage the walls of tiny blood vessels, making them leak, and can hamper the blood&apos;s ability to clot and cause severe, life-threatening illness.</obo:IAO_0000115>
+        <terms:creator rdf:resource="https://orcid.org/0000-0002-5460-8025"/>
+        <rdfs:label>hemorrhagic fever</rdfs:label>
     </owl:Class>
 </rdf:RDF>
 

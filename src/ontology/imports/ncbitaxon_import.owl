@@ -1,14 +1,12 @@
 <?xml version="1.0"?>
-<rdf:RDF xmlns="http://midasnetwork.us/datasets/imports/ncbitaxon_import.owl#"
-     xml:base="http://midasnetwork.us/datasets/imports/ncbitaxon_import.owl"
+<rdf:RDF xmlns="http://midasnetwork.us/ontology/imports/ncbitaxon_import.owl#"
+     xml:base="http://midasnetwork.us/ontology/imports/ncbitaxon_import.owl"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
-    <owl:Ontology rdf:about="http://midasnetwork.us/datasets/imports/ncbitaxon_import.owl">
-        <owl:versionInfo>2025-03-13</owl:versionInfo>
-    </owl:Ontology>
+    <owl:Ontology rdf:about="http://midasnetwork.us/ontology/imports/ncbitaxon_import.owl"/>
     
 
 
@@ -139,24 +137,6 @@
     
 
 
-    <!-- http://purl.obolibrary.org/obo/NCBITaxon_11676 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_11676">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_10239"/>
-        <rdfs:label>Human immunodeficiency virus 1</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/NCBITaxon_11709 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_11709">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_10239"/>
-        <rdfs:label>Human immunodeficiency virus 2</rdfs:label>
-    </owl:Class>
-    
-
-
     <!-- http://purl.obolibrary.org/obo/NCBITaxon_12059 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_12059">
@@ -276,9 +256,15 @@
 
     <!-- http://purl.obolibrary.org/obo/NCBITaxon_186536 -->
 
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_186536">
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_186536"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCBITaxon_1980442 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_1980442">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_10239"/>
-        <rdfs:label>Ebolavirus</rdfs:label>
+        <rdfs:label>Orthohantavirus</rdfs:label>
     </owl:Class>
     
 
@@ -296,6 +282,14 @@
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_208726">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_10239"/>
         <rdfs:label>Human hepatitis A virus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCBITaxon_2157 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_2157">
+        <rdfs:label>Archaea</rdfs:label>
     </owl:Class>
     
 
@@ -318,11 +312,19 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/NCBITaxon_2759 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_2759">
+        <rdfs:label>Eukaryota</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/NCBITaxon_3052230 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_3052230">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_10239"/>
-        <rdfs:label>Hepacivirus hominis</rdfs:label>
+        <rdfs:label>Orthohepacivirus hominis</rdfs:label>
     </owl:Class>
     
 
@@ -348,6 +350,7 @@
     <!-- http://purl.obolibrary.org/obo/NCBITaxon_4751 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_4751">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2759"/>
         <rdfs:label>Fungi</rdfs:label>
     </owl:Class>
     
@@ -401,7 +404,8 @@
     <!-- http://purl.obolibrary.org/obo/NCBITaxon_5820 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_5820">
-        <rdfs:label>Plasmodium</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2759"/>
+        <rdfs:label>Plasmodium &lt;genus&gt;</rdfs:label>
     </owl:Class>
     
 
@@ -433,6 +437,15 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/NCBITaxon_6448 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_6448">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2759"/>
+        <rdfs:label>Gastropoda</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/NCBITaxon_666 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_666">
@@ -445,7 +458,26 @@
     <!-- http://purl.obolibrary.org/obo/NCBITaxon_6935 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_6935">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2759"/>
         <rdfs:label>Ixodida</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCBITaxon_70999 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_70999">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2759"/>
+        <rdfs:label>Triatominae</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCBITaxon_7147 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_7147">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2759"/>
+        <rdfs:label>Diptera</rdfs:label>
     </owl:Class>
     
 
@@ -453,7 +485,35 @@
     <!-- http://purl.obolibrary.org/obo/NCBITaxon_7157 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_7157">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_7147"/>
         <rdfs:label>Culicidae</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCBITaxon_7198 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_7198">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_7147"/>
+        <rdfs:label>Phlebotominae</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCBITaxon_7393 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_7393">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_7147"/>
+        <rdfs:label>Glossina &lt;genus&gt;</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCBITaxon_7509 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_7509">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2759"/>
+        <rdfs:label>Siphonaptera</rdfs:label>
     </owl:Class>
     
 
@@ -467,11 +527,11 @@
     
 
 
-    <!-- http://purl.obolibrary.org/obo/NCBITaxon_810 -->
+    <!-- http://purl.obolibrary.org/obo/NCBITaxon_813 -->
 
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_810">
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_813">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2"/>
-        <rdfs:label>Chlamydia</rdfs:label>
+        <rdfs:label>Chlamydia trachomatis</rdfs:label>
     </owl:Class>
     
 
@@ -479,6 +539,7 @@
     <!-- http://purl.obolibrary.org/obo/NCBITaxon_9606 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_9606">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2759"/>
         <rdfs:label>Homo sapiens</rdfs:label>
     </owl:Class>
 </rdf:RDF>

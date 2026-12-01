@@ -1,22 +1,13 @@
 <?xml version="1.0"?>
-<rdf:RDF xmlns="http://midasnetwork.us/datasets/imports/ncit_import.owl#"
-     xml:base="http://midasnetwork.us/datasets/imports/ncit_import.owl"
+<rdf:RDF xmlns="http://midasnetwork.us/ontology/imports/ncit_import.owl#"
+     xml:base="http://midasnetwork.us/ontology/imports/ncit_import.owl"
      xmlns:obo="http://purl.obolibrary.org/obo/"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
-     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-     xmlns:terms="http://purl.org/dc/terms/"
-     xmlns:protege="http://protege.stanford.edu/plugins/owl/protege#">
-    <owl:Ontology rdf:about="http://midasnetwork.us/datasets/imports/ncit_import.owl">
-        <protege:defaultLanguage>en</protege:defaultLanguage>
-        <terms:description>The NCIt OBO Edition project aims to increase integration of the NCIt with OBO Library ontologies. NCIt is a reference terminology that includes broad coverage of the cancer domain, including cancer related diseases, findings and abnormalities.</terms:description>
-        <terms:isVersionOf rdf:resource="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl"/>
-        <terms:title>NCI Thesaurus OBO Edition</terms:title>
-        <rdfs:comment>NCI Thesaurus, a controlled vocabulary in support of NCI administrative and scientific activities. Produced by the Enterprise Vocabulary System (EVS), a project by the NCI Center for Biomedical Informatics and Information Technology. National Cancer Institute, National Institutes of Health, Bethesda, MD 20892, U.S.A.</rdfs:comment>
-        <owl:versionInfo>25.06e</owl:versionInfo>
-    </owl:Ontology>
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://midasnetwork.us/ontology/imports/ncit_import.owl"/>
     
 
 
@@ -31,33 +22,9 @@
     
 
 
-    <!-- http://protege.stanford.edu/plugins/owl/protege#defaultLanguage -->
-
-    <owl:AnnotationProperty rdf:about="http://protege.stanford.edu/plugins/owl/protege#defaultLanguage"/>
-    
-
-
     <!-- http://purl.obolibrary.org/obo/IAO_0000115 -->
 
     <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115"/>
-    
-
-
-    <!-- http://purl.org/dc/terms/description -->
-
-    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
-    
-
-
-    <!-- http://purl.org/dc/terms/isVersionOf -->
-
-    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/isVersionOf"/>
-    
-
-
-    <!-- http://purl.org/dc/terms/title -->
-
-    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
     
 
 
@@ -72,11 +39,126 @@
     
 
 
-    <!-- http://purl.obolibrary.org/obo/NCIT_C38209 -->
+    <!-- http://purl.obolibrary.org/obo/NCIT_C128351 -->
 
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C38209">
-        <obo:IAO_0000115>Administration of a substance by the way of the gastrointestinal tract, usually for systemic action. Drug bioavailability can be affected due to enzymatic degradation by intestinal tissues and microbes, and first-pass hepatic metabolism.</obo:IAO_0000115>
-        <rdfs:label>Enteral Route of Administration</rdfs:label>
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C128351">
+        <obo:IAO_0000115>Any disorder that results from the consumption of food contaminated with an infectious agent or toxin.</obo:IAO_0000115>
+        <rdfs:label>Foodborne Illness</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCIT_C14419 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C14419">
+        <obo:IAO_0000115>A population or type of organisms that is genetically different from others of the same species and possessing a set of defined characteristics.</obo:IAO_0000115>
+        <rdfs:label>Organism Strain</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCIT_C16048 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C16048">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20865"/>
+        <obo:IAO_0000115>Sources of information such as libraries, databases, and websites.</obo:IAO_0000115>
+        <rdfs:label>Information Resource</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCIT_C172305 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C172305">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
+        <obo:IAO_0000115>A computer application that requires an active internet connection and that uses HTTP as its primary communications protocol.</obo:IAO_0000115>
+        <rdfs:label>Web Application</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCIT_C173755 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C173755">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
+        <obo:IAO_0000115>A description of how infectious diseases cases appear to have been communicated within a population. Sub-categorized as no cases, sporadic cases, case clusters, or community spread.</obo:IAO_0000115>
+        <rdfs:label>Transmission Pattern</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCIT_C18149 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C18149">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
+        <obo:IAO_0000115>Refers to a class of evolving technologies that provide leading-edge computational capabilities.  Includes scalable high performance computers, high end graphic systems, and high speed networks.  Used for molecular modeling, genome analysis, and image processing, among others.</obo:IAO_0000115>
+        <rdfs:label>High Performance Computing</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCIT_C18769 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C18769">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
+        <obo:IAO_0000115>Environmental epidemiology focuses on exposures that are external to the individual, including physical, chemical, biologic, soci-cultural and lifestyle factors that influence the risk of disease.</obo:IAO_0000115>
+        <rdfs:label>Environmental Epidemiology</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCIT_C18851 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C18851">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
+        <obo:IAO_0000115>Epidemiology as it relates to infectious diseases.</obo:IAO_0000115>
+        <rdfs:label>Infectious Disease Epidemiology</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCIT_C189155 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C189155">
+        <obo:IAO_0000115>An approach to develop novel, or enhance existing, scientific tools and methods for use in research.</obo:IAO_0000115>
+        <rdfs:label>Method Development</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCIT_C19442 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C19442">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20865"/>
+        <obo:IAO_0000115>Any mechanism of mass communication.</obo:IAO_0000115>
+        <rdfs:label>Media</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCIT_C20181 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C20181">
+        <obo:IAO_0000115>An organizational header for concepts representing mostly abstract entities.</obo:IAO_0000115>
+        <rdfs:label>Conceptual Entity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCIT_C20865 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C20865">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
+        <rdfs:label>Information and Media</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCIT_C35803 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C35803">
+        <obo:IAO_0000115>Infection by an etiologic agent that can be passed between animals and humans.</obo:IAO_0000115>
+        <rdfs:label>Zoonotic Infection</rdfs:label>
     </owl:Class>
     
 
