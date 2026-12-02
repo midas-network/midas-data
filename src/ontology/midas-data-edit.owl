@@ -574,7 +574,10 @@ Some currently missing phenomena that should be considered &quot;about&quot; are
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
         <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/BFO_0000020"/>
         <obo:IAO_0000115 xml:lang="en">Inverse of characteristic_of</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">bearer of</rdfs:label>
+        <obo:IAO_0000116 xml:lang="en">A bearer can have many dependents, and its dependents can exist for different periods of time, but none of its dependents can exist when the bearer does not exist.</obo:IAO_0000116>
+        <obo:IAO_0000118 xml:lang="en">bearer_of</obo:IAO_0000118>
+        <obo:IAO_0000118 xml:lang="en">is bearer of</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">has characteristic</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -4488,7 +4491,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_10239"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">Minute infectious agents whose genomes are composed of DNA or RNA, but not both. They are characterized by a lack of independent metabolism and the inability to replicate outside living host cells.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4504,7 +4507,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_10244"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A species of ORTHOPOXVIRUS that is the etiological agent of MPOX, MONKEYPOX.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4519,7 +4522,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_10255"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A species of ORTHOPOXVIRUS causing infections in humans. No infections have been reported since 1977 and the virus is now believed to be virtually extinct.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4535,7 +4538,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_10335"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">The type species of VARICELLOVIRUS causing CHICKENPOX (varicella) and HERPES ZOSTER (shingles) in humans.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4550,7 +4553,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_10407"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">The type species of the genus ORTHOHEPADNAVIRUS which causes human HEPATITIS B and is also apparently a causal agent in human HEPATOCELLULAR CARCINOMA. The Dane particle is an intact hepatitis virion, named after its discoverer. Non-infectious spherical and tubular particles are also seen in the serum.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4565,7 +4568,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_11041"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">The type (and only) species of RUBIVIRUS causing acute infection in humans, primarily children and young adults. Humans are the only natural host. A live, attenuated vaccine is available for prophylaxis.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4580,7 +4583,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_11082"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A species of FLAVIVIRUS, one of the Japanese encephalitis virus group (ENCEPHALITIS VIRUSES, JAPANESE). It can infect birds and mammals. In humans, it is seen most frequently in Africa, Asia, and Europe presenting as a silent infection or undifferentiated fever (WEST NILE FEVER). The virus appeared in North America for the first time in 1999. It is transmitted mainly by CULEX spp mosquitoes which feed primarily on birds, but it can also be carried by the Asian Tiger mosquito, AEDES albopictus, which feeds mainly on mammals.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4595,7 +4598,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_11089"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">The type species of the FLAVIVIRUS genus. Principal vector transmission to humans is by AEDES spp. mosquitoes.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4611,7 +4614,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_11234"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">The type species of MORBILLIVIRUS and the cause of the highly infectious human disease MEASLES, which affects mostly children.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4626,7 +4629,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_11250"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">The type species of PNEUMOVIRUS and an important cause of lower respiratory disease in infants and young children. It frequently presents with bronchitis and bronchopneumonia and is further characterized by fever, cough, dyspnea, wheezing, and pallor.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4642,7 +4645,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_11309"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">Unidentified influenza virus is a species of ssRNA(-) virus in the family Orthomyxoviridae.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4657,7 +4660,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_11320"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">The type species of the genus ALPHAINFLUENZAVIRUS that causes influenza and other diseases in humans and animals. Antigenic variation occurs frequently between strains, allowing classification into subtypes and variants. Transmission is usually by aerosol (human and most non-aquatic hosts) or waterborne (ducks). Infected birds shed the virus in their saliva, nasal secretions, and feces.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4672,7 +4675,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_11520"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">Species of the genus BETAINFLUENZAVIRUS that cause HUMAN INFLUENZA and other diseases primarily in humans. Antigenic variation is less extensive than in type A viruses (INFLUENZA A VIRUS) and consequently there is no basis for distinct subtypes or variants. Epidemics are less likely than with INFLUENZA A VIRUS and there have been no pandemics. Previously only found in humans, Influenza B virus has been isolated from seals which may constitute the animal reservoir from which humans are exposed.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4687,7 +4690,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_12059"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A genus of the family PICORNAVIRIDAE whose members preferentially inhabit the intestinal tract of a variety of hosts. The genus contains many species. Newly described members of human enteroviruses are assigned continuous numbers with the species designated human enterovirus.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4702,7 +4705,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_12637"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A species of the genus FLAVIVIRUS which causes an acute febrile and sometimes hemorrhagic disease in man. Dengue is mosquito-borne and four serotypes are known.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4717,7 +4720,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_12721"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">Human immunodeficiency virus. A non-taxonomic and historical term referring to any of two species, specifically HIV-1 and/or HIV-2. Prior to 1986, this was called human T-lymphotropic virus type III/lymphadenopathy-associated virus (HTLV-III/LAV). From 1986-1990, it was an official species called HIV. Since 1991, HIV was no longer considered an official species name; the two species were designated HIV-1 and HIV-2.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4732,7 +4735,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_1280"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">Potentially pathogenic bacteria found in nasal membranes, skin, hair follicles, and perineum of warm-blooded animals. They may cause a wide range of infections and intoxications.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4747,7 +4750,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_1313"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A gram-positive organism found in the upper respiratory tract, inflammatory exudates, and various body fluids of normal and/or diseased humans and, rarely, domestic animals.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4762,7 +4765,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_138"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A genus of gram-negative, anaerobic, helical bacteria, various species of which produce RELAPSING FEVER in humans and other animals.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4778,7 +4781,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_138950"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A species of ENTEROVIRUS infecting humans and containing 11 serotypes, all coxsackieviruses.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4793,7 +4796,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_1392"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A species of bacteria that causes ANTHRAX in humans and animals.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4808,7 +4811,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_1513"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">The cause of TETANUS in humans and domestic animals. It is a common inhabitant of human and horse intestines as well as soil. Two components make up its potent exotoxin activity, a neurotoxin and a hemolytic toxin.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4823,7 +4826,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_160"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">The causative agent of venereal and non-venereal syphilis as well as yaws.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4838,7 +4841,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_1639"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A species of gram-positive, rod-shaped bacteria widely distributed in nature. It has been isolated from sewage, soil, silage, and from feces of healthy animals and man. Infection with this bacterium leads to encephalitis, meningitis, endocarditis, and abortion.</owl:annotatedTarget>
-        <oboInOwl:source>From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source>From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4853,7 +4856,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_1717"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A species of gram-positive, asporogenous bacteria in which three cultural types are recognized. These types (gravis, intermedius, and mitis) were originally given in accordance with the clinical severity of the cases from which the different strains were most frequently isolated. This species is the causative agent of DIPHTHERIA.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4868,7 +4871,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_1773"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A species of gram-positive, aerobic bacteria that produces TUBERCULOSIS in humans, other primates, CATTLE; DOGS; and some other animals which have contact with humans. Growth tends to be in serpentine, cordlike masses in which the bacilli show a parallel orientation.</owl:annotatedTarget>
-        <oboInOwl:source>From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source>From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4884,7 +4887,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_186536"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A genus in the family FILOVIRIDAE consisting of several distinct species of Ebolavirus, each containing separate strains. These viruses cause outbreaks of a contagious, hemorrhagic disease (HEMORRHAGIC FEVER, EBOLA) in humans, usually with high mortality.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4893,13 +4896,13 @@ agent seroprevalence will depend on a type of infectious agent and a population.
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_1980442">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_10239"/>
-        <obo:IAO_0000116 xml:lang="en">A genus of the family BUNYAVIRIDAE causing HANTAVIRUS INFECTIONS, first identified during the Korean war. Infection is found primarily in rodents and humans. Transmission does not appear to involve arthropods. HANTAAN VIRUS is the type species.</obo:IAO_0000116>
+        <obo:IAO_0000116 xml:lang="en">A genus of the family PERIBUNYAVIRIDAE causing HANTAVIRUS INFECTIONS, first identified during the Korean war. Infection is found primarily in rodents and humans. Transmission does not appear to involve arthropods. HANTAAN VIRUS is the type species.</obo:IAO_0000116>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_1980442"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
-        <owl:annotatedTarget xml:lang="en">A genus of the family BUNYAVIRIDAE causing HANTAVIRUS INFECTIONS, first identified during the Korean war. Infection is found primarily in rodents and humans. Transmission does not appear to involve arthropods. HANTAAN VIRUS is the type species.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <owl:annotatedTarget xml:lang="en">A genus of the family PERIBUNYAVIRIDAE causing HANTAVIRUS INFECTIONS, first identified during the Korean war. Infection is found primarily in rodents and humans. Transmission does not appear to involve arthropods. HANTAAN VIRUS is the type species.</owl:annotatedTarget>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4914,7 +4917,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">One of the three domains of life (the others being Eukarya and ARCHAEA), also called Eubacteria. They are unicellular prokaryotic microorganisms which generally possess rigid cell walls, multiply by cell division, and exhibit three principal forms: round or coccal, rodlike or bacillary, and spiral or spirochetal.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4929,7 +4932,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_208726"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A strain of HEPATITIS A VIRUS which causes hepatitis in humans. The virus replicates in hepatocytes and is presumed to reach the intestine via the bile duct. Transmission occurs by the fecal-oral route.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4944,7 +4947,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2157"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">One of the three domains of life (the others being BACTERIA and Eukarya), formerly called Archaebacteria under the taxon Bacteria, but now considered separate and distinct. They are characterized by: (1) the presence of characteristic tRNAs and ribosomal RNAs; (2) the absence of peptidoglycan cell walls; (3) the presence of ether-linked lipids built from branched-chain subunits; and (4) their occurrence in unusual habitats. While archaea resemble bacteria in morphology and genomic organization, they resemble eukarya in their method of genomic replication. The domain contains at least four kingdoms: CRENARCHAEOTA; EURYARCHAEOTA; NANOARCHAEOTA; and KORARCHAEOTA.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4960,7 +4963,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2560602"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">The type species of RUBULAVIRUS that causes an acute infectious disease in humans, affecting mainly children. Transmission occurs by droplet infection.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4976,7 +4979,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2697049"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A species of BETACORONAVIRUS causing atypical respiratory disease (COVID-19) in humans. The organism was first identified in 2019 in Wuhan, China. The natural host is the Chinese intermediate horseshoe bat, RHINOLOPHUS affinis.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -4991,7 +4994,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2759"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">One of the three domains of life (the others being BACTERIA and ARCHAEA), also called Eukarya. These are organisms whose cells are enclosed in membranes and possess a nucleus. They comprise almost all multicellular and many unicellular organisms, and are traditionally divided into groups (sometimes called kingdoms) including ANIMALS; PLANTS; FUNGI; and various algae and other taxa that were previously part of the old kingdom Protista.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5000,14 +5003,14 @@ agent seroprevalence will depend on a type of infectious agent and a population.
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_3052230">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_10239"/>
-        <obo:IAO_0000116 xml:lang="en">A genus of FLAVIVIRIDAE causing parenterally-transmitted HEPATITIS C which is associated with transfusions and drug abuse. Hepatitis C virus is the type species.</obo:IAO_0000116>
+        <obo:IAO_0000116 xml:lang="en">The species that includes hepatitis C virus, the cause of hepatitis C in humans.</obo:IAO_0000116>
         <obo:IAO_0000118>Hepatitis C virus</obo:IAO_0000118>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_3052230"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
-        <owl:annotatedTarget xml:lang="en">A genus of FLAVIVIRIDAE causing parenterally-transmitted HEPATITIS C which is associated with transfusions and drug abuse. Hepatitis C virus is the type species.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <owl:annotatedTarget xml:lang="en">The species that includes hepatitis C virus, the cause of hepatitis C in humans.</owl:annotatedTarget>
+        <obo:IAO_0000119 xml:lang="en">MIDAS Coordination Center</obo:IAO_0000119>
     </owl:Axiom>
     
 
@@ -5023,7 +5026,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_36469"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">Small proteinaceous infectious particles which resist inactivation by procedures that modify NUCLEIC ACIDS and contain an abnormal isoform of a cellular protein which is a major and necessary component. The abnormal (scrapie) isoform is PrPSc (PRPSC PROTEINS) and the cellular isoform PrPC (PRPC PROTEINS). The primary amino acid sequence of the two isoforms is identical. Human diseases caused by prions include CREUTZFELDT-JAKOB SYNDROME; GERSTMANN-STRAUSSLER SYNDROME; and INSOMNIA, FATAL FAMILIAL.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5038,7 +5041,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_37124"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A species of ALPHAVIRUS causing an acute dengue-like fever.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5053,7 +5056,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_445"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">Gram-negative aerobic rods, isolated from surface water or thermally polluted lakes or streams. Member are pathogenic for man. Legionella pneumophila is the causative agent for LEGIONNAIRES&apos; DISEASE.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5068,7 +5071,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_4751"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A kingdom of eukaryotic, heterotrophic organisms that live parasitically as saprobes, including MUSHROOMS; YEASTS; smuts, molds, etc. They reproduce either sexually or asexually, and have life cycles that range from simple to complex. Filamentous fungi, commonly known as molds, refer to those that grow as multicellular colonies.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5083,7 +5086,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_485"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A species of gram-negative, aerobic bacteria primarily found in purulent venereal discharges. It is the causative agent of GONORRHEA.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5098,7 +5101,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_487"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A species of gram-negative, aerobic BACTERIA. It is a commensal and pathogen only of humans, and can be carried asymptomatically in the NASOPHARYNX. When found in cerebrospinal fluid it is the causative agent of cerebrospinal meningitis (MENINGITIS, MENINGOCOCCAL). It is also found in venereal discharges and blood. There are at least 13 serogroups based on antigenic differences in the capsular polysaccharides; the ones causing most meningitis infections being A, B, C, Y, and W-135. Each serogroup can be further classified by serotype, serosubtype, and immunotype.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5113,7 +5116,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_520"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A species of gram-negative, aerobic bacteria that is the causative agent of WHOOPING COUGH. Its cells are minute coccobacilli that are surrounded by a slime sheath.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5128,7 +5131,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_5500"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A mitosporic fungal genus which causes COCCIDIOIDOMYCOSIS.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5143,7 +5146,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_562"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A species of gram-negative, facultatively anaerobic, rod-shaped bacteria (GRAM-NEGATIVE FACULTATIVELY ANAEROBIC RODS) commonly found in the lower part of the intestine of warm-blooded animals. It is usually nonpathogenic, but some strains are known to produce DIARRHEA and pyogenic infections. Pathogenic strains (virotypes) are classified by their specific pathogenic mechanisms such as toxins (ENTEROTOXIGENIC ESCHERICHIA COLI), etc.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5158,7 +5161,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_5820"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A genus of protozoa that comprise the malaria parasites of mammals. Four species infect humans (although occasional infections with primate malarias may occur). These are PLASMODIUM FALCIPARUM; PLASMODIUM MALARIAE; PLASMODIUM OVALE, and PLASMODIUM VIVAX. Species causing infection in vertebrates other than man include: PLASMODIUM BERGHEI; PLASMODIUM CHABAUDI; P. vinckei, and PLASMODIUM YOELII in rodents; P. brasilianum, PLASMODIUM CYNOMOLGI; and PLASMODIUM KNOWLESI in monkeys; and PLASMODIUM GALLINACEUM in chickens.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5173,7 +5176,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_590"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A genus of gram-negative, facultatively anaerobic, rod-shaped bacteria that utilizes citrate as a sole carbon source. It is pathogenic for humans, causing enteric fevers, gastroenteritis, and bacteremia. Food poisoning is the most common clinical manifestation. Organisms within this genus are separated on the basis of antigenic characteristics, sugar fermentation patterns, and bacteriophage susceptibility.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5188,7 +5191,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_620"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A genus of gram-negative, facultatively anaerobic, rod-shaped bacteria that ferments sugar without gas production. Its organisms are intestinal pathogens of man and other primates and cause bacillary dysentery (DYSENTERY, BACILLARY).</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5203,7 +5206,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_64320"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">An arbovirus in the FLAVIVIRUS genus of the family FLAVIVIRIDAE. Originally isolated in the Zika Forest of UGANDA it has been introduced to Asia and the Americas.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5218,7 +5221,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_6448"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A class in the phylum MOLLUSCA comprised of SNAILS and slugs. The former have coiled external shells and the latter usually lack shells.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5233,7 +5236,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_666"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">The etiologic agent of CHOLERA.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5248,7 +5251,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_6935"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">Blood-sucking acarid parasites of the order Ixodida comprising two families: the softbacked ticks (ARGASIDAE) and hardbacked ticks (IXODIDAE). Ticks are larger than their relatives, the MITES. They penetrate the skin of their host by means of highly specialized, hooked mouth parts and feed on its blood. Ticks attack all groups of terrestrial vertebrates. In humans they are responsible for many TICK-BORNE DISEASES, including the transmission of ROCKY MOUNTAIN SPOTTED FEVER; TULAREMIA; BABESIOSIS; AFRICAN SWINE FEVER; and RELAPSING FEVER. (From Barnes, Invertebrate Zoology, 5th ed, pp543-44)</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5263,7 +5266,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_70999"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A subfamily of assassin bugs (REDUVIIDAE) that are obligate blood-suckers of vertebrates. Included are the genera TRIATOMA; RHODNIUS; and PANSTRONGYLUS, which are vectors of TRYPANOSOMA CRUZI, the agent of CHAGAS DISEASE in humans.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5278,7 +5281,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_7147"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">An order of the class Insecta. Wings, when present, number two and distinguish Diptera from other so-called flies, while the halteres, or reduced hindwings, separate Diptera from other insects with one pair of wings. The order includes the families Calliphoridae, Oestridae, Phoridae, SARCOPHAGIDAE, Scatophagidae, Sciaridae, SIMULIIDAE, Tabanidae, Therevidae, Trypetidae, CERATOPOGONIDAE; CHIRONOMIDAE; CULICIDAE; DROSOPHILIDAE; GLOSSINIDAE; MUSCIDAE; TEPHRITIDAE; and PSYCHODIDAE. The larval form of Diptera species are called maggots (see LARVA).</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5293,7 +5296,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_7157"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A family of the order DIPTERA that comprises the mosquitoes. The larval stages are aquatic, and the adults can be recognized by the characteristic WINGS, ANIMAL venation, the scales along the wing veins, and the long proboscis. Many species are of particular medical importance.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5308,7 +5311,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_7198"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">Small, hairy, moth-like flies which are of considerable public health importance as vectors of certain pathogenic organisms. Important disease-related genera are PHLEBOTOMUS, Lutzomyia, and Sergentomyia.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5323,7 +5326,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_7393"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">Bloodsucking flies of the genus Glossina, found primarily in equatorial Africa. Several species are intermediate hosts of trypanosomes.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5338,7 +5341,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_7509"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">An order of parasitic, blood-sucking, wingless INSECTS with the common name of fleas.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5353,7 +5356,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_780"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">A genus of gram-negative, aerobic, rod-shaped bacteria often surrounded by a protein microcapsular layer and slime layer. The natural cycle of its organisms generally involves a vertebrate and an invertebrate host. Species of the genus are the etiological agents of human diseases, such as typhus.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5368,7 +5371,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_813"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">Type species of CHLAMYDIA causing a variety of ocular and urogenital diseases.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5386,7 +5389,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000116"/>
         <owl:annotatedTarget xml:lang="en">Members of the species Homo sapiens.</owl:annotatedTarget>
-        <oboInOwl:source xml:lang="en">From NIH National Library of Medicine, National Center for Biotechnology Information; Medical Subject Headings (MeSH) thesaurus</oboInOwl:source>
+        <oboInOwl:source xml:lang="en">From the Medical Subject Headings (MeSH) thesaurus, NIH National Library of Medicine</oboInOwl:source>
     </owl:Axiom>
     
 
@@ -5782,7 +5785,7 @@ agent seroprevalence will depend on a type of infectious agent and a population.
     <!-- http://purl.obolibrary.org/obo/SO_0001260 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/SO_0001260">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000031"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000040"/>
         <obo:IAO_0000115 xml:lang="en">A collection of discontinuous sequences.</obo:IAO_0000115>
         <obo:IAO_0000412>http://purl.obolibrary.org/obo/so/2021-11-22/so.owl</obo:IAO_0000412>
         <oboInOwl:hasDbXref>SO:ke</oboInOwl:hasDbXref>
@@ -6639,6 +6642,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas139">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000624"/>
         <obo:IAO_0000115 xml:lang="en">A count of diagnostic tests that occurred in a population in a given temporal region.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">No specific restriction is asserted because MIDAS has no class for diagnostic testing; the general pattern is inherited from &apos;count of events occurring in a population&apos;.</obo:IAO_0000116>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">count of diagnostic tests performed in a population</rdfs:label>
     </owl:Class>
@@ -6851,7 +6855,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas154">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas157"/>
-        <obo:IAO_0000115 xml:lang="en">A model that represents trait evolution and predicts trait values using phylogeny as a basis.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">A mathematical model that represents trait evolution and predicts trait values using phylogeny as a basis.</obo:IAO_0000115>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119>http://edamontology.org/operation_0324</obo:IAO_0000119>
         <rdfs:label xml:lang="en">phylogenetic model</rdfs:label>
@@ -6886,7 +6890,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas157">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000064"/>
-        <obo:IAO_0000115 xml:lang="en">A model that represents a system, process or phenomenon with mathematical concepts and equations, in order to simulate, analyze or predict its behavior.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">An algorithm that models a system, process or phenomenon with mathematical concepts and equations, in order to simulate, analyze or predict its behavior.</obo:IAO_0000115>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">http://purl.obolibrary.org/obo/NCIT_C16870</obo:IAO_0000119>
         <rdfs:label xml:lang="en">mathematical model</rdfs:label>
@@ -7355,7 +7359,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas44">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000064"/>
-        <obo:IAO_0000115 xml:lang="en">A model built using machine learning methods.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">An algorithm that is a model built using machine learning methods.</obo:IAO_0000115>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">machine learning model</rdfs:label>
     </owl:Class>
@@ -7881,6 +7885,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas86">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000624"/>
         <obo:IAO_0000115 xml:lang="en">A count of recoveries that occurred in a population in a given temporal region.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">No specific restriction is asserted because MIDAS has no class for the recovery process; the general pattern is inherited from &apos;count of events occurring in a population&apos;.</obo:IAO_0000116>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">count of recoveries in a population</rdfs:label>
     </owl:Class>
