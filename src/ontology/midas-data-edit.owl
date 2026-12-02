@@ -155,6 +155,9 @@
     <!-- http://purl.obolibrary.org/obo/IAO_0000600 -->
 
     <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000600">
+        <obo:IAO_0000117 xml:lang="en">person:Alan Ruttenberg</obo:IAO_0000117>
+        <obo:IAO_0000119 xml:lang="en">Person:Barry Smith</obo:IAO_0000119>
+        <obo:IAO_0000600 xml:lang="en">Primitive terms in a highest-level ontology such as BFO are terms which are so basic to our understanding of reality that there is no way of defining them in a non-circular fashion. For these, therefore, we can provide only elucidations, supplemented by examples and by axioms</obo:IAO_0000600>
         <rdfs:label xml:lang="en">elucidation</rdfs:label>
     </owl:AnnotationProperty>
     
@@ -202,6 +205,9 @@
     <!-- http://purl.org/dc/elements/1.1/date -->
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/date">
+        <obo:IAO_0000115 xml:lang="en">A point or period of time associated with an event in the lifecycle of the resource.</obo:IAO_0000115>
+        <obo:IAO_0000119>https://www.dublincore.org/specifications/dublin-core/dcmi-terms/</obo:IAO_0000119>
+        <rdfs:comment xml:lang="en">Date may be used to express temporal information at any level of granularity. Recommended practice is to express the date, date/time, or period of time according to ISO 8601-1 [ISO 8601-1] or a published profile of the ISO standard, such as the W3C Note on Date and Time Formats [W3CDTF] or the Extended Date/Time Format Specification [EDTF]. If the full date is unknown, month and year (YYYY-MM) or just year (YYYY) may be used. Date ranges may be specified using ISO 8601 period of time specification in which start and end dates are separated by a &apos;/&apos; (slash) character. Either the start or end date may be missing.</rdfs:comment>
         <rdfs:label xml:lang="en">Date</rdfs:label>
     </owl:AnnotationProperty>
     
@@ -229,6 +235,8 @@
     <!-- http://purl.org/dc/terms/description -->
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description">
+        <obo:IAO_0000115 xml:lang="en">An account of the resource.</obo:IAO_0000115>
+        <obo:IAO_0000119>https://www.dublincore.org/specifications/dublin-core/dcmi-terms/</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Description</rdfs:label>
     </owl:AnnotationProperty>
     
@@ -237,6 +245,9 @@
     <!-- http://purl.org/dc/terms/license -->
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license">
+        <obo:IAO_0000115 xml:lang="en">A legal document giving official permission to do something with the resource.</obo:IAO_0000115>
+        <obo:IAO_0000119>ttps://www.dublincore.org/specifications/dublin-core/dcmi-terms/</obo:IAO_0000119>
+        <rdfs:comment xml:lang="en">Recommended practice is to identify the license document with a URI. If this is not possible or feasible, a literal value that identifies the license may be provided.</rdfs:comment>
         <rdfs:label xml:lang="en">License</rdfs:label>
     </owl:AnnotationProperty>
     
@@ -245,6 +256,8 @@
     <!-- http://purl.org/dc/terms/title -->
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title">
+        <obo:IAO_0000115 xml:lang="en">A name given to the resource.</obo:IAO_0000115>
+        <obo:IAO_0000119>https://www.dublincore.org/specifications/dublin-core/dcmi-terms/</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Title</rdfs:label>
     </owl:AnnotationProperty>
     
@@ -3004,6 +3017,7 @@ Every behaviour is associated with mental processes, but not every mental proces
         <obo:IAO_0000116 xml:lang="en">An entity a is an object aggregate if and only if there is a mutually exhaustive and pairwise disjoint partition of a into objects</obo:IAO_0000116>
         <obo:IAO_0000116 xml:lang="en">BFO 2 Reference: object aggregates may gain and lose parts while remaining numerically identical (one and the same individual) over time. This holds both for aggregates whose membership is determined naturally (the aggregate of cells in your body) and aggregates determined by fiat (a baseball team, a congressional committee).</obo:IAO_0000116>
         <obo:IAO_0000119>ISBN:978-3-938793-98-5pp124-158#Thomas Bittner and Barry Smith, &apos;A Theory of Granular Partitions&apos;, in K. Munn and B. Smith (eds.), Applied Ontology: An Introduction, Frankfurt/Lancaster: ontos, 2008, 125-158.</obo:IAO_0000119>
+        <obo:IAO_0000600 xml:lang="en">b is an object aggregate means: b is a material entity consisting exactly of a plurality of objects as member_parts at all times at which b exists. (axiom label in BFO2 Reference: [025-004])</obo:IAO_0000600>
         <rdfs:comment>Definition: A material entity [snap:MaterialEntity] that is a mereological sum of separate object [snap:Object] entities and possesses non-connected boundaries.</rdfs:comment>
         <rdfs:comment>Examples: a heap of stones, a group of commuters on the subway, a collection of random bacteria, a flock of geese, the patients in a hospital</rdfs:comment>
         <rdfs:comment>Synonyms: substance aggregate</rdfs:comment>
@@ -3037,6 +3051,9 @@ Every behaviour is associated with mental processes, but not every mental proces
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000038">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000003"/>
+        <obo:IAO_0000112 xml:lang="en">the temporal region during which a process occurs.</obo:IAO_0000112>
+        <obo:IAO_0000116 xml:lang="en">BFO 2 Reference: A temporal interval is a special kind of one-dimensional temporal region, namely one that is self-connected (is without gaps or breaks).</obo:IAO_0000116>
+        <obo:IAO_0000600 xml:lang="en">A one-dimensional temporal region is a temporal region that is extended. (axiom label in BFO2 Reference: [103-001])</obo:IAO_0000600>
         <rdfs:label xml:lang="en">one-dimensional temporal region</rdfs:label>
     </owl:Class>
     
