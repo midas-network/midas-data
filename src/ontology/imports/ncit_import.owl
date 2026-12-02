@@ -67,16 +67,6 @@
     
 
 
-    <!-- http://purl.obolibrary.org/obo/NCIT_C172305 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C172305">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20181"/>
-        <obo:IAO_0000115>A computer application that requires an active internet connection and that uses HTTP as its primary communications protocol.</obo:IAO_0000115>
-        <rdfs:label>Web Application</rdfs:label>
-    </owl:Class>
-    
-
-
     <!-- http://purl.obolibrary.org/obo/NCIT_C173755 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C173755">

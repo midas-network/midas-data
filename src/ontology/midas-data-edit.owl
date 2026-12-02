@@ -28,7 +28,7 @@
         <rdfs:comment xml:lang="en">Logical axioms on several classes copied from the Apollo-SV release of 2026-07-19. To match MIDAS&apos;s COB alignment, three OBI classes were replaced by COB classes: OBI_0100026 (organism) by COB_0000022, OBI_0000047 (processed material) by COB_0000026, and OBI_0000011 (planned process) by COB_0000035 (completely executed planned process).</rdfs:comment>
         <rdfs:comment xml:lang="en">MIDAS is not an OBO Foundry ontology, but it follows the OBO Foundry principles as good practice and reuses OBO terms. MIDAS term IRIs (http://w3id.org/midas-metadata/midasN) are permanent: they are never reused or deleted, and terms that are no longer needed are made obsolete.</rdfs:comment>
         <rdfs:comment xml:lang="en">The MIDAS Ontology by the MIDAS Coordination Center is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). When you reuse it, give appropriate credit by citing the MIDAS Ontology and keeping the original ontology IRI (http://midasnetwork.us/ontology/midas-data.owl) and term IRIs. Terms imported from other ontologies (e.g. Apollo-SV, MONDO, NCBITaxon, MeSH, BFO, IAO, NCIt) keep their original IRIs and remain under the terms of their source ontologies.</rdfs:comment>
-        <rdfs:comment xml:lang="en">The MeSH classes (http://id.nlm.nih.gov/mesh/) under Conceptual Entity are used as a topic vocabulary. Their subclass links follow MeSH&apos;s broader/narrower tree and mean &quot;narrower topic&quot;, not a formal &quot;is a&quot;.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The classes under Conceptual Entity (NCIT_C20181) — MeSH (http://id.nlm.nih.gov/mesh/) descriptors and some NCIt and MIDAS classes — form a topic vocabulary for the MIDAS Catalog. Their subclass links mean &quot;narrower topic&quot;, not a formal &quot;is a&quot;. They are not used in logical axioms, and no class has a parent both in this vocabulary and in the BFO-aligned part of the ontology.</rdfs:comment>
         <rdfs:comment xml:lang="en">The ontology IRI changed from http://midasnetwork.us/datasets/midas-data.owl (which did not resolve) to http://midasnetwork.us/ontology/midas-data.owl after the 2026-07-23 version.</rdfs:comment>
         <rdfs:seeAlso rdf:resource="https://github.com/midas-network/midas-data/issues"/>
         <owl:priorVersion rdf:resource="http://midasnetwork.us/datasets/v2026-07-23/midas-data.owl"/>
@@ -5420,6 +5420,9 @@ agent seroprevalence will depend on a type of infectious agent and a population.
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C172305">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000010"/>
+        <obo:IAO_0000115>A computer application that requires an active internet connection and that uses HTTP as its primary communications protocol.</obo:IAO_0000115>
+        <obo:IAO_0000119>NCIT:C172305</obo:IAO_0000119>
+        <rdfs:label>Web Application</rdfs:label>
     </owl:Class>
     
 
@@ -5610,7 +5613,6 @@ agent seroprevalence will depend on a type of infectious agent and a population.
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/OGMS_0000098">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000096"/>
-        <obo:IAO_0000115 xml:lang="en">TODO</obo:IAO_0000115>
         <obo:IAO_0000116 xml:lang="en">A health care process in which a patient is admitted to a hospital as an inpatient and receives care there.</obo:IAO_0000116>
         <rdfs:label xml:lang="en">hospitalization</rdfs:label>
     </owl:Class>
@@ -6026,6 +6028,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas03">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that specifies the level of detail of a location, such as ADMIN0, ADMIN1, country or state (several levels can apply).</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">Legacy identifier with a leading zero, kept because it was published in 2025. The identifier midas3 is reserved and will never be assigned.</obo:IAO_0000116>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:comment xml:lang="en">The allowed values (e.g. country, ADMIN1) are maintained in the MIDAS Catalog. They are based on GeoNames feature classes, such as &quot;Dependent political entity&quot; or &quot;First-order administrative division&quot;, plus common terms (e.g. from https://en.wikipedia.org/wiki/Administrative_division) to help with data entry.</rdfs:comment>
         <rdfs:label xml:lang="en">geographical resolution</rdfs:label>
@@ -6038,6 +6041,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas04">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that consists of expertise-driven estimates from epidemiologists, modelers or others with domain knowledge.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">Legacy identifier with a leading zero, kept because it was published in 2025. It is a different term from midas4 (obsolete COVID-19); tools must compare full identifiers and never strip leading zeros.</obo:IAO_0000116>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <oboInOwl:hasExactSynonym xml:lang="en">expert opinion</oboInOwl:hasExactSynonym>
         <rdfs:label xml:lang="en">expert assessment</rdfs:label>
@@ -6166,7 +6170,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas109">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
         <obo:IAO_0000115 xml:lang="en">A data set that is about variability or diversity within a population that can influence their health outcomes, risk factors, and response to interventions.</obo:IAO_0000115>
-        <obo:IAO_0000116 xml:lang="en">The release of July 2026 named the variability itself (&apos;Health Heterogeneity&apos;). The current label and definition correct this and the term now denotes the data sets about it. The term&apos;s use in the MIDAS Catalog is unchanged.</obo:IAO_0000116>
+        <obo:IAO_0000116 xml:lang="en">The release of July 2026 named the variability itself (&apos;Health Heterogeneity&apos;), but the term was used to tag data sets about it. The current label and definition correct this. The term&apos;s use in the MIDAS Catalog is unchanged.</obo:IAO_0000116>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">health heterogeneity data set</rdfs:label>
     </owl:Class>
@@ -6702,12 +6706,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas144">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
-                <owl:someValuesFrom rdf:resource="http://id.nlm.nih.gov/mesh/D010802"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A data set representing one or more phylogenetic trees.</obo:IAO_0000115>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">phylogenetic tree data set</rdfs:label>
@@ -6842,12 +6840,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas153">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000794"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/NCIT_C19442"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">An infectious disease control strategy action specification that is realized in public communication via television, radio, newspapers, pamphlets, telephone, or other media, intended to influence health or social behaviors.</obo:IAO_0000115>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">media campaign action specification</rdfs:label>
@@ -7022,7 +7014,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A count of emergency department visits that occurred in a population in a given temporal region.</obo:IAO_0000115>
-        <obo:IAO_0000116 xml:lang="en">The release of July 2026 defined this term as a data set about emergency department visits (&apos;emergency department visit dataset&apos;). The current label and definition correct this and denotes the count those data sets contain, following the Apollo-SV count pattern. The term&apos;s use in the MIDAS Catalog is unchanged.</obo:IAO_0000116>
+        <obo:IAO_0000116 xml:lang="en">The release of July 2026 defined this term as a data set about emergency department visits (&apos;emergency department visit dataset&apos;), although its parent was &apos;population count&apos; and its subclasses were already counts. The current label and definition correct this, following the Apollo-SV count pattern. The term&apos;s use in the MIDAS Catalog is unchanged.</obo:IAO_0000116>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">count of emergency department visits in a population</rdfs:label>
     </owl:Class>
@@ -7303,6 +7295,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas4">
         <obo:IAO_0000115 xml:lang="en">Associated with the 2019-2020 COVID-19 outbreak.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">Not the same term as midas04 (expert assessment).</obo:IAO_0000116>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/MONDO_0100096"/>
         <rdfs:label xml:lang="en">obsolete COVID-19</rdfs:label>
         <rdfs:seeAlso>ICD Code U07.1</rdfs:seeAlso>
@@ -7351,7 +7344,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas43">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
         <obo:IAO_0000115 xml:lang="en">A data set including data about social, economic, and/or mental health impact.</obo:IAO_0000115>
-        <obo:IAO_0000116 xml:lang="en">The release of July 2026 named the impacts themselves (&apos;socio-economic impacts&apos;). The current label and definition correct this and the term now denotes the data sets about them. The term&apos;s use in the MIDAS Catalog is unchanged.</obo:IAO_0000116>
+        <obo:IAO_0000116 xml:lang="en">The release of July 2026 named the impacts themselves (&apos;socio-economic impacts&apos;), but the term was used to tag data sets about them, as its subclasses show. The current label and definition correct this. The term&apos;s use in the MIDAS Catalog is unchanged.</obo:IAO_0000116>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">socio-economic impact data set</rdfs:label>
     </owl:Class>
