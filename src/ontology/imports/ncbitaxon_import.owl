@@ -182,20 +182,20 @@
     
 
 
-    <!-- http://purl.obolibrary.org/obo/NCBITaxon_138 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_138">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2"/>
-        <rdfs:label>Borrelia</rdfs:label>
-    </owl:Class>
-    
-
-
     <!-- http://purl.obolibrary.org/obo/NCBITaxon_138950 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_138950">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_12059"/>
         <rdfs:label>Enterovirus C</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCBITaxon_139 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_139">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2"/>
+        <rdfs:label>Borreliella burgdorferi</rdfs:label>
     </owl:Class>
     
 
