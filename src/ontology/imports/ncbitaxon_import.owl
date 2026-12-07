@@ -254,12 +254,6 @@
     
 
 
-    <!-- http://purl.obolibrary.org/obo/NCBITaxon_186536 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_186536"/>
-    
-
-
     <!-- http://purl.obolibrary.org/obo/NCBITaxon_1980442 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_1980442">
@@ -316,6 +310,15 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_2759">
         <rdfs:label>Eukaryota</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCBITaxon_3044781 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCBITaxon_3044781">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_10239"/>
+        <rdfs:label>Orthoebolavirus</rdfs:label>
     </owl:Class>
     
 
