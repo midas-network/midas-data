@@ -18,7 +18,6 @@
         <owl:imports rdf:resource="http://midasnetwork.us/ontology/imports/mondo_import.owl"/>
         <owl:imports rdf:resource="http://midasnetwork.us/ontology/imports/ncbitaxon_import.owl"/>
         <owl:imports rdf:resource="http://midasnetwork.us/ontology/imports/ncit_import.owl"/>
-        <owl:imports rdf:resource="http://w3id.org/midas-metadata/restore-topic-scheme"/>
         <terms:creator xml:lang="en">MIDAS Coordination Center</terms:creator>
         <terms:description xml:lang="en">An ontology for describing resources in the MIDAS (Models of Infectious Disease Agent Study) Catalog, covering biological scale, artifact type, modeling, infectious diseases and pathogens, populations, control strategies, surveillance, counts and research topics. It is not meant to be a general ontology of infectious disease epidemiology.</terms:description>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -218,16 +217,6 @@
         <obo:IAO_0000115 xml:lang="en">The nature or genre of the resource.</obo:IAO_0000115>
         <rdfs:comment xml:lang="en">Recommended practice is to use a controlled vocabulary such as the DCMI Type Vocabulary [DCMI-TYPE]. To describe the file format, physical medium, or dimensions of the resource, use the Format element.</rdfs:comment>
         <rdfs:label xml:lang="en">Type</rdfs:label>
-    </owl:AnnotationProperty>
-    
-
-
-    <!-- http://purl.org/dc/terms/created -->
-
-    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/created">
-        <obo:IAO_0000115 xml:lang="en">Date of creation of the resource.</obo:IAO_0000115>
-        <obo:IAO_0000119>https://www.dublincore.org/specifications/dublin-core/dcmi-terms/</obo:IAO_0000119>
-        <rdfs:label xml:lang="en">Date Created</rdfs:label>
     </owl:AnnotationProperty>
     
 
@@ -5441,7 +5430,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas103">
         <obo:IAO_0000115 xml:lang="en">One Health is a collaborative, multisectoral, and transdisciplinary approach — working at the local, regional, national, and global levels — with the goal of achieving optimal health outcomes recognizing the interconnection between people, animals, plants, and their shared environment. (U.S. Government Definition, established 2017)</obo:IAO_0000115>
-        <obo:IAO_0100001 rdf:resource="http://id.nlm.nih.gov/mesh/D000074823"/>
+        <oboInOwl:consider rdf:resource="http://id.nlm.nih.gov/mesh/D000074823"/>
         <rdfs:label xml:lang="en">obsolete One Health</rdfs:label>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
@@ -6289,10 +6278,9 @@ last accessed: 14/01/2014</obo:IAO_0000119>
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/COB_0000022"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">A disposition of a microorganism to survive or grow in the presence of an antimicrobial agent at a concentration that normally inhibits or kills it.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">A disposition of a microbe to survive or grow in the presence of an antimicrobial agent at a concentration that normally inhibits or kills it.</obo:IAO_0000115>
         <obo:IAO_0000116 xml:lang="en">Defined in MIDAS because the drug resistance term of IDO is obsolete; follows IDO&apos;s analysis of resistance as a disposition (Goldfain et al.). The MeSH topics Drug Resistance and Drug Resistance, Microbial are used to tag resources about it.</obo:IAO_0000116>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
-        <terms:created>2026-12-07</terms:created>
         <rdfs:label xml:lang="en">antimicrobial resistance</rdfs:label>
         <rdfs:seeAlso rdf:resource="http://id.nlm.nih.gov/mesh/D004352"/>
     </owl:Class>
@@ -8385,7 +8373,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
         <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
         <obo:IAO_0000115 xml:lang="en">A concept scheme of the topics used to classify resources in the MIDAS Catalog by what they are about, drawn from MeSH, NCIt and MIDAS.</obo:IAO_0000115>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
-        <terms:created>2026-12-07</terms:created>
         <rdfs:label xml:lang="en">MIDAS research topics</rdfs:label>
         <skos:hasTopConcept rdf:resource="http://id.nlm.nih.gov/mesh/D001686"/>
         <skos:hasTopConcept rdf:resource="http://id.nlm.nih.gov/mesh/D004778"/>
