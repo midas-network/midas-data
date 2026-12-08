@@ -108,6 +108,7 @@ midas-data.owl: $(SRC) $(IMPORTS) $(MIRRORS) $(IMPORTDIR)/add-defined-by.ru | bu
 	$(ROBOT) merge --input $< $(patsubst %, --input %, $(IMPORTS)) \
 	query --update $(IMPORTDIR)/add-defined-by.ru \
 	reason --reasoner HermiT --equivalent-classes-allowed none \
+	--exclude-tautologies structural \
 	annotate \
 	--ontology-iri "$(MIDAS)/midas-data.owl" \
 	--version-iri "$(MIDAS)/v$(TODAY)/midas-data.owl" \

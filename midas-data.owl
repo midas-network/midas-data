@@ -6296,7 +6296,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas0 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas0">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">A medical diagnosis associated with a given outbreak or dataset related to that outbreak. Usually will refer to an ICD, NCIT, UMLS, or similar code.</obo:IAO_0000115>
         <rdfs:comment xml:lang="en">Obsoleted without replacement.</rdfs:comment>
         <rdfs:label xml:lang="en">obsolete diagnosis</rdfs:label>
@@ -6334,7 +6333,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas10 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas10">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">An information content entity that broadly categorizes the kinds of entries that might be annotated with this ontology.</obo:IAO_0000115>
         <rdfs:comment xml:lang="en">Obsoleted after July 2026. The kind of digital object is now recorded with the Dublin Core property dc:type (http://purl.org/dc/elements/1.1/type); its values are the classes for each kind, such as catalog, dashboard, repository, educational resource, software and data collection.</rdfs:comment>
         <rdfs:label xml:lang="en">obsolete digital object type</rdfs:label>
@@ -6369,7 +6367,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas103 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas103">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">One Health is a collaborative, multisectoral, and transdisciplinary approach — working at the local, regional, national, and global levels — with the goal of achieving optimal health outcomes recognizing the interconnection between people, animals, plants, and their shared environment. (U.S. Government Definition, established 2017)</obo:IAO_0000115>
         <oboInOwl:consider rdf:resource="http://id.nlm.nih.gov/mesh/D000074823"/>
         <rdfs:label xml:lang="en">obsolete One Health</rdfs:label>
@@ -6405,7 +6402,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas110 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas110">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Decision support systems (DSS) utilize technology to aid in the prevention, detection, and response to infectious disease</obo:IAO_0000115>
         <rdfs:comment xml:lang="en">Obsoleted without replacement.</rdfs:comment>
         <rdfs:label xml:lang="en">obsolete Decision Support Systems</rdfs:label>
@@ -6428,7 +6424,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas112 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas112">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Artificially created model, developed using data and statistical methods, that samples or resembles a real population.</obo:IAO_0000115>
         <obo:IAO_0000119 xml:lang="en">From The Decision Lab. n.d. &quot;The Decision Lab - Behavioral Science, Applied.&quot; Accessed July 25, 2025. https://thedecisionlab.com/reference-guide/statistics/synthetic-population.</obo:IAO_0000119>
         <obo:IAO_0100001 rdf:resource="http://w3id.org/midas-metadata/midas147"/>
@@ -6694,7 +6689,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas13 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas13">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Code that allows users to change input and obtain modified output (interactive)</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000010"/>
         <rdfs:label xml:lang="en">obsolete Software</rdfs:label>
@@ -6865,7 +6859,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas14 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas14">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">A collection of data presented in a formatted and defined manner, along with metadata enabling interpretation of that data. Might be one of the elements in a catalog or repository</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/IAO_0001000"/>
         <oboInOwl:consider rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
@@ -7137,7 +7130,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas16 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas16">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">An algorithm that specifies the method or type of model used to achieve a modeling purpose.</obo:IAO_0000115>
         <oboInOwl:consider rdf:resource="http://purl.obolibrary.org/obo/IAO_0000064"/>
         <rdfs:label xml:lang="en">obsolete modeling method</rdfs:label>
@@ -7281,7 +7273,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas19 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas19">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Data on occurrences of different pathogen species, strains, clades, or variants.</obo:IAO_0000115>
         <oboInOwl:consider rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000497"/>
         <oboInOwl:consider rdf:resource="http://purl.obolibrary.org/obo/NCIT_C14419"/>
@@ -7295,7 +7286,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas2 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas2">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">The subject of the digital object - what it is about.</obo:IAO_0000115>
         <rdfs:comment xml:lang="en">Obsoleted after July 2026. The subject of a digital object is now recorded with the Dublin Core property dc:subject (http://purl.org/dc/elements/1.1/subject).</rdfs:comment>
         <rdfs:label xml:lang="en">obsolete topic</rdfs:label>
@@ -7308,7 +7298,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas20 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas20">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">An environmental dataset about natural cover of land surface such as forest, plains, rock, etc. or about human land development.</obo:IAO_0000115>
         <oboInOwl:consider rdf:resource="http://w3id.org/midas-metadata/midas151"/>
         <oboInOwl:consider rdf:resource="http://w3id.org/midas-metadata/midas152"/>
@@ -7372,7 +7361,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas25 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas25">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Code for facilitating access to modeling data from a remote source.</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000799"/>
         <rdfs:label xml:lang="en">obsolete Data retrieval/API</rdfs:label>
@@ -7406,7 +7394,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas28 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas28">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Construction and/or visualization of phylogenetic trees based on sequence data</obo:IAO_0000115>
         <oboInOwl:consider rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000563"/>
         <oboInOwl:consider rdf:resource="http://w3id.org/midas-metadata/midas144"/>
@@ -7419,7 +7406,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas29 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas29">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Analysis and comparison of DNA, RNA, or other sequence data. Includes all types of analysis, including alignment, cleaning, and other comparisons.</obo:IAO_0000115>
         <oboInOwl:consider rdf:resource="http://purl.obolibrary.org/obo/SO_0001260"/>
         <oboInOwl:consider rdf:resource="http://w3id.org/midas-metadata/midas145"/>
@@ -7479,7 +7465,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas34 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas34">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Information about diagnostic tests, results, including serology tests, PCR, and other tests</obo:IAO_0000115>
         <oboInOwl:consider rdf:resource="http://w3id.org/midas-metadata/midas139"/>
         <oboInOwl:consider rdf:resource="http://w3id.org/midas-metadata/midas148"/>
@@ -7504,7 +7489,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas36 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas36">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Data describing human behavior in terms of shopping gathering, transit, etc.</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://w3id.org/midas-metadata/midas131"/>
         <rdfs:label xml:lang="en">obsolete Behavior (shopping, gathering, transit data)</rdfs:label>
@@ -7527,7 +7511,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas38 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas38">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Counts of cases, deaths, etc. Often includes multiple types of counts as not compatible with more specific labels. Information about diagnostic tests, results, including serology tests, PCR, and other tests. Can include various methods of estimation, including the COVID-19 Forecast and Scenario Hubs</obo:IAO_0000115>
         <oboInOwl:consider rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000032"/>
         <rdfs:label xml:lang="en">obsolete case counts</rdfs:label>
@@ -7551,7 +7534,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas4 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas4">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Associated with the 2019-2020 COVID-19 outbreak.</obo:IAO_0000115>
         <obo:IAO_0000116 xml:lang="en">Not the same term as midas04 (expert assessment).</obo:IAO_0000116>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/MONDO_0100096"/>
@@ -7577,7 +7559,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas41 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas41">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Information about population counts, and counts for subgroups</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000159"/>
         <rdfs:label xml:lang="en">obsolete Demographics</rdfs:label>
@@ -7624,7 +7605,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas45 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas45">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Events that were cancelled due to an outbreak</obo:IAO_0000115>
         <oboInOwl:consider rdf:resource="http://w3id.org/midas-metadata/midas159"/>
         <oboInOwl:consider rdf:resource="http://w3id.org/midas-metadata/midas160"/>
@@ -7637,7 +7617,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas46 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas46">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Increases in deaths potentially attributable to an outbreak</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000608"/>
         <rdfs:label xml:lang="en">obsolete Excess mortality</rdfs:label>
@@ -7673,7 +7652,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas49 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas49">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Expertise-driven estimates from epidemiologists, modelers, or others with domain knowledge</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://w3id.org/midas-metadata/midas04"/>
         <rdfs:label xml:lang="en">obsolete expert opinion forecasts</rdfs:label>
@@ -7696,7 +7674,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas50 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas50">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Health systems/providers participating in some aspect of relevant data</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000595"/>
         <rdfs:label xml:lang="en">obsolete Health systems</rdfs:label>
@@ -7708,7 +7685,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas51 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas51">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Includes diagnosed cases, deaths, hospitalizations. Also known as line lists.</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000397"/>
         <rdfs:label xml:lang="en">obsolete Individual cases reported</rdfs:label>
@@ -7742,7 +7718,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas54 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas54">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Impacts of outbreak on human movement</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000602"/>
         <rdfs:label xml:lang="en">obsolete Mobility (outbreak impact)</rdfs:label>
@@ -7788,7 +7763,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas58 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas58">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Numbers of deaths</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000542"/>
         <rdfs:label xml:lang="en">obsolete Deaths</rdfs:label>
@@ -7800,7 +7774,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas59 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas59">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Information about vaccination, lockdowns, school closures, other interventions</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000604"/>
         <rdfs:label xml:lang="en">obsolete Public health interventions and policies</rdfs:label>
@@ -7825,7 +7798,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas60 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas60">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Where tests are available, how many tests, etc.</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000610"/>
         <rdfs:label xml:lang="en">obsolete Testing availability</rdfs:label>
@@ -7837,7 +7809,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas61 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas61">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Places where outbreaks are transmitted.</obo:IAO_0000115>
         <rdfs:comment xml:lang="en">Obsoleted without replacement.</rdfs:comment>
         <rdfs:label xml:lang="en">obsolete Transmission settings (places)</rdfs:label>
@@ -7871,7 +7842,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas64 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas64">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Counts of inpatients by region, facility, etc.</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000627"/>
         <rdfs:label xml:lang="en">obsolete Hospitalizations</rdfs:label>
@@ -7883,7 +7853,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas65 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas65">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Policies undertaken to slow spread or otherwise combat outbreaks</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000086"/>
         <rdfs:label xml:lang="en">obsolete Interventions</rdfs:label>
@@ -7918,7 +7887,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas68 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas68">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Estimates of understanding potential impacts of aspects of human behavior on transmission risk, often under different scenarios.</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000174"/>
         <rdfs:comment>Need a clearer distinction to distinguish from other parameter estimation.</rdfs:comment>
@@ -7931,7 +7899,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas69 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas69">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Models of interactions between entities that might impact outbreak progression.</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000612"/>
         <rdfs:label xml:lang="en">obsolete network modeling</rdfs:label>
@@ -7966,7 +7933,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas71 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas71">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Data regarding the availability or administration of vaccinations.</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000609"/>
         <rdfs:label xml:lang="en">obsolete Vaccinations</rdfs:label>
@@ -7978,7 +7944,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas72 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas72">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Information about the educational institutions that either paused in-person instruction or closed entirely in response to an outbreak.</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000605"/>
         <rdfs:label xml:lang="en">obsolete School closures</rdfs:label>
@@ -7990,7 +7955,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas73 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas73">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Information about population mobility: Flights , trains, general travel, cruise ships, etc.</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000602"/>
         <rdfs:label xml:lang="en">obsolete Mobility (travel data)</rdfs:label>
@@ -8002,7 +7966,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas74 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas74">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Information about media, coverage about a topic</obo:IAO_0000115>
         <oboInOwl:consider rdf:resource="http://w3id.org/midas-metadata/midas85"/>
         <rdfs:label xml:lang="en">obsolete media</rdfs:label>
@@ -8025,7 +7988,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas76 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas76">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Groups of people relevant to specific locations - schools, nursing homes, prisons, etc.</obo:IAO_0000115>
         <rdfs:comment xml:lang="en">Obsoleted without replacement.</rdfs:comment>
         <rdfs:label xml:lang="en">obsolete location-specific</rdfs:label>
@@ -8049,7 +8011,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas78 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas78">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Estimates of parameter values based on expert opinion</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://w3id.org/midas-metadata/midas04"/>
         <rdfs:label xml:lang="en">obsolete expert assessments of parameter values</rdfs:label>
@@ -8061,7 +8022,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas79 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas79">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Actions of groups of people in response to outbreaks.</obo:IAO_0000115>
         <oboInOwl:consider rdf:resource="http://w3id.org/midas-metadata/midas131"/>
         <rdfs:label xml:lang="en">obsolete behavior (response to outbreaks)</rdfs:label>
@@ -8085,7 +8045,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas80 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas80">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Data about high-risk areas, and places where transmission is likely to happen.</obo:IAO_0000115>
         <rdfs:comment xml:lang="en">Obsoleted without replacement.</rdfs:comment>
         <rdfs:label xml:lang="en">obsolete Transmission settings (high-risk area data)</rdfs:label>
@@ -8109,7 +8068,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas82 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas82">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Rates of compliance with policies/interventions including mask wearing, facility closures, large events, etc.</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000139"/>
         <rdfs:label xml:lang="en">obsolete policy adherence</rdfs:label>
@@ -8262,7 +8220,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas92 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas92">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">A range of activities focused on preventing, managing, and mitigating health issues in wild animal populations, including disease prevention, public health considerations, etc.</obo:IAO_0000115>
         <oboInOwl:consider rdf:resource="http://w3id.org/midas-metadata/midas161"/>
         <oboInOwl:consider rdf:resource="http://w3id.org/midas-metadata/midas162"/>
@@ -8304,7 +8261,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas95 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas95">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">Dynamic models are [..] called dynamic because they describe how system properties change over time: a gene&apos;s expression level, the abundance of an endangered species, the mercury level in different organs within an individual, and so on.</obo:IAO_0000115>
         <oboInOwl:consider rdf:resource="http://w3id.org/midas-metadata/midas157"/>
         <rdfs:comment>From &quot;Chapter 1: What are Dynamic Models?&quot; Ellner, Stephen P., and John Guckenheimer. 2006. Dynamic Models in Biology. Princeton University Press. https://doi.org/10.2307/j.ctvcm4h1q.</rdfs:comment>
@@ -8365,7 +8321,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://www.w3.org/2004/02/skos/core#Concept -->
 
     <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#Concept">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">An idea or notion; a unit of thought.</obo:IAO_0000115>
         <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2004/02/skos/core"/>
         <rdfs:label xml:lang="en">Concept</rdfs:label>
@@ -8376,7 +8331,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://www.w3.org/2004/02/skos/core#ConceptScheme -->
 
     <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#ConceptScheme">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115 xml:lang="en">A set of concepts, optionally including statements about semantic relationships between those concepts.</obo:IAO_0000115>
         <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2004/02/skos/core"/>
         <rdfs:label xml:lang="en">Concept Scheme</rdfs:label>
