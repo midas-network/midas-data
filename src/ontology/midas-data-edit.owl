@@ -5440,11 +5440,18 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas109 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas109">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
-        <obo:IAO_0000115 xml:lang="en">A data set that is about variability or diversity within a population that can influence their health outcomes, risk factors, and response to interventions.</obo:IAO_0000115>
-        <obo:IAO_0000116 xml:lang="en">The release of July 2026 named the variability itself (&apos;Health Heterogeneity&apos;), but the term was used to tag data sets about it. The current label and definition correct this. The term&apos;s use in the MIDAS Catalog is unchanged.</obo:IAO_0000116>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/PCO_0000001"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A quality of a population of organisms that is the variability or diversity among its members that can influence their health outcomes, risk factors and response to interventions.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">The release of July 2026 labeled this term &apos;Health Heterogeneity&apos; and defined it as the variability itself; MIDAS keeps that meaning. Data sets about health heterogeneity have their own term, health heterogeneity data set (midas169).</obo:IAO_0000116>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
-        <rdfs:label xml:lang="en">health heterogeneity data set</rdfs:label>
+        <obo:IAO_0000118 xml:lang="en">Health Heterogeneity</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">health heterogeneity</rdfs:label>
     </owl:Class>
     
 
@@ -5461,17 +5468,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     
 
 
-    <!-- http://w3id.org/midas-metadata/midas110 -->
-
-    <owl:Class rdf:about="http://w3id.org/midas-metadata/midas110">
-        <obo:IAO_0000115 xml:lang="en">Decision support systems (DSS) utilize technology to aid in the prevention, detection, and response to infectious disease</obo:IAO_0000115>
-        <rdfs:comment xml:lang="en">Obsoleted without replacement.</rdfs:comment>
-        <rdfs:label xml:lang="en">obsolete Decision Support Systems</rdfs:label>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </owl:Class>
-    
-
-
     <!-- http://w3id.org/midas-metadata/midas111 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas111">
@@ -5479,19 +5475,6 @@ last accessed: 14/01/2014</obo:IAO_0000119>
         <obo:IAO_0000115 xml:lang="en">A planned process that uses various metrics to assess the performance and effectiveness of a model.</obo:IAO_0000115>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">model evaluation</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- http://w3id.org/midas-metadata/midas112 -->
-
-    <owl:Class rdf:about="http://w3id.org/midas-metadata/midas112">
-        <obo:IAO_0000115 xml:lang="en">Artificially created model, developed using data and statistical methods, that samples or resembles a real population.</obo:IAO_0000115>
-        <obo:IAO_0000119 xml:lang="en">From The Decision Lab. n.d. &quot;The Decision Lab - Behavioral Science, Applied.&quot; Accessed July 25, 2025. https://thedecisionlab.com/reference-guide/statistics/synthetic-population.</obo:IAO_0000119>
-        <obo:IAO_0100001 rdf:resource="http://w3id.org/midas-metadata/midas147"/>
-        <rdfs:comment xml:lang="en">By accurately representing a population, it can then be used for various simulations, analyses, and decision-making processes across multiple fields such as public health, urban planning, and social sciences.</rdfs:comment>
-        <rdfs:label xml:lang="en">obsolete Synthetic Populations</rdfs:label>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
     
 
@@ -6287,6 +6270,42 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     
 
 
+    <!-- http://w3id.org/midas-metadata/midas166 -->
+
+    <owl:Class rdf:about="http://w3id.org/midas-metadata/midas166">
+        <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas131"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:someValuesFrom rdf:resource="http://w3id.org/midas-metadata/midas81"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A data set about the frequency of interactions between individuals in different settings, at different times, etc.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">New term (December 2026) for data sets about contact rates, which the draft of November 2026 had put on midas81; midas81 keeps its July 2026 meaning, contact rate.</obo:IAO_0000116>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">contact rate data set</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/midas-metadata/midas169 -->
+
+    <owl:Class rdf:about="http://w3id.org/midas-metadata/midas169">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:someValuesFrom rdf:resource="http://w3id.org/midas-metadata/midas109"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A data set that is about variability or diversity within a population that can influence their health outcomes, risk factors, and response to interventions.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">New term (December 2026) for data sets about health heterogeneity, which the draft of November 2026 had put on midas109; midas109 keeps its July 2026 meaning, health heterogeneity.</obo:IAO_0000116>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">health heterogeneity data set</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://w3id.org/midas-metadata/midas17 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas17">
@@ -6316,6 +6335,24 @@ last accessed: 14/01/2014</obo:IAO_0000119>
         <obo:IAO_0000116 xml:lang="en">The release of July 2026 defined this term as a data set about emergency department visits (&apos;emergency department visit dataset&apos;), although its parent was &apos;population count&apos; and its subclasses were already counts. The current label and definition correct this, following the Apollo-SV count pattern. The term&apos;s use in the MIDAS Catalog is unchanged.</obo:IAO_0000116>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">count of emergency department visits in a population</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/midas-metadata/midas170 -->
+
+    <owl:Class rdf:about="http://w3id.org/midas-metadata/midas170">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:someValuesFrom rdf:resource="http://w3id.org/midas-metadata/midas43"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A data set including data about social, economic, and/or mental health impact.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">New term (December 2026) for data sets about socio-economic impacts, which the draft of November 2026 had put on midas43; midas43 keeps its July 2026 meaning, socio-economic impact.</obo:IAO_0000116>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">socio-economic impact data set</rdfs:label>
     </owl:Class>
     
 
@@ -6539,7 +6576,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas35 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas35">
-        <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas43"/>
+        <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas170"/>
         <obo:IAO_0000115 xml:lang="en">A socio-economic impact data set that is about the impact of an outbreak on humanitarian efforts.</obo:IAO_0000115>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <oboInOwl:hasExactSynonym xml:lang="en">aid/response data set</oboInOwl:hasExactSynonym>
@@ -6644,11 +6681,12 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas43 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas43">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000100"/>
-        <obo:IAO_0000115 xml:lang="en">A data set including data about social, economic, and/or mental health impact.</obo:IAO_0000115>
-        <obo:IAO_0000116 xml:lang="en">The release of July 2026 named the impacts themselves (&apos;socio-economic impacts&apos;), but the term was used to tag data sets about them, as its subclasses show. The current label and definition correct this. The term&apos;s use in the MIDAS Catalog is unchanged.</obo:IAO_0000116>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
+        <obo:IAO_0000115 xml:lang="en">A process in a human population that is a social, economic or mental health consequence of an infectious disease outbreak.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">The release of July 2026 labeled this term &apos;socio-economic impacts&apos; and defined it as the impacts themselves (social, economic and mental health); MIDAS keeps that meaning. Data sets about these impacts have their own term, socio-economic impact data set (midas170).</obo:IAO_0000116>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
-        <rdfs:label xml:lang="en">socio-economic impact data set</rdfs:label>
+        <obo:IAO_0000118 xml:lang="en">socio-economic impacts</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">socio-economic impact</rdfs:label>
     </owl:Class>
     
 
@@ -6813,7 +6851,7 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas57 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas57">
-        <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas109"/>
+        <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas169"/>
         <obo:IAO_0000115 xml:lang="en">A health heterogeneity data set that aggregates descriptions of multiple factors affecting susceptibility to infection or disease.</obo:IAO_0000115>
         <obo:IAO_0000116 xml:lang="en">The release of July 2026 labeled this term &apos;risk factors&apos; and placed it under &apos;control strategy census&apos;. As its July definition said, it was used to tag data sets that aggregate descriptions of risk factors. The current label, definition and parent correct this. The term&apos;s use in the MIDAS Catalog is unchanged.</obo:IAO_0000116>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
@@ -7118,11 +7156,18 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas81 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas81">
-        <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas131"/>
-        <obo:IAO_0000115 xml:lang="en">A data set about the frequency of interactions between individuals in different settings, at different times, etc.</obo:IAO_0000115>
-        <obo:IAO_0000116 xml:lang="en">The release of July 2026 labeled this term &apos;contact rates&apos; and defined it as the frequency of interactions itself. It was used to tag data sets about contact rates, which the current label and definition state. The term&apos;s use in the MIDAS Catalog is unchanged.</obo:IAO_0000116>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/PCO_0000001"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A quality of a population of organisms that is the frequency of contacts between its members over a time interval, in a given setting such as a household, school or workplace.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">The release of July 2026 labeled this term &apos;contact rates&apos; and defined it as the frequency of interactions itself; MIDAS keeps that meaning. Data sets about contact rates have their own term, contact rate data set (midas166).</obo:IAO_0000116>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
-        <rdfs:label xml:lang="en">contact rate data set</rdfs:label>
+        <obo:IAO_0000118 xml:lang="en">contact rates</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">contact rate</rdfs:label>
     </owl:Class>
     
 
@@ -7323,11 +7368,13 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     <!-- http://w3id.org/midas-metadata/midas95 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas95">
-        <obo:IAO_0000115 xml:lang="en">Dynamic models are [..] called dynamic because they describe how system properties change over time: a gene&apos;s expression level, the abundance of an endangered species, the mercury level in different organs within an individual, and so on.</obo:IAO_0000115>
-        <oboInOwl:consider rdf:resource="http://w3id.org/midas-metadata/midas157"/>
-        <rdfs:comment>From &quot;Chapter 1: What are Dynamic Models?&quot; Ellner, Stephen P., and John Guckenheimer. 2006. Dynamic Models in Biology. Princeton University Press. https://doi.org/10.2307/j.ctvcm4h1q.</rdfs:comment>
-        <rdfs:label xml:lang="en">obsolete Dynamic Models</rdfs:label>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas157"/>
+        <obo:IAO_0000115 xml:lang="en">A mathematical model that describes how the properties of a system change over time.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">Made obsolete in the draft of November 2026 and reinstated in December 2026, before any release showed it as obsolete. The release of July 2026 had it as Dynamic Models under modeling method.</obo:IAO_0000116>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
+        <obo:IAO_0000118 xml:lang="en">dynamic models</obo:IAO_0000118>
+        <obo:IAO_0000119 xml:lang="en">Adapted from &quot;Chapter 1: What are Dynamic Models?&quot; Ellner, Stephen P., and John Guckenheimer. 2006. Dynamic Models in Biology. Princeton University Press. https://doi.org/10.2307/j.ctvcm4h1q.</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">dynamic model</rdfs:label>
     </owl:Class>
     
 
@@ -7583,6 +7630,19 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     
 
 
+    <!-- http://id.nlm.nih.gov/mesh/D002980 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/D002980">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <obo:IAO_0000115 xml:lang="en">The longterm manifestations of WEATHER. (McGraw-Hill Dictionary of Scientific and Technical Terms, 6th ed)</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0004560</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">Climate</rdfs:label>
+        <skos:broader rdf:resource="http://id.nlm.nih.gov/mesh/D004777"/>
+        <skos:inScheme rdf:resource="http://w3id.org/midas-metadata/midas164"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://id.nlm.nih.gov/mesh/D003142 -->
 
     <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/D003142">
@@ -7676,6 +7736,19 @@ last accessed: 14/01/2014</obo:IAO_0000119>
         <obo:IAO_0000119>MESH:M0006988</obo:IAO_0000119>
         <rdfs:label xml:lang="en">Ecology</rdfs:label>
         <skos:broader rdf:resource="http://id.nlm.nih.gov/mesh/D001695"/>
+        <skos:inScheme rdf:resource="http://w3id.org/midas-metadata/midas164"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/D004777 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/D004777">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <obo:IAO_0000115 xml:lang="en">The external elements and conditions which surround, influence, and affect the life and development of an organism or population.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0007500</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">Environment</rdfs:label>
+        <skos:broader rdf:resource="http://id.nlm.nih.gov/mesh/D004778"/>
         <skos:inScheme rdf:resource="http://w3id.org/midas-metadata/midas164"/>
     </owl:NamedIndividual>
     
@@ -7866,6 +7939,19 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     
 
 
+    <!-- http://id.nlm.nih.gov/mesh/D008962 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/D008962">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <obo:IAO_0000115 xml:lang="en">Theoretical representations that simulate the behavior or activity of systems, processes, or phenomena. They include the use of mathematical equations, computers, and other electronic equipment.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0013977</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">Models, Theoretical</rdfs:label>
+        <skos:broader rdf:resource="http://id.nlm.nih.gov/mesh/D008919"/>
+        <skos:inScheme rdf:resource="http://w3id.org/midas-metadata/midas164"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://id.nlm.nih.gov/mesh/D010802 -->
 
     <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/D010802">
@@ -7932,6 +8018,20 @@ last accessed: 14/01/2014</obo:IAO_0000119>
         <rdfs:seeAlso rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000545"/>
         <skos:broader rdf:resource="http://id.nlm.nih.gov/mesh/D006306"/>
         <skos:broader rdf:resource="http://id.nlm.nih.gov/mesh/D015980"/>
+        <skos:inScheme rdf:resource="http://w3id.org/midas-metadata/midas164"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://id.nlm.nih.gov/mesh/D011336 -->
+
+    <owl:NamedIndividual rdf:about="http://id.nlm.nih.gov/mesh/D011336">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <obo:IAO_0000115 xml:lang="en">The study of chance processes or the relative frequency characterizing a chance process.</obo:IAO_0000115>
+        <obo:IAO_0000119>MESH:M0017597</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">Probability</rdfs:label>
+        <skos:broader rdf:resource="http://id.nlm.nih.gov/mesh/D013223"/>
+        <skos:broader rdf:resource="http://id.nlm.nih.gov/mesh/D055641"/>
         <skos:inScheme rdf:resource="http://w3id.org/midas-metadata/midas164"/>
     </owl:NamedIndividual>
     
@@ -8276,6 +8376,34 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     
 
 
+    <!-- http://purl.obolibrary.org/obo/NCIT_C71478 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/NCIT_C71478">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <obo:IAO_0000115 xml:lang="en">A measure of the inherent variability of repeated observation measurements of a quantity including quantities evaluated by statistical methods and by other means.</obo:IAO_0000115>
+        <obo:IAO_0000119>NCIT:C71478</obo:IAO_0000119>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/ncit.owl"/>
+        <rdfs:label xml:lang="en">Uncertainty</rdfs:label>
+        <skos:broader rdf:resource="http://id.nlm.nih.gov/mesh/D011336"/>
+        <skos:inScheme rdf:resource="http://w3id.org/midas-metadata/midas164"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/NCIT_C80324 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/NCIT_C80324">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <obo:IAO_0000115 xml:lang="en">An agent of disease; a disease producer.</obo:IAO_0000115>
+        <obo:IAO_0000119>NCIT:C80324</obo:IAO_0000119>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/ncit.owl"/>
+        <rdfs:label xml:lang="en">Pathogen</rdfs:label>
+        <skos:inScheme rdf:resource="http://w3id.org/midas-metadata/midas164"/>
+        <skos:topConceptOf rdf:resource="http://w3id.org/midas-metadata/midas164"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://w3id.org/midas-metadata/midas102 -->
 
     <owl:NamedIndividual rdf:about="http://w3id.org/midas-metadata/midas102">
@@ -8367,6 +8495,38 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     
 
 
+    <!-- http://w3id.org/midas-metadata/midas110 -->
+
+    <owl:NamedIndividual rdf:about="http://w3id.org/midas-metadata/midas110">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <obo:IAO_0000115 xml:lang="en">The use of computer-based systems to support decisions on the prevention, detection and response to infectious diseases.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">Made obsolete in the draft of November 2026 and reinstated in December 2026 as a SKOS concept of the scheme MIDAS research topics (it was an OWL class in July 2026): MIDAS uses it as a topic to describe people. The IRI is unchanged.</obo:IAO_0000116>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">decision support systems</rdfs:label>
+        <skos:broader rdf:resource="http://id.nlm.nih.gov/mesh/D007254"/>
+        <skos:broader rdf:resource="http://id.nlm.nih.gov/mesh/D015980"/>
+        <skos:inScheme rdf:resource="http://w3id.org/midas-metadata/midas164"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://w3id.org/midas-metadata/midas112 -->
+
+    <owl:NamedIndividual rdf:about="http://w3id.org/midas-metadata/midas112">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <obo:IAO_0000115 xml:lang="en">Artificially created populations, developed using data and statistical methods, that sample or resemble a real population.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">Made obsolete in the draft of November 2026 (replaced by synthetic population data set) and reinstated in December 2026 as a SKOS concept of the scheme MIDAS research topics (it was an OWL class in July 2026): MIDAS uses it as a topic to describe people. The IRI is unchanged.</obo:IAO_0000116>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
+        <obo:IAO_0000119 xml:lang="en">Adapted from The Decision Lab. n.d. &quot;The Decision Lab - Behavioral Science, Applied.&quot; Accessed July 25, 2025. https://thedecisionlab.com/reference-guide/statistics/synthetic-population.</obo:IAO_0000119>
+        <rdfs:comment xml:lang="en">By accurately representing a population, it can then be used for various simulations, analyses, and decision-making processes across multiple fields such as public health, urban planning, and social sciences.</rdfs:comment>
+        <rdfs:label xml:lang="en">synthetic populations</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://w3id.org/midas-metadata/midas147"/>
+        <skos:broader rdf:resource="http://id.nlm.nih.gov/mesh/D003710"/>
+        <skos:inScheme rdf:resource="http://w3id.org/midas-metadata/midas164"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://w3id.org/midas-metadata/midas164 -->
 
     <owl:NamedIndividual rdf:about="http://w3id.org/midas-metadata/midas164">
@@ -8388,6 +8548,36 @@ last accessed: 14/01/2014</obo:IAO_0000119>
         <skos:hasTopConcept rdf:resource="http://id.nlm.nih.gov/mesh/D055614"/>
         <skos:hasTopConcept rdf:resource="http://id.nlm.nih.gov/mesh/D055641"/>
         <skos:hasTopConcept rdf:resource="http://purl.obolibrary.org/obo/NCIT_C20865"/>
+        <skos:hasTopConcept rdf:resource="http://purl.obolibrary.org/obo/NCIT_C80324"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://w3id.org/midas-metadata/midas167 -->
+
+    <owl:NamedIndividual rdf:about="http://w3id.org/midas-metadata/midas167">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <obo:IAO_0000115 xml:lang="en">The capacity of the health system of a geographical region to provide care, such as hospital beds, personal protective equipment supplies, nursing home capacity, testing sites or therapeutics.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">health system capacity</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://w3id.org/midas-metadata/midas21"/>
+        <skos:broader rdf:resource="http://id.nlm.nih.gov/mesh/D017530"/>
+        <skos:inScheme rdf:resource="http://w3id.org/midas-metadata/midas164"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://w3id.org/midas-metadata/midas168 -->
+
+    <owl:NamedIndividual rdf:about="http://w3id.org/midas-metadata/midas168">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <obo:IAO_0000115 xml:lang="en">The availability of vaccine doses in a geographical region over time, including their production, stockpiling and distribution.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">vaccine supply</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000609"/>
+        <rdfs:seeAlso rdf:resource="http://purl.obolibrary.org/obo/VO_0000001"/>
+        <skos:broader rdf:resource="http://w3id.org/midas-metadata/midas167"/>
+        <skos:inScheme rdf:resource="http://w3id.org/midas-metadata/midas164"/>
     </owl:NamedIndividual>
 </rdf:RDF>
 
