@@ -5717,6 +5717,17 @@ agent seroprevalence will depend on a type of infectious agent and a population.
     
 
 
+    <!-- http://purl.obolibrary.org/obo/NCIT_C14198 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C14198">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/COB_0000022"/>
+        <obo:IAO_0000115>An invertebrate animal (e.g., tick, mite, mosquito, bloodsucking fly) capable of transmitting an infectious agent among vertebrates.</obo:IAO_0000115>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/ncit.owl"/>
+        <rdfs:label>Disease Vector</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/NCIT_C14419 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/NCIT_C14419">
