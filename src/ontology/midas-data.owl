@@ -14,7 +14,7 @@
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
      xmlns:apollo_sv="http://purl.obolibrary.org/obo/apollo_sv.owl/">
     <owl:Ontology rdf:about="http://midasnetwork.us/ontology/midas-data.owl">
-        <owl:versionIRI rdf:resource="http://midasnetwork.us/ontology/v2026-12-09/midas-data.owl"/>
+        <owl:versionIRI rdf:resource="http://midasnetwork.us/ontology/v2026-12-10/midas-data.owl"/>
         <terms:creator xml:lang="en">MIDAS Coordination Center</terms:creator>
         <terms:description xml:lang="en">An ontology for describing resources in the MIDAS (Models of Infectious Disease Agent Study) Catalog, covering biological scale, artifact type, modeling, infectious diseases and pathogens, populations, control strategies, surveillance, counts and research topics. It is not meant to be a general ontology of infectious disease epidemiology.</terms:description>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -26,7 +26,7 @@
         <rdfs:comment xml:lang="en">The topics used to classify resources (from MeSH, NCIt and MIDAS) form the SKOS concept scheme MIDAS research topics (midas164); their skos:broader links follow the MeSH tree. Definitions of MeSH topics are taken from the MeSH scope notes (MeSH 2026).</rdfs:comment>
         <rdfs:seeAlso rdf:resource="https://github.com/midas-network/midas-data/issues"/>
         <owl:priorVersion rdf:resource="http://midasnetwork.us/datasets/v2026-07-23/midas-data.owl"/>
-        <owl:versionInfo>2026-12-09</owl:versionInfo>
+        <owl:versionInfo>2026-12-10</owl:versionInfo>
         <foaf:homepage rdf:resource="https://midasnetwork.us/ontology/index.html"/>
         <foaf:mbox rdf:resource="mailto:questions@midasnetwork.us"/>
     </owl:Ontology>
@@ -5994,6 +5994,17 @@ agent seroprevalence will depend on a type of infectious agent and a population.
     
 
 
+    <!-- http://purl.obolibrary.org/obo/PATO_0000011 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0000011">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <obo:IAO_0000115 xml:lang="en">A time quality inhering in a bearer by virtue of how long the bearer has existed.</obo:IAO_0000115>
+        <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/pato.owl"/>
+        <rdfs:label xml:lang="en">age</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/PATO_0000047 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0000047">
@@ -7295,6 +7306,74 @@ last accessed: 14/01/2014</obo:IAO_0000119>
     
 
 
+    <!-- http://w3id.org/midas-metadata/midas171 -->
+
+    <owl:Class rdf:about="http://w3id.org/midas-metadata/midas171">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000159"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/PATO_0000047"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A population demographic census in which the population data are divided by sex.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">sex-stratified population census</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/midas-metadata/midas172 -->
+
+    <owl:Class rdf:about="http://w3id.org/midas-metadata/midas172">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000159"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/OMRSE_00000209"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A population demographic census in which the population data are divided by gender.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">gender-stratified population census</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/midas-metadata/midas173 -->
+
+    <owl:Class rdf:about="http://w3id.org/midas-metadata/midas173">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000159"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/OMRSE_00000213"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A population demographic census in which the population data are divided by race.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">race-stratified population census</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://w3id.org/midas-metadata/midas174 -->
+
+    <owl:Class rdf:about="http://w3id.org/midas-metadata/midas174">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000159"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/OMRSE_00000205"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A population demographic census in which the population data are divided by ethnicity.</obo:IAO_0000115>
+        <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">ethnicity-stratified population census</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://w3id.org/midas-metadata/midas18 -->
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas18">
@@ -8016,6 +8095,12 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas75">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000159"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/PATO_0000011"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A population demographic census in which the population data are divided by age range.</obo:IAO_0000115>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <rdfs:label xml:lang="en">age-stratified population census</rdfs:label>
