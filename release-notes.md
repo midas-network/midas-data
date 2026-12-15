@@ -1,10 +1,19 @@
 # MIDAS Ontology: release notes (draft)
- 
+
+Changes between releases of the MIDAS Ontology, newest first.
+
+| Version | Status |
+|---|---|
+| [vYYYY-MM-DD](#vyyyy-mm-dd-draft) | draft |
+| v2026-07-23 | previous release |
+
+## vYYYY-MM-DD
+
 **Version:** vYYYY-MM-DD · **Previous release:** v2026-07-23
  
 This release realigns the MIDAS Ontology with Apollo-SV and OBO practice and prepares it for the new MIDAS Catalog. Most changes are structural: clearer term meanings, reused terms instead of local copies, and every class under BFO. The update and documentation were prepared with the help of Claude.
  
-## Important changes for users
+### Important changes for users
  
 - **New ontology IRI:** `http://midasnetwork.us/ontology/midas-data.owl`. It replaces `http://midasnetwork.us/datasets/midas-data.owl` (which was not resolving properly).
 
@@ -39,7 +48,7 @@ This release realigns the MIDAS Ontology with Apollo-SV and OBO practice and pre
 - **Research topics are now a SKOS vocabulary:** the scheme *MIDAS research topics* (midas164), with 80 topics from MeSH, NCIt and MIDAS. Eight MIDAS topics changed from classes to concepts and keep their IRIs: *computational epidemiology*, *outbreak science*, *parasite ecology*, *pathogen evolution*, *phylodynamics*, *science communication*, *decision support systems* and *synthetic populations*.
  
 
-## New content
+### New content
  
 - **71 new MIDAS classes.** Main groups:
   - data sets: intent, sequence, seroprevalence, phylogenetic tree, clinical trial and environment;
@@ -54,7 +63,7 @@ This release realigns the MIDAS Ontology with Apollo-SV and OBO practice and pre
   - PATO *age*;
   - updated NCBI Taxonomy IDs, for example *Orthoebolavirus*.
  
-## Changes to existing terms
+### Changes to existing terms
  
 - **Labels:** 35 MIDAS labels revised, to lower case, singular and with "data set". Abbreviations and slashes are removed, and the one-word labels have an *OBO foundry unique label*.
 - **Definitions:** rewritten as genus and differentia. Each term whose meaning was clarified since July has an editor note.
@@ -77,7 +86,7 @@ This release realigns the MIDAS Ontology with Apollo-SV and OBO practice and pre
   - "immunogen" (CHEBI:60816): the class was already **obsolete** in the previous version (July 2026).
   - "simulation time series" (APOLLO_SV:00000064): in the previous release (July 2026), it was an Apollo-SV class defined as "a time sampled measurement data set [...]". It was previously placed under "statistical model", which was a mistake. The class was removed and the new MIDAS ontology version now contains "modeling output" redefined as "predicted data item that is produced by running a model [...] or a simulated time series" and "time series model" defined as "statistical model that describes how a variable changes over time [...]".
  
-## Metadata and quality
+### Metadata and quality
  
 - **Header:** title, scope statement, license (CC BY 4.0), creator, homepage, contact, issue tracker, prior version and a reuse statement were added or updated.
 - **Quality checks:** 
