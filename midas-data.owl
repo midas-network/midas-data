@@ -7587,6 +7587,12 @@ last accessed: 14/01/2014</obo:IAO_0000119>
 
     <owl:Class rdf:about="http://w3id.org/midas-metadata/midas33">
         <rdfs:subClassOf rdf:resource="http://w3id.org/midas-metadata/midas7"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115 xml:lang="en">A literature catalog focused on a specific disease.</obo:IAO_0000115>
         <obo:IAO_0000117>MIDAS Coordination Center</obo:IAO_0000117>
         <obo:IAO_0000118 xml:lang="en">disease-specific collection</obo:IAO_0000118>
