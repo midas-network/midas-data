@@ -18,6 +18,11 @@
         <owl:imports rdf:resource="http://midasnetwork.us/ontology/imports/mondo_import.owl"/>
         <owl:imports rdf:resource="http://midasnetwork.us/ontology/imports/ncbitaxon_import.owl"/>
         <owl:imports rdf:resource="http://midasnetwork.us/ontology/imports/ncit_import.owl"/>
+        <dc:contributor>Harry Hochheiser</dc:contributor>
+        <dc:contributor>John Levander</dc:contributor>
+        <dc:contributor>Lucie Contamin</dc:contributor>
+        <dc:contributor>Wilbert van Panhuis</dc:contributor>
+        <dc:contributor>William R. Hogan</dc:contributor>
         <terms:creator xml:lang="en">MIDAS Coordination Center</terms:creator>
         <terms:description xml:lang="en">An ontology for describing resources in the MIDAS (Models of Infectious Disease Agent Study) Catalog, covering biological scale, artifact type, modeling, infectious diseases and pathogens, populations, control strategies, surveillance, counts and research topics. It is not meant to be a general ontology of infectious disease epidemiology.</terms:description>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
@@ -27,6 +32,7 @@
         <rdfs:comment xml:lang="en">The MIDAS Ontology by the MIDAS Coordination Center is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). When you reuse it, give appropriate credit by citing the MIDAS Ontology and keeping the original ontology IRI (http://midasnetwork.us/ontology/midas-data.owl) and term IRIs. Terms imported from other ontologies (e.g. Apollo-SV, MONDO, NCBITaxon, MeSH, BFO, IAO, NCIt) keep their original IRIs and remain under the terms of their source ontologies.</rdfs:comment>
         <rdfs:comment xml:lang="en">The ontology IRI changed from http://midasnetwork.us/datasets/midas-data.owl (which did not resolve) to http://midasnetwork.us/ontology/midas-data.owl after the 2026-07-23 version.</rdfs:comment>
         <rdfs:comment xml:lang="en">The topics used to classify resources (from MeSH, NCIt and MIDAS) form the SKOS concept scheme MIDAS research topics (midas164); their skos:broader links follow the MeSH tree. Definitions of MeSH topics are taken from the MeSH scope notes (MeSH 2026).</rdfs:comment>
+        <rdfs:comment>Responsible person: Harry Hochheiser, reachable at questions@midasnetwork.us.</rdfs:comment>
         <rdfs:seeAlso rdf:resource="https://github.com/midas-network/midas-data/issues"/>
         <owl:priorVersion rdf:resource="http://midasnetwork.us/datasets/v2026-07-23/midas-data.owl"/>
         <foaf:homepage rdf:resource="https://midasnetwork.us/ontology/index.html"/>
