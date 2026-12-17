@@ -14,7 +14,7 @@
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
      xmlns:apollo_sv="http://purl.obolibrary.org/obo/apollo_sv.owl/">
     <owl:Ontology rdf:about="http://midasnetwork.us/ontology/midas-data.owl">
-        <owl:versionIRI rdf:resource="http://midasnetwork.us/ontology/v2026-12-16/midas-data.owl"/>
+        <owl:versionIRI rdf:resource="http://midasnetwork.us/ontology/v2026-12-17/midas-data.owl"/>
         <dc:contributor>Harry Hochheiser</dc:contributor>
         <dc:contributor>John Levander</dc:contributor>
         <dc:contributor>Lucie Contamin</dc:contributor>
@@ -32,7 +32,7 @@
         <rdfs:comment>Responsible person: Harry Hochheiser, reachable at questions@midasnetwork.us.</rdfs:comment>
         <rdfs:seeAlso rdf:resource="https://github.com/midas-network/midas-data/issues"/>
         <owl:priorVersion rdf:resource="http://midasnetwork.us/datasets/v2026-07-23/midas-data.owl"/>
-        <owl:versionInfo>2026-12-16</owl:versionInfo>
+        <owl:versionInfo>2026-12-17</owl:versionInfo>
         <foaf:homepage rdf:resource="https://midasnetwork.us/ontology/index.html"/>
         <foaf:mbox rdf:resource="mailto:questions@midasnetwork.us"/>
     </owl:Ontology>

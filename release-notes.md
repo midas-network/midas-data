@@ -1,15 +1,15 @@
-# MIDAS Ontology: release notes (draft)
+# MIDAS Ontology: release notes
 
 Changes between releases of the MIDAS Ontology, newest first.
 
 | Version | Status |
 |---|---|
-| [vYYYY-MM-DD](#vyyyy-mm-dd-draft) | draft |
+| v2026-12-17 | released |
 | v2026-07-23 | previous release |
 
-## vYYYY-MM-DD
+## v2026-12-17
 
-**Version:** vYYYY-MM-DD · **Previous release:** v2026-07-23
+**Version:** v2026-12-17 · **Previous release:** v2026-07-23
  
 This release realigns the MIDAS Ontology with Apollo-SV and OBO practice and prepares it for the new MIDAS Catalog. Most changes are structural: clearer term meanings, reused terms instead of local copies, and every class under BFO. The update and documentation were prepared with the help of Claude.
  
@@ -17,7 +17,7 @@ This release realigns the MIDAS Ontology with Apollo-SV and OBO practice and pre
  
 - **New ontology IRI:** `http://midasnetwork.us/ontology/midas-data.owl`. It replaces `http://midasnetwork.us/datasets/midas-data.owl` (which was not resolving properly).
 
-- **44 external classes removed.** Each has a replacement or a "no term found" entry. All the mapping information is available in [`midas-data-removed-terms.sssom.tsv`](link).
+- **44 external classes removed.** Each has a replacement or a "no term found" entry. All the mapping information is available in [`midas-data-removed-terms.sssom.tsv`](./src/mappings/midas-data-removed-terms.sssom.tsv).
 
 - **13 MIDAS terms made obsolete.** Their IRIs are kept, and no ID is reused:
  

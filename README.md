@@ -4,7 +4,7 @@ The MIDAS Ontology describes the resources of the [MIDAS](https://midasnetwork.u
 
 - **Homepage:** https://midasnetwork.us/ontology/index.html
 - **Ontology IRI:** `http://midasnetwork.us/ontology/midas-data.owl`
-- **Version IRIs:** `http://midasnetwork.us/ontology/vYYYY-MM-DD/midas-data.owl`
+- **Version IRIs:** `http://midasnetwork.us/ontology/v2026-12-17/midas-data.owl`
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Issues and term requests:** https://github.com/midas-network/midas-data/issues
 - **Contact:** questions@midasnetwork.us
@@ -21,11 +21,11 @@ The MIDAS Ontology describes the resources of the [MIDAS](https://midasnetwork.u
 | File | Content |
 |---|---|
 | `midas-data.owl` | The released ontology (OWL, RDF/XML), with its imports merged |
-| `src/docs/CONTRIBUTING.md`| Documentation for contribution to the MIDAS Ontolgy|
+| `src/docs/CONTRIBUTING.md`| Documentation for contribution to the MIDAS Ontology|
 | `src/ontology/midas-data-edit.owl` | The edit file. Edit this one, never `midas-data.owl` |
 | `src/ontology/imports/` | `seed.txt` (the imported terms), the import modules, and SPARQL patches applied to imports |
 | `src/ontology/Makefile` | The build: imports, release, ROBOT report |
-| `midas-data-removed-terms.sssom.tsv` | Mappings for external classes removed since the 2026-07-23 release |
+| `src/mappings/midas-data-removed-terms.sssom.tsv` | Mappings for external classes removed since the 2026-07-23 release |
 | `midas-ontology.xlsx` | A readable export: classes, hierarchy, properties, topics, and the catalog vocabularies |
 
 ## Using the ontology
@@ -40,4 +40,4 @@ Please cite the MIDAS Ontology and keep the ontology IRI and the term IRIs when 
 
 ## Contributing
 
-Term requests, corrections and questions are welcome on the [issue tracker](https://github.com/midas-network/midas-data/issues). The editing rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
+Term requests, corrections and questions are welcome on the [issue tracker](https://github.com/midas-network/midas-data/issues). The editing rules are in [CONTRIBUTING.md](./src/docs/CONTRIBUTING.md).
