@@ -1,0 +1,82 @@
+#curie_map:
+#  APOLLO_SV: http://purl.obolibrary.org/obo/APOLLO_SV_
+#  CHEBI: http://purl.obolibrary.org/obo/CHEBI_
+#  CTO: http://purl.obolibrary.org/obo/CTO_
+#  DOID: http://purl.obolibrary.org/obo/DOID_
+#  EDAM: http://edamontology.org/
+#  EnvThes: http://vocabs.lter-europe.net/EnvThes/
+#  EUPATH: http://purl.obolibrary.org/obo/EUPATH_
+#  IAO: http://purl.obolibrary.org/obo/IAO_
+#  MESH: http://id.nlm.nih.gov/mesh/
+#  midas: http://w3id.org/midas-metadata/
+#  midasdatasets: http://midasnetwork.us/datasets/
+#  midasontology: http://midasnetwork.us/ontology/
+#  MONDO: http://purl.obolibrary.org/obo/MONDO_
+#  NCBITaxon: http://purl.obolibrary.org/obo/NCBITaxon_
+#  NCIT: http://purl.obolibrary.org/obo/NCIT_
+#  OBCS: http://purl.obolibrary.org/obo/OBCS_
+#  OBI: http://purl.obolibrary.org/obo/OBI_
+#  OGMS: http://purl.obolibrary.org/obo/OGMS_
+#  OMIT: http://purl.obolibrary.org/obo/OMIT_
+#  ONTOAVIDA: http://purl.obolibrary.org/obo/ONTOAVIDA_
+#  OntoDM: http://www.ontodm.com/OntoDM-core/OntoDM_
+#  PATO: http://purl.obolibrary.org/obo/PATO_
+#mapping_set_id: https://raw.githubusercontent.com/midas-network/midas-data/HEAD/src/mappings/midas-data-removed-terms.sssom.tsv
+#mapping_set_version: '2026-12-17'
+#mapping_set_title: 'MIDAS Ontology: replacements for classes removed between the 2026-07-23 release and the 2026-12-17 version'
+#mapping_set_description: Maps each class that was present in the 2026-07-23 release of the MIDAS Ontology but is absent from the 2026-12-17 version, for re-annotating MIDAS Catalog records. A row with object sssom:NoTermFound means the class has no suitable replacement and its records must be re-annotated manually.
+#license: https://creativecommons.org/licenses/by/4.0/
+#creator_label:
+#- MIDAS Coordination Center
+#mapping_date: '2026-12-17'
+#subject_source: midasdatasets:midas-data.owl
+#subject_source_version: http://midasnetwork.us/datasets/v2026-07-23/midas-data.owl
+#object_source: midasontology:midas-data.owl
+#object_source_version: http://midasnetwork.us/ontology/v2026-12-17/midas-data.owl
+#comment: 'Mapping types used during curation: exact = skos:exactMatch; broader = skos:broadMatch (the object is broader than the subject); narrower = skos:narrowMatch (the object is narrower); close = skos:closeMatch; none = object sssom:NoTermFound. NCIT:C176231 has two targets: the MeSH topic, and midas:midas44 for records that used it as a modeling method.'
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	comment
+NCIT:C16309	Artificial Intelligence	skos:exactMatch	MESH:D001185	Artificial Intelligence	semapv:ManualMappingCuration	Same concept, as a MeSH topic
+NCIT:C16347	Biostatistics	skos:exactMatch	MESH:D056808	Biostatistics	semapv:ManualMappingCuration	Same discipline, as a MeSH topic.
+CTO:0000220	clinical trial	skos:exactMatch	NCIT:C71104	Clinical Trial	semapv:ManualMappingCuration	Same concept
+DOID:0080600	COVID-19	skos:exactMatch	MONDO:0100096	COVID-19	semapv:ManualMappingCuration	Same disease
+DOID:4	disease	skos:exactMatch	OGMS:0000031	disease	semapv:ManualMappingCuration	Same concept
+NCIT:C17214	Disease Transmission	skos:exactMatch	MESH:D018562	Disease Transmission, Infectious	semapv:ManualMappingCuration	NCIt: passage of a disease from one individual to another, which is infectious transmission; used as a research topic in 2025.
+NCIT:C16556	Epidemiology	skos:exactMatch	MESH:D004813	Epidemiology	semapv:ManualMappingCuration	Same discipline, as a MeSH topic.
+OMIT:0015767	Global Health	skos:exactMatch	MESH:D014943	Global Health	semapv:ManualMappingCuration	Same concept, as a MeSH topic.
+NCIT:C15367	Health Risk Assessment	skos:exactMatch	midas:midas155	health risk assessment	semapv:ManualMappingCuration	Native successor.
+NCIT:C176231	Machine Learning	skos:closeMatch	MESH:D000069550	Machine Learning	semapv:ManualMappingCuration	Same concept, as a MeSH topic
+NCIT:C176231	Machine Learning	skos:closeMatch	midas:midas44	machine learning model	semapv:ManualMappingCuration	For machine learning model
+NCIT:C16870	Mathematical Model	skos:exactMatch	midas:midas157	mathematical model	semapv:ManualMappingCuration	Native successor.
+NCIT:C16825	Mathematics	skos:exactMatch	MESH:D008433	Mathematics	semapv:ManualMappingCuration	Same discipline, as a MeSH topic.
+DOID:3292	mpox	skos:exactMatch	MONDO:0002594	monkeypox	semapv:ManualMappingCuration	Same disease (mpox / monkeypox)
+NCIT:C17039	Public Health	skos:exactMatch	MESH:D011634	Public Health	semapv:ManualMappingCuration	Same discipline, as a MeSH topic.
+NCIT:C171586	Social Determinants of Health	skos:exactMatch	MESH:D064890	Social Determinants of Health	semapv:ManualMappingCuration	Same concept, as a MeSH topic.
+NCIT:C17449	Antibiotic Resistance	skos:broadMatch	MESH:D004352	Drug Resistance, Microbial	semapv:ManualMappingCuration	Antibiotic resistance is one kind of microbial drug resistance.
+NCIT:C18141	Computer Sciences	skos:broadMatch	MESH:D007254	Information Science	semapv:ManualMappingCuration	A field of study, like the old class; Information Science is broader and includes informatics (MeSH places Computing Methodologies under it).
+NCBITaxon:11676	Human immunodeficiency virus 1	skos:broadMatch	NCBITaxon:12721	Human immunodeficiency virus	semapv:ManualMappingCuration	HIV-1 is a type of HIV.
+NCBITaxon:11709	Human immunodeficiency virus 2	skos:broadMatch	NCBITaxon:12721	Human immunodeficiency virus	semapv:ManualMappingCuration	HIV-2 is a type of HIV.
+NCIT:C18011	Immunology	skos:broadMatch	MESH:D000486	Allergy and Immunology	semapv:ManualMappingCuration	Immunology is covered by the MeSH topic Allergy and Immunology.
+PATO:0001894	phenotypic sex	skos:broadMatch	PATO:0000047	biological sex	semapv:ManualMappingCuration	Not a synonym: in PATO, phenotypic sex is a subtype of biological sex.
+EnvThes:21604	research topic	skos:closeMatch	midas:midas164	MIDAS research topics	semapv:ManualMappingCuration	Retargeted 2026-12-17: Conceptual Entity was removed; research topic now corresponds to the SKOS concept scheme MIDAS research topics, which holds the topics.
+APOLLO_SV:00000593	abiotic ecosystem data set	skos:broadMatch	midas:midas150	environment information data set	semapv:ManualMappingCuration	Follows its published replacement (EUPATH environment information, itself mapped to this class).
+EDAM:topic_4013	Antimicrobial resistance	skos:closeMatch	MESH:D004352	Drug Resistance, Microbial	semapv:ManualMappingCuration	Antimicrobial resistance is close to microbial drug resistance.
+OBI:0001530	data service	skos:closeMatch	APOLLO_SV:00000799	data service software	semapv:ManualMappingCuration	A data service versus the software that provides it.
+EUPATH:0000587	environment information	skos:closeMatch	midas:midas150	environment information data set	semapv:ManualMappingCuration	Environment information (an ICE) versus a data set of it.
+ONTOAVIDA:00000002	executable file	skos:closeMatch	APOLLO_SV:00000525	compiled software code	semapv:ManualMappingCuration	An executable file holds compiled software code.
+NCIT:C85439	Graphics Visualization	skos:closeMatch	APOLLO_SV:00000564	data visualizer	semapv:ManualMappingCuration	NCIt: computer methods for creating images; nearest MIDAS term is a data visualizer.
+APOLLO_SV:00000600	hospital stay dataset	skos:closeMatch	APOLLO_SV:00000627	count of hospital stays in a population	semapv:ManualMappingCuration	Published under population count; hospital stay counts are the closest MIDAS term.
+NCIT:C54192	Package	skos:closeMatch	IAO:0000593	software library	semapv:ManualMappingCuration	NCIt defines Package generally; in MIDAS it meant code packages (libraries).
+EDAM:operation_0324	Phylogenetic analysis	skos:closeMatch	midas:midas154	phylogenetic model	semapv:ManualMappingCuration	Native successor (an analysis versus a model).
+APOLLO_SV:00000603	potentially infectious contact data set	skos:closeMatch	midas:midas166	contact rate data set	semapv:ManualMappingCuration	A data set about potentially infectious contacts; contact rate data set is the closest MIDAS term. Retargeted 2026-12-17 from midas81 (now contact rate) to midas166.
+OBCS:0000267	scenario analysis	skos:closeMatch	midas:midas156	scenario projection	semapv:ManualMappingCuration	Native successor (an analysis versus a projection).
+NCIT:C15719	Surveillance	skos:closeMatch	MESH:D062486	Public Health Surveillance	semapv:ManualMappingCuration	Same core definition; MeSH adds the public-health purpose.
+APOLLO_SV:00000607	vaccination administration census	skos:closeMatch	APOLLO_SV:00000626	count of vaccinations in a population	semapv:ManualMappingCuration	A census of vaccinations; counts of vaccinations are the closest MIDAS term.
+APOLLO_SV:00000639	vaccination with nirsevimab	skos:closeMatch	midas:midas113	immunization with nirsevimab	semapv:ManualMappingCuration	Closest native class: nirsevimab is an antibody, not a vaccine
+OntoDM:000037	ensemble specification	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	No suitable MIDAS term (ensemble projection is an output, not a specification).
+CHEBI:60816	immunogen	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	No suitable MIDAS term (its old target, Immunology, was a different kind of thing).
+APOLLO_SV:00000237	pathogen	skos:closeMatch	NCIT:C80324	Pathogen	semapv:ManualMappingCuration	Close match to the topic Pathogen (NCIt), added 2026-12-17. Data records should still be re-tagged with the specific pathogen taxon (e.g., SARS-CoV-2).
+APOLLO_SV:00000064	simulation time series	skos:exactMatch	sssom:NoTermFound		semapv:ManualMappingCuration	No replacement.
+NCBITaxon:810	Chlamydia	skos:narrowMatch	NCBITaxon:813	Chlamydia trachomatis	semapv:ManualMappingCuration	Replaced by the species.
+NCBITaxon:138	Borrelia	skos:narrowMatch	NCBITaxon:139	Borreliella burgdorferi	semapv:ManualMappingCuration	Replaced by the species: Borrelia was used as the agent of Lyme disease, which is Borreliella burgdorferi.
+OBCS:0000375	uncertainty quantification	skos:closeMatch	midas:midas163	model output uncertainty estimate	semapv:ManualMappingCuration	Replaced by the MIDAS class model output uncertainty estimate in the 2026-12-17 version: OBCS classifies uncertainty quantification as a planned process, while MIDAS used it for model outputs.
+NCBITaxon:186536	Ebolavirus	skos:exactMatch	NCBITaxon:3044781	Orthoebolavirus	semapv:ManualMappingCuration	Same genus under its new NCBI Taxonomy ID (the genus was renamed Orthoebolavirus by ICTV in 2023); replaced in the 2026-12-17 version.

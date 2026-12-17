@@ -1,0 +1,1229 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://midasnetwork.us/ontology/imports/apollo-sv_import.owl#"
+     xml:base="http://midasnetwork.us/ontology/imports/apollo-sv_import.owl"
+     xmlns:obo="http://purl.obolibrary.org/obo/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:apollo_sv="http://purl.obolibrary.org/obo/apollo_sv.owl/">
+    <owl:Ontology rdf:about="http://midasnetwork.us/ontology/imports/apollo-sv_import.owl"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000111 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000111"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000112 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000112"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000115 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000117 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000117"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000118 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000118"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000600 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000600"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/apollo_sv.owl/APOLLO_SV_0000040 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/apollo_sv.owl/APOLLO_SV_0000040"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000007 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000007">
+        <obo:IAO_0000115 xml:lang="en">A software application that provides a model of a real phenomenon based on a set of mathematical formulas.</obo:IAO_0000115>
+        <obo:IAO_0000600 xml:lang="en">A software application that provides a model of a real phenomenon based on a set of mathematical formulas.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>simulator</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">simulation software application</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000029 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000029">
+        <obo:IAO_0000115 xml:lang="en">A process that is applied to a population with the goal of preventing, or mitigating the severity of an infectious disease.</obo:IAO_0000115>
+        <obo:IAO_0000600 xml:lang="en">A process that is applied to a population with the goal of preventing, or mitigating the severity of an infectious disease.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">infectious disease control strategy execution</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000032 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000032">
+        <obo:IAO_0000115 xml:lang="en">A measurement datum that is the output of counting.</obo:IAO_0000115>
+        <obo:IAO_0000117>Mathias Brochhausen</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">A measurement datum that is the output of counting.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>count</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">count</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000033 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000033">
+        <obo:IAO_0000115 xml:lang="en">The planned process of finding the number of elements in a finite set of objects.</obo:IAO_0000115>
+        <obo:IAO_0000117>Mathias Brochhausen</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">The planned process of finding the number of elements in a finite set of objects.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">counting</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000047 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000047">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000795"/>
+        <obo:IAO_0000115 xml:lang="en">An action specification giving the number of vaccinations possible in a population during a specific time interval.</obo:IAO_0000115>
+        <obo:IAO_0000600 xml:lang="en">The counts of individuals that could be vaccinated in a population location per time step unit in the absence of any vaccine supply constraints.  It represents the capacity of medical system to vaccinate individuals.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">vaccination administration capacity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000075 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000075">
+        <obo:IAO_0000115 xml:lang="en">An objective specification that is realized by processes that are able or likely to stop the spread of a disease in a population.</obo:IAO_0000115>
+        <obo:IAO_0000600 xml:lang="en">An objective of achieving satisfactory control of epidemic spread through a population</obo:IAO_0000600>
+        <rdfs:comment xml:lang="en">typically, the process endpoint is achievement of R0 &lt; 1</rdfs:comment>
+        <rdfs:label xml:lang="en">infectious disease control objective specification</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000086 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000086">
+        <obo:IAO_0000115 xml:lang="en">A plan specification whose objective specification is an infectious disease control objective specification.</obo:IAO_0000115>
+        <obo:IAO_0000600 xml:lang="en">A plan with the goal of preventing or mitigating the effects of infections in a population due to one or more pathogens.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>InfectiousDiseaseControlMeasure</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:comment xml:lang="en">The essential goal of an infectious disease control strategy is to protect the susceptible organisms in a population.</rdfs:comment>
+        <rdfs:label xml:lang="en">infectious disease control strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000107 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000107">
+        <obo:IAO_0000115 xml:lang="en">A fiat object part that is in gaseous phase and that is the outer layer of an object in space and is held to the object by gravitational force</obo:IAO_0000115>
+        <obo:IAO_0000600 xml:lang="en">A fiat object part that is in gaseous phase and that is the outer layer of an object in space and is held to the object by gravitational force</obo:IAO_0000600>
+        <rdfs:comment xml:lang="en">atmosphere of Earth, Earth&apos;s moon, Saturn, Titan, etc.</rdfs:comment>
+        <rdfs:comment xml:lang="en">outer, gaseous layers of exoplanets are called extraterrestrial atmosphere.</rdfs:comment>
+        <rdfs:label xml:lang="en">atmosphere</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000114 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000114">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000651"/>
+        <obo:IAO_0000115 xml:lang="en">A reproduction of a pathogen organism of a particular biological taxon in a tissue of a host organism from another taxon.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000118 xml:lang="en">infection process</obo:IAO_0000118>
+        <obo:IAO_0000118 xml:lang="en">process of infection</obo:IAO_0000118>
+        <obo:IAO_0000600 xml:lang="en">A process of reproduction of a particular pathogen species inside some tissue of a particular host species.</obo:IAO_0000600>
+        <rdfs:comment xml:lang="en">infection is reproduction of a pathogen inside some tissue of a host.  By associating infection with the classes latent period and infectious period, which are associated with specific pathogen species and host species, Apollo-SV defines infection further as reproduction of a particular pathogen taxon inside some tissue of a particular host taxon.</rdfs:comment>
+        <rdfs:label xml:lang="en">infection</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000123 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000123">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000229"/>
+        <obo:IAO_0000115 xml:lang="en">A place closure control strategy whose action specification is realized in a school closure process.</obo:IAO_0000115>
+        <obo:IAO_0000600 xml:lang="en">A control measure in which schools are closed in an attempt to reduce transmission of disease.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>SchoolClosureControlStrategy</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">school closure control strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000136 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000136">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000194"/>
+        <obo:IAO_0000115 xml:lang="en">An individual treatment control strategy that has as part an action specification that is realized in a vaccination process.</obo:IAO_0000115>
+        <obo:IAO_0000600 xml:lang="en">An individual treatment control strategy that administers one or more vaccines to individuals in a population with the goal of inducing resistance to infection with a particular pathogen in those individuals.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">vaccination control strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000139 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000139">
+        <obo:IAO_0000115 xml:lang="en">A measurement datum about the fraction of individuals in a population that elect to participate in a control strategy when offered.</obo:IAO_0000115>
+        <obo:IAO_0000600 xml:lang="en">A fraction of eligible individuals in a population who receive an intervention or participate in a control strategy.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>compliance</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:comment xml:lang="en">A class restriction can be made more precise AH</rdfs:comment>
+        <rdfs:comment xml:lang="en">A fraction of some population that is targeted for a control strategy that accepts it.  It can obviously also be interpreted as a probability that the average individual in the targeted population accepts/complies with the control strategy.  It is not simulated</rdfs:comment>
+        <rdfs:label xml:lang="en">control strategy compliance</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000141 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000141">
+        <obo:IAO_0000117 xml:lang="en">Mathias Brochhausen</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">protect against effect of pathogen</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000142 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000142">
+        <obo:IAO_0000115 xml:lang="en">A treatment that consists of the administration of antigenic material to stimulate an individual&apos;s immune system to develop adaptive immunity to a pathogen.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">Mathias Brochhausen</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">A treatment of an individual with antigenic material from a pathogen that has the goal of inducing resistance of the individual to infection with the pathogen.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>Vaccination</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">vaccination</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000152 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000152">
+        <obo:IAO_0000115 xml:lang="en">A planned process involving counting numbers of a organism population, possibly including counting sub-populations fulfilling specific criteria, and that realizes some concretization of a census objective specification.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">Mathias Brochhausen</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">A planned process involving counting numbers of a organism population, possibly including counting sub-populations fulfilling specific criteria.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">population survey</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000158 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000158">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000152"/>
+        <rdfs:label xml:lang="en">population demographic survey</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000159 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000159">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000173"/>
+        <obo:IAO_0000115 xml:lang="en">A census that is the specific outcome of a population demographic survey.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">Mathias Brochhausen</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">A census that is the specific outcome of a population demographic survey.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">population demographic census</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000171 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000171">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000318"/>
+        <obo:IAO_0000115 xml:lang="en">A treatment with an antiviral drug.</obo:IAO_0000115>
+        <obo:IAO_0000600 xml:lang="en">A treatment of a particular host with a particular antiviral drug with activity against a particular viral pathogen.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>AntiviralTreatment</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">antiviral treatment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000172 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000172">
+        <obo:IAO_0000115 xml:lang="en">The ability to participate in infection acquisition as a host.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">Mathias Brochhausen</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">The ability to participate in infection acquisition as a host.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">susceptibility</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000173 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000173">
+        <obo:IAO_0000115 xml:lang="en">A data set of a specific entity in a specified region at a specified time.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">Mathias Brochhausen</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">A data set of a specific entity in a specified region at a specified time.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>CensusData</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">census</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000174 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000174">
+        <obo:IAO_0000115 xml:lang="en">An algorithm that models the progress of a transmissible disease in a population.</obo:IAO_0000115>
+        <obo:IAO_0000600 xml:lang="en">An algorithm that models the progress of a transmissible disease in a population.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>disease transmission model</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">disease transmission model</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000189 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000189">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000173"/>
+        <obo:IAO_0000115 xml:lang="en">A census that is the outcome of assessing control-strategy-related facilities and supply chains.</obo:IAO_0000115>
+        <obo:IAO_0000600 xml:lang="en">A census that is the outcome of assessing control-strategy-related facilities and supply chains.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">control strategy inventory census</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000194 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000194">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000086"/>
+        <obo:IAO_0000112 xml:lang="en">vaccination control strategy, antiviral control strategy</obo:IAO_0000112>
+        <obo:IAO_0000115 xml:lang="en">An infectious disease control strategy that immediately targets individuals.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">Mathias Brochhausen</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">An infectious disease control strategy that immediately targets individuals.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>IndividualTreatmentControlMeasure</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">individual treatment control strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000228 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000228">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000486"/>
+        <obo:IAO_0000115 xml:lang="en">A travel-related infectious disease control strategy that has an action specification that is realized in restricting movement of organisms across international borders.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">A travel-related infectious disease control strategy that has an action specification that is realized in restricting movement of organisms across international borders.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>BorderControlMeasure</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">border control strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000229 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000229">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000086"/>
+        <obo:IAO_0000115 xml:lang="en">An infectious disease control strategy that has an action specification that is realized in closing facilities where organisms congregate during times when the facilities normally would be open.</obo:IAO_0000115>
+        <obo:IAO_0000117>William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">An infectious disease control strategy that attempts to prevent infection of susceptible host organisms in a population by preventing potentially infectious contacts (for a particular pathogen) among the organisms in the population.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>PlaceClosureControlMeasure</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">place closure control strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000230 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000230">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000086"/>
+        <obo:IAO_0000115 xml:lang="en">An infectious disease control strategy that has an action specification that is realized in isolating organsims who are infectious.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">An infectious disease control strategy that isolates infected and/or infectious individuals in a population from most or all potentially infectious contacts with susceptible individuals.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>CaseQuarantineControlMeasure</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">case isolation control strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000231 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000231">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000486"/>
+        <obo:IAO_0000115 xml:lang="en">A travel-related infectious disease control strategy whose action specification is realized in restricting travel of organims from one ecosystem to another ecosystem</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">A travel-related infectious disease control strategy whose action specification is realized in restricting travel of organims from one geographical region to another</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>TravelRestrictionControlMeasure</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">travel restriction control strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000238 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000238">
+        <obo:IAO_0000115 xml:lang="en">An organism of a particular biological taxon that is the site of reproduction of an organism of a different taxon.</obo:IAO_0000115>
+        <obo:IAO_0000600 xml:lang="en">An organism of a particular biological taxon that is the site of reproduction of an organism of a different taxon.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040 xml:lang="en">host</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">host organism</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000286 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000286">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000229"/>
+        <obo:IAO_0000115 xml:lang="en">A place-closure control strategy that decides on a case-by-case basis whether to close places of a certain type, as opposed to blanket policy that closes all places of a certain type at the same time.</obo:IAO_0000115>
+        <obo:IAO_0000600 xml:lang="en">A place-closure control strategy that decides on a case-by-case basis whether to close places of a certain type, as opposed to blanket policy that closes all places of a certain type at the same time.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>closeIndividualPlacesIndependently</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">close individual places independently strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000304 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000304">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000194"/>
+        <obo:IAO_0000115 xml:lang="en">An individual treatment control strategy that has as part an action specification that is realized in anti-infective treatment.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">An anti-infective individual treatment control strategy that uses anti-infective medications to treat infected hosts in an attempt to limit their infectiousness and/or infectious period.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>DrugTreatmentControlStrategy</apollo_sv:APOLLO_SV_0000040>
+        <apollo_sv:APOLLO_SV_0000040>anti-infective control strategy</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">anti-infective individual treatment control strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000308 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000308">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000086"/>
+        <obo:IAO_0000115 xml:lang="en">An infectious disease control strategy that has a vector control action specification as part.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">An infectious disease control strategy that attempts to reduce infections in a population of a particular host species by limiting infection acquisitions from a second host species, called the &apos;vector&apos;.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>VectorControlMeasure</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:comment xml:lang="en">Typically, the strategy is to limit the population of the second host species, which is called the &quot;vector&quot; for the infection.</rdfs:comment>
+        <rdfs:label xml:lang="en">vector control strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000310 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000310">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000794"/>
+        <obo:IAO_0000115 xml:lang="en">An action specification that is realized in reducing the number of infection acquistions in one population of a particular species from infectious hosts in a population of another particular species, called the &quot;vector&quot;.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">An action specification that is realized in reducing the number of infection acquistions in one population of a particular species from infectious hosts in a population of another particular species, called the &quot;vector&quot;.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">vector control action specification</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000318 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000318">
+        <obo:IAO_0000115 xml:lang="en">A treatment with a drug product.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">Treatment with a drug.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>DrugTreatment</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">drug treatment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000322 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000322">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000086"/>
+        <obo:IAO_0000115 xml:lang="en">An infectious disease control strategy whereby the household members of infectious indivduals voluntarily stay at home to avoid further potentially infectious contacts.</obo:IAO_0000115>
+        <obo:IAO_0000117>William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">An infectious disease control strategy whereby the household members of infectious indivduals voluntarily stay at home to avoid further potentially infectious contacts.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>VoluntaryHouseholdQuarantineControlMeasure</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">voluntary household quarantine control strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000327 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000327">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000086"/>
+        <obo:IAO_0000111 xml:lang="en">quarantine control strategy</obo:IAO_0000111>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">An infectious disease control strategy whereby organisms who have had contact with infectious organisms but are not symptomatic or otherwise known to be infectious are prevented from having contact with other susceptible organisms.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">quarantine control strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000397 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000397">
+        <obo:IAO_0000115 xml:lang="en">A data set that is a collection of case records.</obo:IAO_0000115>
+        <obo:IAO_0000117>Matthew Diller</obo:IAO_0000117>
+        <obo:IAO_0000117>William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">A data set that is a collection of case records.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>CaseList</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">infection case list</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000486 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000486">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000086"/>
+        <obo:IAO_0000111 xml:lang="en">infectious disease control strategy to prevent infection acquisition by individuals traveling from one ecosystem to another ecosystem</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">An infectious disease control strategy that has an objective specification of preventing infection acquisition by organisms traveling from one ecosystem to another ecosystem.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">An infectious disease control strategy that has an objective specification of preventing infection acquisition by organisms traveling from one ecosystem to another ecosystem.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">travel-related infectious disease control strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000487 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000487">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000486"/>
+        <obo:IAO_0000111 xml:lang="en">travel recommendation infectious disease control strategy</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A travel-related infectious disease control strategy that has an action specification that is realized by making recommendations to travelers to either (1) avoid travel to an ecosystem with an ongoing infection such as an epidemic, (2) take precautions when traveling to such an ecosystem, (3) receive certain vaccinations prior to traveling to such an ecosystem, or (4) take certain medications when traveling to such an ecosystem</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">A travel-related infectious disease control strategy that recommends to travelers to either (1) avoid travel to a region with an ongoing infection such as an epidemic, (2) take precautions when traveling to such a region, (3) receive certain vaccinations prior to traveling to such a region, or (4) take certain medications when traveling to such a region</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">travel recommendation control strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000489 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000489">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000230"/>
+        <obo:IAO_0000115 xml:lang="en">A case isolation control measure that has an action specification that is realized in preventing one or more infectious organisms from having physical contact with other organisms.</obo:IAO_0000115>
+        <obo:IAO_0000117>Matthew Diller</obo:IAO_0000117>
+        <obo:IAO_0000117>William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">A case isolation control measure that has an action specification that is realized in preventing one or more infectious organisms from having physical contact with other organisms.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>ContactIsolationControlMeasure</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">contact isolation control measure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000497 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000497">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000617"/>
+        <obo:IAO_0000115 xml:lang="en">A count of individuals in a population who meet the criteria of some case definition during some time interval.</obo:IAO_0000115>
+        <obo:IAO_0000117>Matthew Diller</obo:IAO_0000117>
+        <obo:IAO_0000117>William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">A count of individuals in a population who meet the criteria of some case definition during some time interval.</obo:IAO_0000600>
+        <apollo_sv:APOLLO_SV_0000040>CaseCount</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">count of disease cases</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000525 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000525">
+        <obo:IAO_0000111 xml:lang="en">machine instructions compiled from software source code</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A software that is the specified output of some compilation of software process</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">compiled software code</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000542 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000542">
+        <obo:IAO_0000111 xml:lang="en">population mortality data set</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A data set that is about either some mortality rate or the death events themselves of some individuals of a given population of a particular biological taxon.</obo:IAO_0000115>
+        <obo:IAO_0000117>Matthew Diller</obo:IAO_0000117>
+        <obo:IAO_0000117>William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">A data set that is about either some mortality rate or the death events themselves of some individuals of a given population of a particular biological taxon.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">mortality data</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000545 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000545">
+        <obo:IAO_0000115 xml:lang="en">A planned process that is the realization of a disease surveillance objective specification.</obo:IAO_0000115>
+        <obo:IAO_0000117>Matthew Diller</obo:IAO_0000117>
+        <obo:IAO_0000117>William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">A planned process that is the realization of a disease surveillance objective specification.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">disease surveillance</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000550 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000550">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000086"/>
+        <obo:IAO_0000115 xml:lang="en">An infectious disease control strategy that identifies and treats contacted organisms in a host population.</obo:IAO_0000115>
+        <obo:IAO_0000117>Matthew Diller</obo:IAO_0000117>
+        <obo:IAO_0000117>William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">An infectious disease control strategy that identifies and treats contacted organisms in a host population.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">contact tracing</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000554 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000554">
+        <obo:IAO_0000115 xml:lang="en">A data set that is about some disease surveillance.</obo:IAO_0000115>
+        <obo:IAO_0000117>Matthew Diller</obo:IAO_0000117>
+        <obo:IAO_0000117>William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">A data set that is about some disease surveillance.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">disease surveillance data</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000555 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000555">
+        <obo:IAO_0000111 xml:lang="en">disease transmission tree estimator software application</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A software application that implements an algorithm that has specified output some transmission tree.</obo:IAO_0000115>
+        <obo:IAO_0000117>Matthew Diller</obo:IAO_0000117>
+        <obo:IAO_0000117>William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">An algorithm that has specified output some transmission tree.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">disease transmission tree estimator</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000557 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000557">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000007"/>
+        <obo:IAO_0000111 xml:lang="en">software application that forecasts disease transmission</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A simulation software application that has as output one or more predicted count data items that are about a host population and that predict how many infections will occur at or will have occurred at some temporal region relative to when the data items are created.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">Matthew Diller</obo:IAO_0000117>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000118 xml:lang="en">disease forecasting software</obo:IAO_0000118>
+        <obo:IAO_0000118 xml:lang="en">infectious disease forecasting software application</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">infectious disease forecaster</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000561 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000561">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000007"/>
+        <obo:IAO_0000111>disease transmission model software application</obo:IAO_0000111>
+        <obo:IAO_0000117 xml:lang="en">Matthew Diller</obo:IAO_0000117>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">disease transmission model software</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000562 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000562">
+        <obo:IAO_0000111 xml:lang="en">data format converter software application</obo:IAO_0000111>
+        <obo:IAO_0000117 xml:lang="en">Matthew Diller</obo:IAO_0000117>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">data format converter</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000563 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000563">
+        <obo:IAO_0000111 xml:lang="en">phylogenetic tree constructor software application</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A software application that implements an algorithm that has specified output a phylogenetic tree</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">phylogenetic tree constructor</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000564 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000564">
+        <obo:IAO_0000111 xml:lang="en">data visualizer software application</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A software application that implements an algorithm that has some data visualizer software objective specification as part.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">Matthew Diller</obo:IAO_0000117>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">data visualizer</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000583 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000583">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000557"/>
+        <obo:IAO_0000111 xml:lang="en">infectious disease nowcasting software application</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">An infectious disease forecasting software application that predicts how many infections are occurring within the same temporal interval that the data items are being estimated.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">Matthew Diller</obo:IAO_0000117>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">infectious disease nowcaster</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000591 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000591">
+        <obo:IAO_0000111 xml:lang="en">climate data set</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A data set that is an aggregate of data items that are about an environmental system process (e.g., hydrological precipitation) or a participant in an environmental system process.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">Matt Diller</obo:IAO_0000117>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">climate data set</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000595 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000595">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000173"/>
+        <obo:IAO_0000111 xml:lang="en">census of treatment facility</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A census that counts the number of treatment facilities of some kind in a particular geographical region.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000118 xml:lang="en">census of treatment facilities</obo:IAO_0000118>
+        <obo:IAO_0000118 xml:lang="en">treatment facilities census</obo:IAO_0000118>
+        <obo:IAO_0000600 xml:lang="en">A census that counts the number of treatment facilities of some kind in a particular geographical region.</obo:IAO_0000600>
+        <rdfs:comment xml:lang="en">NOTE: this class counts the facilities themselves, not patients (people) in those facilities.  For example, how many hospitals in a state.  Not how many patients are in a hospital or hospitals in a state.</rdfs:comment>
+        <rdfs:label xml:lang="en">treatment facility census</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000597 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000597">
+        <obo:IAO_0000111 xml:lang="en">data format validator software application</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A software application that takes a data set as input and outputs a determination of whether the dataset is in compliance with one or more given data format specifications.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">data format validator</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000601 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000601">
+        <obo:IAO_0000111 xml:lang="en">human daily movement behavior</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">An individual human behavior that is the movements from one location to another throughout the day (e.g., work, home, stores, church, relatives&apos; homes) in the areas adjacent to where the human lives at the time.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">human daily movement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000602 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000602">
+        <obo:IAO_0000111 xml:lang="en">human daily movement behavior data set</obo:IAO_0000111>
+        <obo:IAO_0000112 xml:lang="en">https://www.google.com/covid19/mobility/</obo:IAO_0000112>
+        <obo:IAO_0000115 xml:lang="en">A data set that is about the human daily movement behavior of the individual huamns in a given population.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">human daily movement data set</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000604 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000604">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000173"/>
+        <obo:IAO_0000111 xml:lang="en">infectious disease control strategy census</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A census of infectious disease control strategies put into place to reduce infection acquisitions that are part of an infection in an ecosystem.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">control strategy census</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000605 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000605">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000604"/>
+        <obo:IAO_0000111 xml:lang="en">school closure infectious disease control strategy census</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">An infectious disease control strategy census that is about school closure infectious disease control strategies implemented in a particular geographical region.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:comment xml:lang="en">This class represents datasets about strategies for school closure.  Datasets about individual actual school closures go elsewhere.</rdfs:comment>
+        <rdfs:label xml:lang="en">school closure control strategy census</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000606 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000606">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000604"/>
+        <obo:IAO_0000111 xml:lang="en">vaccination infectious disease control strategy census</obo:IAO_0000111>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:comment xml:lang="en">This class is an inventory of vaccination control strategies, not vaccinations themselves. So it should be a list of things like &quot;Publix vaccination plan&quot;, &quot;Alachua county vaccination plan&quot;, &quot;Sam&apos;s Club vaccination plan&quot;, etc. And not a list of individual vaccinations given to actual patients (see population vaccination census)</rdfs:comment>
+        <rdfs:label xml:lang="en">vaccination control strategy census</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000608 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000608">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000542"/>
+        <obo:IAO_0000111 xml:lang="en">dataset about excess mortality in a population</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A population mortality dataset that compares deaths in the population during one time interval to deaths in the population during a previous time interval and reports an estimate of how many more or less deaths occurred in the later time interval.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:comment xml:lang="en">Often used during epidemics or pandemics to estimate the death toll.</rdfs:comment>
+        <rdfs:label xml:lang="en">excess mortality dataset</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000609 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000609">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000189"/>
+        <obo:IAO_0000111 xml:lang="en">census of supplies of vaccine products</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A control strategy inventory census that counts available vaccine doses of one or more similar vaccines.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000118 xml:lang="en">vaccine availability</obo:IAO_0000118>
+        <rdfs:comment xml:lang="en">Motivated my MIDAS coordination center indexing of COVID-19 data, software, etc.
+
+By &quot;similar vaccines&quot; we typically mean same pathogen, but could be similar in other ways (requiring refrigeration of a certain kind).</rdfs:comment>
+        <rdfs:label xml:lang="en">census of vaccination supplies</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000610 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000610">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000173"/>
+        <obo:IAO_0000111 xml:lang="en">census of facilities that conduct clinical laboratory tests</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A census of facilities that conduct clinical laboratory testing.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000118 xml:lang="en">testing availability</obo:IAO_0000118>
+        <rdfs:comment xml:lang="en">The census might also include information about each facility such as operating hours, address, accessibility, and so on.</rdfs:comment>
+        <rdfs:label xml:lang="en">laboratory testing facility census</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000612 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000612">
+        <obo:IAO_0000115 xml:lang="en">An algorithm that operates on a representation of some portion of reality and that representation has a structure with nodes that stand for certain entities and edges that state some direct or indirect relationship between pairs of entities.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:comment xml:lang="en">The algorithm might involve also generating or creating the network structure in addition to operating on it.</rdfs:comment>
+        <rdfs:label xml:lang="en">network model</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000613 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000613">
+        <obo:IAO_0000111 xml:lang="en">laboratory testing capacity action specification</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">An action specification giving the number of laboratory tests of a certain type that it is possible to perform in a given population during a specific time interval.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">laboratory testing capacity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000614 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000614">
+        <obo:IAO_0000111 xml:lang="en">data set about Earth&apos;s atmospheric weather</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A data set about the Earth&apos;s atmospheric weather</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">weather data set</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000617 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000617">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000032"/>
+        <obo:IAO_0000115 xml:lang="en">A count of simulated or physical individuals in a population.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">Matthew Diller</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">population count</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000618 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000618">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000554"/>
+        <obo:IAO_0000115 xml:lang="en">A disease surveillance data set that is about some wastewater disease surveillance.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">Matthew Diller</obo:IAO_0000117>
+        <obo:IAO_0000118 xml:lang="en">sewage surveillance data</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">wastewater surveillance data set</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000620 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000620">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000194"/>
+        <obo:IAO_0000115 xml:lang="en">An individual treatment control strategy in which individuals maintain a certain distance from other individuals during a social act.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">Matthew Diller</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">physical distancing infectious disease control measure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000621 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000621">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000229"/>
+        <obo:IAO_0000115 xml:lang="en">A place closure control strategy in which only selected places in a geographical region are permitted to stay open and travel is permitted only for people employed by certain organizations.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">Matthew Diller</obo:IAO_0000117>
+        <rdfs:comment xml:lang="en">The places that are allowed to stay open are typically selected by the local or state government, and often include hospitals, many healthcare facilities, food stores and food banks, and law enforcement and emergency services.</rdfs:comment>
+        <rdfs:label xml:lang="en">lockdown infectious disease control measure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000624 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000624">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000032"/>
+        <obo:IAO_0000115 xml:lang="en">A count of processes in which a population and/or its members participate during a given temporal region.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">A count of certain type of event that occurs within a population, such as deaths, infections, births, and so on during a particular time.</obo:IAO_0000600>
+        <rdfs:comment xml:lang="en">As the population is typically geographically defined (among other ways), the count is most often constrained to particular location in addition to a given time.</rdfs:comment>
+        <rdfs:label xml:lang="en">count of events occurring in a population</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000625 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000625">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000624"/>
+        <obo:IAO_0000115 xml:lang="en">A count of death events that occurred in a population in a given temporal region.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000118 xml:lang="en">population death count</obo:IAO_0000118>
+        <rdfs:label xml:lang="en">count of deaths in a population</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000626 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000626">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000624"/>
+        <obo:IAO_0000115 xml:lang="en">A count of vaccination events that occurred in a population during a temporal region.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000118 xml:lang="en">population vaccination count</obo:IAO_0000118>
+        <obo:IAO_0000600 xml:lang="en">A count of vaccinations in a population during a particular time.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">count of vaccinations in a population</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000627 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000627">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000624"/>
+        <obo:IAO_0000115 xml:lang="en">A count of hospital stays in a population during a temporal region.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000118 xml:lang="en">population hospitalization count</obo:IAO_0000118>
+        <obo:IAO_0000600 xml:lang="en">A count of hospitalizations in a population during a particular time.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">count of hospital stays in a population</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000628 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000628">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000624"/>
+        <obo:IAO_0000115 xml:lang="en">A count of infections (process) that occurred in a population in a given temporal region.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000118 xml:lang="en">population infection count</obo:IAO_0000118>
+        <obo:IAO_0000600 xml:lang="en">A count of infections in a population during a particular time.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">count of infections in a population</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000637 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000637">
+        <obo:IAO_0000115 xml:lang="en">An intentionality directed at future participation in a vaccination as the recipient of a vaccine or other immunization.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">An intent to be vaccinated in the future.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">intent to be vaccinated</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000638 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000638">
+        <obo:IAO_0000115 xml:lang="en">An intentionality directed at future participation in a vaccination as the administrator of a vaccine or other immunization to an organism with an immune system.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">An intention to give a vaccine to someone or an animal.</obo:IAO_0000600>
+        <rdfs:label xml:lang="en">intent to vaccinate</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000640 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000640">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000626"/>
+        <obo:IAO_0000115>A count of vaccinations in a population that is the total number of a given type of vaccines administered during a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:comment>The reference interval is usually relative to (i.e., occupied by) a major event like an epidemic or vaccination campaign, or it is a specific calendar-defined interval like a given calendar year or a set of consecutive &quot;epidemiological weeks&quot; as defined by CDC or another national or subnational public health organization.</rdfs:comment>
+        <rdfs:label xml:lang="en">cumulative vaccination count</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000641 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000641">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000626"/>
+        <obo:IAO_0000115 xml:lang="en">A count of vaccinations in a population that is the number of a given type of vaccines administered during a proper occurrent part of a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:comment xml:lang="en">The interval over which the count is made is typically either one calendar day or one calendar week. The reference interval is usually relative to (i.e., occupied by) a major event like an epidemic, vaccination campaign, or it is a specific calendar-defined interval like a given calendar year or a set of consecutive &quot;epidemiological weeks&quot; as defined by CDC or another national or subnational public health organization.</rdfs:comment>
+        <rdfs:label xml:lang="en">incident vaccination count</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000642 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000642">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000628"/>
+        <obo:IAO_0000115 xml:lang="en">A count of infections in a population that is the total number of infections that occur during a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:comment xml:lang="en">The reference interval is usually relative to (i.e., occupied by) a major event like an epidemic, or it is a specific calendar-defined interval like a given calendar year or a set of consecutive &quot;epidemiological weeks&quot; as defined by CDC or another national or subnational public health organization.</rdfs:comment>
+        <rdfs:label xml:lang="en">cumulative infection count</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000643 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000643">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000628"/>
+        <obo:IAO_0000115 xml:lang="en">A count of infections in a population that is the number of infections of a given type that occurred during a proper occurrent part of a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:comment xml:lang="en">The interval over which the count is made is typically either one calendar day or one calendar week. The reference interval is usually relative to (i.e., occupied by) a major event like an epidemic, or it is a specific calendar-defined interval like a given calendar year or a set of consecutive &quot;epidemiological weeks&quot; as defined by CDC or another national or subnational public health organization.</rdfs:comment>
+        <rdfs:label xml:lang="en">incident infection count</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000644 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000644">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000627"/>
+        <obo:IAO_0000115 xml:lang="en">A count of hospital stays in a population that is the total number of hospitalizations that occur during a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:comment xml:lang="en">The reference interval is usually relative to (i.e., occupied by) a major event like an epidemic, or it is a specific calendar-defined interval like a given calendar year or a set of consecutive &quot;epidemiological weeks&quot; as defined by CDC or another national or subnational public health organization.</rdfs:comment>
+        <rdfs:label xml:lang="en">cumulative hospitalization count</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000645 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000645">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000627"/>
+        <obo:IAO_0000115 xml:lang="en">A count of hospital stays in a population that is the number of hospital stays that occurred during a proper part of a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:comment xml:lang="en">The interval over which the count is made is typically either one calendar day or one calendar week. The reference interval is usually relative to (i.e., occupied by) a major event like an epidemic, or it is a specific calendar-defined interval like a given calendar year or a set of consecutive &quot;epidemiological weeks&quot; as defined by CDC or another national or subnational public health organization.</rdfs:comment>
+        <rdfs:label xml:lang="en">incident hospitalization count</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000646 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000646">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000625"/>
+        <obo:IAO_0000115 xml:lang="en">A count of deaths in a population that is the total number of deaths that occur during a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:comment xml:lang="en">The reference interval is usually relative to (i.e., occupied by) a major event like an epidemic, or it is a specific calendar-defined interval like a given calendar year or a set of consecutive &quot;epidemiological weeks&quot; as defined by CDC or another national or subnational public health organization.</rdfs:comment>
+        <rdfs:label xml:lang="en">cumulative death count</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000647 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000647">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000625"/>
+        <obo:IAO_0000115 xml:lang="en">A count of deaths in a population that is the number of deaths that occurred during a proper part of a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:comment xml:lang="en">The interval over which the count is made is typically either one calendar day or one calendar week. The reference interval is usually relative to (i.e., occupied by) a major event like an epidemic, or it is a specific calendar-defined interval like a given calendar year or a set of consecutive &quot;epidemiological weeks&quot; as defined by CDC or another national or subnational public health organization.</rdfs:comment>
+        <rdfs:label xml:lang="en">incident death count</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000648 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000648">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000497"/>
+        <obo:IAO_0000115 xml:lang="en">A count of disease cases that is the total number of individuals who come to meet the criteria of some case definition during a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:comment>The reference interval is usually relative to (i.e., occupied by) a major event like an epidemic, or it is a specific calendar-defined interval like a given calendar year or a set of consecutive &quot;epidemiological weeks&quot; as defined by CDC or another national or subnational public health organization.</rdfs:comment>
+        <rdfs:label xml:lang="en">cumulative case count</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000649 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000649">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000497"/>
+        <obo:IAO_0000115 xml:lang="en">A count of cases in a population that is the number of individuals who come to meet the criteria of some case definition during a proper part of a reference temporal interval.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:comment xml:lang="en">The interval over which the count is made is typically either one calendar day or one calendar week. The reference interval is usually relative to (i.e., occupied by) a major event like an epidemic, or it is a specific calendar-defined interval like a given calendar year or a set of consecutive &quot;epidemiological weeks&quot; as defined by CDC or another national or subnational public health organization.</rdfs:comment>
+        <rdfs:label xml:lang="en">incident case count</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000650 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000650">
+        <obo:IAO_0000111 xml:lang="en">guardian&apos;s intent to have a ward under their care vaccinated</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">An intentionality inhering in a person bearing a guardian role and that is directed at their future participation in an authorization for the vaccination or other immunization of a person under their care and who bears a ward role.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">The intent of a guardian to have a ward under their care vaccinated in the near future.</obo:IAO_0000600>
+        <rdfs:comment xml:lang="en">Legally, this covers the situation of a parent intending to have their child vaccinated. That is because the parent(s) is(are) the natural gaurdian of the child. Other individuals appointed by a court as guardian are legal guardians. If the specific case of parent / child is required, we could create a subclass of this one where the guardian = parent of the ward, and ward = child. However, that could get into issues of adoption, etc.  At the current time we do not have guardian role and ward role classes in OMRSE.</rdfs:comment>
+        <rdfs:label xml:lang="en">intent to have a ward vaccinated</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000651 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000651">
+        <obo:IAO_0000111 xml:lang="en">organism reproduction</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">The process by which new organisms are created from existing ones.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <apollo_sv:APOLLO_SV_0000040>Reproduction</apollo_sv:APOLLO_SV_0000040>
+        <rdfs:label xml:lang="en">reproduction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000652 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000652">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000650"/>
+        <obo:IAO_0000115 xml:lang="en">An intent to have a ward vaccinated where the guardian is a parent (natural or adoptive) and the ward is a child (natural or adopted) of that parent, and the parent has not otherwise been legally barred from making healthcare decisions for the child.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <obo:IAO_0000600 xml:lang="en">Intent to have one&apos;s child vaccinated.</obo:IAO_0000600>
+        <rdfs:comment xml:lang="en">The case of adult children is eliminated through the use of guardian and ward roles in the definition. The parent no longer has a guardian role, and the child no longer has a ward role, once the child is of legal age to make their own decisions. That is, those roles cease to exist.</rdfs:comment>
+        <rdfs:label xml:lang="en">intent to have a child vaccinated</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000656 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000656">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000194"/>
+        <obo:IAO_0000115 xml:lang="en">An individual treatment control strategy that has as part an action specification that  (has a concretization that) is realized in an antibody injection process.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <terms:creator rdf:resource="https://orcid.org/0000-0002-9881-1017"/>
+        <rdfs:label xml:lang="en">antibody administration control strategy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000794 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000794">
+        <obo:IAO_0000111 xml:lang="en">infectious disease control strategy action specification</obo:IAO_0000111>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">infectious disease control strategy action specification</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000795 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000795">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/APOLLO_SV_00000794"/>
+        <obo:IAO_0000111 xml:lang="en">individual treatment control strategy action specification</obo:IAO_0000111>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">individual treatment control strategy action specification</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/APOLLO_SV_00000799 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/APOLLO_SV_00000799">
+        <obo:IAO_0000111 xml:lang="en">data service software application</obo:IAO_0000111>
+        <obo:IAO_0000115 xml:lang="en">A software application that implements a data service.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">William R. Hogan</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">data service software</rdfs:label>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.25) https://github.com/owlcs/owlapi -->
+
